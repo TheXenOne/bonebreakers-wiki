@@ -28,7 +28,7 @@ Familiar coded messages reveal a [[factions/criminal-and-underworld/grey-syndica
 
 Alongside the cipher, the party finds ten coded packets of emergency payments, as well as letters and payment records concerning nobles, merchants, and smugglers. Much of the material appears suitable for blackmail. The Bonebreakers take the payments and records as possible evidence or leverage. A map table marks roads, rivers, noble estates, and [[factions/guilds-and-companies/east-agria-company|East Agria Company]] trade routes. The arrangement suggests a plan to unify the [[locations/world/agria/northlands|Northlands]], though how and to what end remain unclear.
 
-Following running water from the map room, the Bonebreakers reach a huge natural cavern divided into three terraces among stone columns. Stepping stones cross the river at the lowest level, and three exits lead farther into the caverns. The party has yet to confront the cave orcs or fulfil its bargain with the otyughs. Lirina remains jailed in Ikiria, Thorngate Abbey is still unreached, and [[npcs/agria/princess-agatha|Agatha]] has yet to receive the findings.
+Following running water from the map room, the Bonebreakers reach a huge natural cavern divided into three terraces among stone columns. Stepping stones cross the river at the lowest level, and two exits lead farther into the caverns. The party has yet to confront the cave orcs or fulfil its bargain with the otyughs. Lirina remains jailed in Ikiria, Thorngate Abbey is still unreached, and [[npcs/agria/princess-agatha|Agatha]] has yet to receive the findings.
 
 Full recap: [[sessions/session-071|Session 71 - The Nineteenth Page]].
 

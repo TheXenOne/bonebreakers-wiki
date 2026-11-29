@@ -49,7 +49,7 @@ A plain wooden table holds maps pinned at roads, rivers, noble estates, and [[fa
 
 ### Terraced river cavern
 
-A natural chamber about eighty feet long, sixty feet wide, and thirty feet high contains three terraces and numerous stone columns. A river crosses the lowest level, with stepping stones across it and three exits from the chamber. The river's inlet is too low for useful transport. The Bonebreakers reach this chamber without establishing where its exits lead.
+A natural chamber about eighty feet long, sixty feet wide, and thirty feet high contains three terraces and numerous stone columns. A river crosses the lowest level, with stepping stones across it and two exits from the chamber. The river's inlet is too low for useful transport. The Bonebreakers reach this chamber without establishing where its exits lead.
 
 ## Occupants and relationships
 
