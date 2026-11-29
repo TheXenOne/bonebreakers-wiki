@@ -35,7 +35,7 @@ A sparsely furnished room beneath the chimney entrance holds plain black cloaks,
 
 ### Storeroom
 
-Locally prepared meat and herbs could feed about twenty orcs for six weeks. Commercial crates contain rare dyes, silk, alchemical ingredients, jewellery, and silverware whose identifying marks have been removed. The Bonebreakers value the contraband at about 12,000 gold pieces and leave it here because removal will be difficult. The crates bear a trade label reading “Harromir.” Its place of origin is **Needs review**.
+Locally prepared meat and herbs could feed about twenty orcs for six weeks. Commercial crates contain rare dyes, silk, alchemical ingredients, jewellery, and silverware whose identifying marks have been removed. The Bonebreakers value the contraband at about 12,000 gold pieces and leave it here because removal will be difficult. The crates bear trade markings from [[locations/world/agria/northlands/harrowmere|Harrowmere]].
 
 ### Communications room
 

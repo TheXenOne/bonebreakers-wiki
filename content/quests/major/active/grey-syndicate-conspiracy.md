@@ -201,5 +201,5 @@ Active. Lirina is imprisoned in Ikiria, but the Syndicate remains operational.
 - Orcs ambush the party on the trapped forest trail and guide it to the caves, offering passage for help against dark orcs. Their allegiance, relationship to the defenders, and connection to the earlier boar encounter or hostage ambush remain unknown.
 - Whether the caverns are the principal stronghold, who commands their defenders, and what lies beyond the river chamber remain unknown.
 - The map table's intended outcome and the roles of the marked estates and Company routes remain unknown.
-- The identities behind the coded payments and the owners of the contraband remain unknown. The place indicated by the “Harromir” trade label is **Needs review**.
+- The identities behind the coded payments and the owners of the contraband remain unknown. The crates carry [[locations/world/agria/northlands/harrowmere|Harrowmere]] trade markings.
 - The bargain with the surviving otyughs is not fulfilled, and the outside orcs' requested help against dark orcs remains unfinished.
