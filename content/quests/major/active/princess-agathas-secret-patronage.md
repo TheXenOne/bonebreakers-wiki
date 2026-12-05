@@ -31,6 +31,7 @@ related_sessions:
   - 69
   - 70
   - 71
+  - 72
 related_locations:
   - Fos Imeras
   - Ikiria
@@ -82,6 +83,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -108,11 +110,12 @@ The party first meets Agatha as a stranded noble on [[locations/world/fos-imeras
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the Bonebreakers resist Dame Silka Voss's attempt to arrest them, escape Vellure with Lirina, and take her to the Mercy. ESP identifies her as Ash and links Ash to the Grey Khan. Lirina admits treating Arthur as a useful tool, says she answers to nobody, and offers cooperation against Valedictus. Michaelis reveals contact with Agatha but refuses to name her hiding place. The alliance debate remains unresolved.
 - In [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers decide Lirina cannot be trusted, reject her alliance, and firmly side with Princess Agatha. They leave for Ikiria with Lirina, intending to leave her there and contact Agatha. Ninja orcs use two farmers and their captive daughter to demand her release. Akal sets the carriages alight before the party agrees on a response. Rose pursues the fleeing captor, but he kills the girl before she reaches him. Most attackers are killed and two escape. Their allegiance is **Needs review**.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, inspect the prison, warn of a likely breakout, and prohibit contact with Arthur. Smith assures them that it is the safest available prison. Morel traces the poetry cipher to monastic copying and identifies [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The party takes a concealed route north to avoid Syndicate orcs, but trees reveal recent orc activity; those orcs' allegiance is unconfirmed. The abbey has not been reached and no report to Agatha has been delivered.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], orcs lead the party into the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] after offering passage in exchange for help against dark orcs. Akal conceals the terms, then admits lying after the party is badly hurt by arrow defences and otyughs. Beyond them, familiar coded messages reveal a Syndicate stronghold. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key for Lirina's matching letter. The Bonebreakers take emergency funds, correspondence, and payment records concerning nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose. The cave orcs remain undefeated, the contraband crates remain underground, and Agatha has not received the findings.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], orcs lead the party into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] after offering passage in exchange for help against dark orcs. Akal conceals the terms, then admits lying after the party is badly hurt by arrow defences and otyughs. Beyond them, familiar coded messages reveal a Syndicate stronghold. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key for Lirina's matching letter. The Bonebreakers take emergency funds, correspondence, and payment records concerning nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose. The party reaches the river cavern with the contraband still underground. Agatha has yet to receive the findings.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], the party defeats the cave defenders and removes the contraband while Gruumsh One-Tusk escapes. Barny's scrying suggests Lirina is winning over a guard. After bugbears kill him, the Bonebreakers divert to Barrow Spa to seek his resurrection, delaying the abbey search and the report to Agatha.
 
 ## Current status
 
-Active. Agatha remains in hiding and has not received the Bonebreakers' findings.
+Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findings. The party has put the abbey search on hold while it tries to [[quests/minor/active/resurrecting-barny|resurrect Barny]].
 
 ## Consequences
 
@@ -128,7 +131,7 @@ Active. Agatha remains in hiding and has not received the Bonebreakers' findings
 - Lirina now knows that Agatha can be reached through the Bonebreakers, but the princess's location remains concealed from her.
 - The Bonebreakers' firm commitment to Agatha resolves their disagreement over Lirina's alliance offer: they cannot trust the countess and will not cooperate with her against Valedictus.
 - Taking Lirina towards Ikiria brings a hostage demand for her release. The road ambush ends with a civilian hostage killed and Lirina still captive; the attackers' allegiance is unclear.
-- Lirina's placement in Ikiria secures a prison for the captured leader, but the anticipated breakout and risk of communication with Arthur require continuing precautions.
+- The Bonebreakers have ordered the guards to keep Lirina apart from Arthur. Her apparent influence over one guard now raises concern about whether the prison can keep her isolated.
 - The surviving nineteenth page of the [[items/poetry-cipher-book|poetry cipher book]] supplies the key to one of Lirina's letters before the abbey is reached. The party also holds records from a Syndicate stronghold, potentially useful as evidence or blackmail. Their political implications remain unknown. The letter has not yet been decoded.
 
 ## Related characters and NPCs
@@ -158,7 +161,7 @@ Active. Agatha remains in hiding and has not received the Bonebreakers' findings
 - [[locations/world/agria/northlands/velluria/vellure|Vellure]]
 - [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]]
 - [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]]
-- [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]
+- [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]
 
 ## Related factions
 
@@ -185,13 +188,14 @@ Active. Agatha remains in hiding and has not received the Bonebreakers' findings
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Loose ends
 
 - Lirina is identified as the Grey Khan and claims to answer to nobody, supported by ESP. The extent of her operations and any other forces behind the unrest remain uncertain.
 - The party must protect Agatha's secrecy and conceal Count Venn's referral.
 - Lirina's ambition for the ducal seat is confirmed, and her recognition of the party is explained by her spy network. She admits using Arthur, but her precise role in his decisions and the continuing threat to Agatha remains unclear.
-- Lirina is jailed in Ikiria, with Smith assuring the party of the prison's security. A breakout remains a concern and contact with Arthur is forbidden. The report to Agatha and the Watch's response remain unresolved.
+- Lirina remains jailed in Ikiria. Whether a guard she appears to be winning over could aid her or allow contact with Arthur is **Needs review**. The report to Agatha and the Watch's response remain unresolved.
 - Page 19 supplies the key to Lirina's matching letter, which has not yet been decoded. The rest of the correspondence and the significance of the seized payments remain unknown. The map table suggests Northlands unification without proving an intended outcome. How she concealed her identity as Ash, and the significance of the dagger she wants returned: **Needs review**.
 - Who is writing to Lady Miranda, and what she is meant to learn from Wendell before he gives evidence, are unknown.
 - The noble's nightmare of Audrey's murder has no confirmed connection to a plot; he says he does not know why he has such a dream.

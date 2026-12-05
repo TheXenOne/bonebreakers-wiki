@@ -20,6 +20,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -31,6 +32,7 @@ The Grey Syndicate is the main covert organisation behind the Westfort sabotage 
 - [[npcs/westmarsh/grey-syndicate/ash|Ash]]: Orc handler and negotiator tied to the Syndicate. Identified as Countess Lirina and the Grey Khan through interrogation at the Mercy.
 - [[npcs/westmarsh/grey-syndicate/jeremy|Jeremy]]: Scar-lipped courier and paymaster captured after meeting Vex.
 - [[npcs/westmarsh/grey-syndicate/the-grey-khan|The Grey Khan]]: The organisation's leader, identified by the party as Ash/Lirina after ESP links her identities.
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] — commands the defenders of the Syndicate's cave stronghold. His exact arrangement with the network is **Needs review**.
 
 ## Appearance
 
@@ -58,7 +60,7 @@ The Grey Syndicate is the main covert organisation behind the Westfort sabotage 
 - [[locations/world/agria/west-fort/index|Westfort]]
 - [[locations/world/westmarsh/spiders-market|The Spider's Market]]
 - [[locations/world/westmarsh/invasion-fort|The Invasion Fort]]
-- [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]
+- [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]
 
 ## Relationships
 
@@ -75,7 +77,8 @@ The Grey Syndicate is the main covert organisation behind the Westfort sabotage 
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], at the Mercy, Selvar's ESP identifies Lirina as Ash. Her thoughts distinguish Lirina from the Grey Khan, but she affirms that Ash is the Khan; the Bonebreakers conclude that they have captured the Syndicate's leader.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly side with Agatha.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, warn of a likely breakout, and forbid her from speaking with Arthur. Morel identifies Thorngate Abbey as a lead for another copy of the poetry cipher and its missing key.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications, payment records, and page 19 of another [[items/poetry-cipher-book|poetry cipher book]], supplying the key to Lirina's matching letter. Maps suggest a wider Northlands scheme without establishing its purpose.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications, payment records, and page 19 of another [[items/poetry-cipher-book|poetry cipher book]], supplying the key to Lirina's matching letter. Maps suggest a wider Northlands scheme without establishing its purpose.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Gruumsh offers the Bonebreakers an alliance. They refuse, defeat his defenders, and carry out the contraband. He escapes the caverns.
 
 ## Current status
 
@@ -93,6 +96,7 @@ The network remains active despite Lirina's imprisonment in Ikiria.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Unresolved threads
 

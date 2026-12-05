@@ -1,7 +1,7 @@
 ---
 title: Barny's Search for Immortality
 type: campaign-thread
-status: active
+status: dormant
 importance: minor
 tags:
   - campaign-thread
@@ -14,6 +14,7 @@ related_sessions:
   - 22
   - 23
   - 51
+  - 72
 related_locations:
   - Ikiria
   - The Mercy
@@ -28,6 +29,7 @@ source_sessions:
   - 22
   - 23
   - 51
+  - 72
 ---
 
 ## Overview
@@ -44,10 +46,11 @@ Barny states the goal openly in [[sessions/session-018|Session 18]] while the pa
 - In [[sessions/session-022|Session 22]], he finds hints connected to Baronbold and a scroll of immortality.
 - In [[sessions/session-023|Session 23]], he continues collecting grimoires and other dangerous texts.
 - In [[sessions/session-051|Session 51]], two false Barnys appear inside [[locations/world/westmarsh/necropolis|the Necropolis]]. One claims it has found the secret to eternal life through faith, which Barny rejects.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], bugbears kill Barny in his sleep after the party leaves the Grey Syndicate Caverns.
 
 ## Current status
 
-Active, with the Necropolis now reflecting Barny's immortality obsession back at him in an unsettling form.
+Dormant following Barny's death. The Bonebreakers' immediate goal is to [[quests/minor/active/resurrecting-barny|resurrect him]].
 
 ## Related characters and NPCs
 
@@ -66,6 +69,7 @@ Active, with the Necropolis now reflecting Barny's immortality obsession back at
 - [[sessions/session-022|Session 22]]
 - [[sessions/session-023|Session 23]]
 - [[sessions/session-051|Session 51]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Loose ends
 

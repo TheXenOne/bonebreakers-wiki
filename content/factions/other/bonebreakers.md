@@ -33,6 +33,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -77,11 +78,12 @@ Leadership is shared and situational rather than strictly formal.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the party escapes the Vellurian Watch with the captive countess, identifies Lirina as Ash and the Grey Khan at the Mercy, and debates her alliance offer against Valedictus without reaching a decision.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the company decides Lirina cannot be trusted, rejects her alliance, and firmly sides with Princess Agatha. It sets out towards Ikiria to leave Lirina there and contact Agatha. Ninja orcs demand the countess in exchange for a farming couple's daughter. Akal sets the carriages alight before the party agrees on a response, triggering combat. Rose pursues the fleeing hostage-taker, but he kills the girl before she can reach him. Most attackers are killed and two escape.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the company jails Lirina in Ikiria and follows Morel's poetry-cipher lead towards Thorngate Abbey. Akal's wolf is killed by jackalweres. Barny openly raises a slain wyvern, increasing Arden's suspicions. The party's concealed forest route reveals recent orc activity and traps before it reaches the abbey.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the company survives the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]' arrow defences and otyughs. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. The party penetrates the stronghold, takes communications and payment records, and finds the cipher page for one of Lirina's letters. Maps suggest a wider Northlands scheme, but the cave orcs remain undefeated and the bargain to feed them to the surviving otyughs is unfulfilled.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the company survives the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]' arrow defences and otyughs. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. The party penetrates the stronghold, takes communications and payment records, and finds the cipher page for one of Lirina's letters. Maps suggest a wider Northlands scheme, but the cave orcs remain undefeated and the bargain to feed them to the surviving otyughs is unfulfilled.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], the Bonebreakers refuse [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, and fulfil their bargain with the otyughs. Gruumsh escapes. Bugbears kill Barny after the party leaves the caves, forcing it to divert to Barrow Spa to seek his resurrection.
 
 ## Current status
 
-Active, serving as Agatha's covert agents.
+Active as Agatha's covert agents. The company is prioritising its attempt to [[quests/minor/active/resurrecting-barny|resurrect Barny]] before continuing the cipher investigation.
 
 ## Related sessions
 
@@ -103,6 +105,7 @@ Active, serving as Agatha's covert agents.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Unresolved threads
 
@@ -111,5 +114,5 @@ Active, serving as Agatha's covert agents.
 - Whether its captured gryphons can be safely trained and bred as mounts remains unresolved.
 - How the Vellurian Watch will respond to the party's escape remains unresolved.
 - Page 19 supplies the key to one letter. Securing other cipher pages, interpreting the seized records and maps, reporting to Agatha, and preventing Lirina's escape remain unfinished.
-- The cave stronghold remains contested, and neither the promise to the otyughs nor the outside orcs' requested help against dark orcs is complete.
-- Arden has growing suspicions about Barny after the wyvern's reanimation, but has not confronted him.
+- The cave defenders are defeated and the promise to the otyughs is fulfilled. Who holds the caverns after the party's departure and whether the fight satisfies the outside orcs' request remain unresolved.
+- Arden keeps his concerns about Barny's necromancy to himself before Barny's death. The undead wyvern still fights alongside the party.

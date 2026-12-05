@@ -13,11 +13,12 @@ source_sessions:
   - 47
   - 53
   - 61
+  - 72
 ---
 
 ## Overview
 
-The Crystal Ball is a remote-viewing magic item recovered from the [[locations/world/fos-imeras/golden-asclepeion|Golden Asclepeion]], and it is currently owned by [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]]. In practice it becomes one of his defining tools, letting the party keep watch on distant threats and allies.
+The Crystal Ball is a remote-viewing magic item recovered from the [[locations/world/fos-imeras/golden-asclepeion|Golden Asclepeion]], and used by [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]]. In practice it becomes one of his defining tools, letting the party keep watch on distant threats and allies.
 
 ## Known properties
 
@@ -36,10 +37,11 @@ The Crystal Ball is a remote-viewing magic item recovered from the [[locations/w
 - In [[sessions/session-047|Session 47]], Barny uses it to confirm that the Invasion Fort is active again, though with reduced forces.
 - In [[sessions/session-053|Session 53]], Barny uses it to observe orcs occupying the Mercy, then charms the orc guarding the Abyss trapdoor so the party can escape from below.
 - In [[sessions/session-061|Session 61]], Barny uses it to inspect the renewed siege of Westfort. He finds the battle still stalemated but conditions inside the fort better than when the party last saw them, helping confirm that a relief attempt remains possible.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny scries on [[npcs/vellure/lirina|Lirina]] from Gruumsh's collapsed passage. She is still in Ikiria's prison and appears to be winning over a guard just by talking to him.
 
 ## Current status
 
-The crystal ball remains in Barny's hands and continues to shape party decisions well into the late campaign.
+Last known to be in Barny's possession. Who holds it after his death is **Needs review**.
 
 ## Related sessions
 
@@ -51,3 +53,4 @@ The crystal ball remains in Barny's hands and continues to shape party decisions
 - [[sessions/session-047|Session 47]]
 - [[sessions/session-053|Session 53]]
 - [[sessions/session-061|Session 61]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]

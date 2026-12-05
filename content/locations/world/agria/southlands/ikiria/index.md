@@ -24,6 +24,7 @@ source_sessions:
   - 63
   - 64
   - 70
+  - 72
 ---
 
 ## Overview
@@ -89,6 +90,7 @@ Ikiria is a tiered coastal metropolis built atop cliffs and around busy docks be
 - [[sessions/session-063|Session 63]]
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Unresolved threads or mysteries
 
@@ -96,4 +98,4 @@ Ikiria is a tiered coastal metropolis built atop cliffs and around busy docks be
 - The civilian inquisitors active in the Plats have no clear leadership on-page yet, though Vaessa now intends to move against them.
 - Agatha and Smith have been found alive in Harrow, but the threat keeping Agatha in hiding remains unresolved.
 - Arkeus survives long enough to be freed but disappears into an astral disturbance.
-- Lirina's security remains a concern: the party expects a breakout attempt and has forbidden her from speaking with Arthur.
+- [[npcs/vellure/lirina|Lirina]] appears to be winning over one of her prison guards when Barny scries on her in [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]. Whether the guard is under magical influence is **Needs review**. Lirina is still in custody and contact with Arthur remains forbidden.

@@ -29,7 +29,7 @@ At [[locations/world/agria/southlands/ikiria/flux-academy|Flux Academy]], the pa
 
 The Bonebreakers ask Morel about the half-orc poet whose work provides the cipher for Lirina's encoded correspondence. He has never heard of the poet, despite confirming that the book was published in Agria, and considers the poetry extremely well written. Further examination reveals that monks copied it. Morel identifies [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], where monks publish literary works, brew alcohol, and make other produce.
 
-The party decides that the abbey may hold another copy of the poetry book and potentially the missing key to Lirina's letters. To avoid the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]'s orcs, they choose the most concealed route they can through unfamiliar parts of Agria. They head directly north from Ikiria towards mountainous highlands covered in dense forest. [[locations/world/agria/northlands/grainholm|Grainholm]] lies beyond the woods, with the Thorngate River continuing north towards the sea. The abbey remains their destination; they have not reached it.
+The party decides that the abbey may hold another copy of the poetry book and potentially the missing key to Lirina's letters. To avoid the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]'s orcs, they choose the most concealed route they can through unfamiliar parts of Agria. They head directly north from Ikiria into [[locations/world/agria/highlands|the Highlands]], where dense forest covers the mountains. [[locations/world/agria/northlands/grainholm|Grainholm]] lies beyond the woods, with the Thorngate River continuing north towards the sea. The abbey remains their destination; they have not reached it.
 
 Shortly before entering the woods, the party encounters several jackalweres. [[characters/active-players/deri/characters/akal-dreek|Akal]] enlarges himself, and Arden casts Growth of Animal on Akal's wolf. [[characters/active-players/alessandro/characters/selvar|Selvar]] casts Fireball into the attackers. Steve and [[characters/active-players/john/characters/michaelis|Michaelis]] are caught at its edge but dodge the worst of the blast. The Bonebreakers defeat the jackalweres and recover gems and money, but Akal's wolf is killed in the fighting.
 
@@ -39,7 +39,7 @@ As the creature emerges, the Bonebreakers identify it as a wyvern. Bran's Heroic
 
 Barny then raises the dead wyvern in full view of his companions. Arden sees the strange magic and becomes deeply suspicious. He still trusts Barny enough to withhold an immediate confrontation, but the creature's apparent return to life leaves him uneasy.
 
-Farther through the forest, the Bonebreakers find a giant boar's corpse, apparently about a day dead. Its wounds suggest that swords killed it. Arden casts Speak with Plants on a nearby tree and names it Trevor. The two become friendly, and Arden asks about a damaged hanging branch.
+Farther through the forest, the Bonebreakers find a giant boar's corpse, apparently about a day dead. Its wounds suggest that swords killed it. Arden casts Speak with Plants on a nearby tree and names it [[npcs/highlands/trevor|Trevor]]. The two become friendly, and Arden asks about a damaged hanging branch.
 
 Trevor explains that orcs damaged the branch while fighting the boar, then hurriedly tried to conceal the evidence of the encounter. At the tree's request, Arden cuts off the injured branch and has Steve fashion it into a cudgel. Hoping to return someday, Arden leaves the glass eyes from [[locations/world/agria/southlands/barrowshire/barrow|the Barrow]] in a small nook in Trevor's trunk.
 
@@ -47,7 +47,7 @@ Continuing north, Steve trips over a cord trap. He pulls on the cord and traces 
 
 The following day, the party heads northeast and encounters seven dire wolves. Ulrich uses Speak with Animals to explain that the Bonebreakers are passing through and following the same route as the orcs. The wolves begrudgingly agree to a truce, provided the party leaves immediately. The Bonebreakers move on without fighting them.
 
-Steve notices a trail ahead but does not want to follow it. Arden consults another tree with Speak with Plants and tries to name it Tybalt. The grumpy tree rejects the name and asks to be left alone, but tells him that many orcs use the nearby trail and have passed along it recently.
+Steve notices a trail ahead but does not want to follow it. Arden consults another tree with Speak with Plants and tries to name it [[npcs/highlands/tybalt|Tybalt]]. The grumpy tree rejects the name and asks to be left alone, but tells him that many orcs use the nearby trail and have passed along it recently.
 
 Arden heads up the trail. A trap triggers, dropping something onto him and injuring him. The Bonebreakers have found evidence of recent orc movement along their concealed route, but have not established who those orcs serve. The object that falls on Arden and the trap's wider purpose are **Needs review**.
 
@@ -67,7 +67,7 @@ Arden heads up the trail. A trap triggers, dropping something onto him and injur
 - **The road to Ikiria** — the party deals with the aftermath of the hostage ambush.
 - [[locations/world/agria/southlands/ikiria|Ikiria]] — Lirina is jailed in the dungeons, with Arthur already imprisoned in the city.
 - [[locations/world/agria/southlands/ikiria/flux-academy|Flux Academy]] — Morel reports his research and identifies the abbey lead.
-- **The highlands and forest north of Ikiria** — the route towards Thorngate Abbey, including the jackalwere encounter, wyvern attack, boar remains, and trapped trail. The forest's name is **Needs review**.
+- [[locations/world/agria/highlands|The Highlands]] — the route towards Thorngate Abbey, including the jackalwere encounter, wyvern attack, boar remains, and trapped trail.
 - [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — intended destination, not reached. Grainholm and the Thorngate River provide orientation; no arrival there is established.
 
 ## NPCs and characters involved
@@ -77,8 +77,8 @@ Arden heads up the trail. A trap triggers, dropping something onto him and injur
 - [[npcs/vellure/lirina|Lirina]] — jailed under precautions against escape and contact with Arthur.
 - [[npcs/agria/east-agria-company/commander-smith|Commander Smith]] — assures the party of the prison's security.
 - [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] — completes historical research and identifies the monks' connection to the poetry book.
-- **Trevor** — a tree befriended by Arden that witnessed the orcs' fight with the giant boar.
-- **The second tree** — rejects Arden's proposed name, Tybalt, and describes recent orc use of the trail.
+- [[npcs/highlands/trevor|Trevor]] — a tree befriended by Arden that witnessed the orcs' fight with the giant boar.
+- [[npcs/highlands/tybalt|Tybalt]] — the trailside tree that rejects Arden's proposed name and describes recent orc use of the trail.
 - [[npcs/agria/prince-arthur|Prince Arthur]] — already imprisoned in Ikiria; the party orders that Lirina must not speak with him.
 
 ## Items, magic, and discoveries

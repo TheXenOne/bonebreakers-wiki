@@ -77,10 +77,11 @@ source_sessions:
     69,
     70,
     71,
+    72,
   ]
 ---
 
-The Bonebreakers through [[sessions/session-071|Session 71]]. [[#Sessions 71–80|Jump to the latest events]].
+The Bonebreakers through [[sessions/session-072|Session 72]]. [[#Sessions 71–80|Jump to the latest events]].
 
 Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sessions 21–30|21–30]] · [[#Sessions 31–40|31–40]] · [[#Sessions 41–50|41–50]] · [[#Sessions 51–60|51–60]] · [[#Sessions 61–70|61–70]] · [[#Sessions 71–80|71–80]]
 
@@ -232,7 +233,7 @@ Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sess
 
   **Orcs raid the Mercy and abduct four priests**
 
-  Tracing the kidnappers to Sootmurk's former shrine, the Bonebreakers buy one priest's release and plan to rescue the other three from [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]'s warband.
+  Tracing the kidnappers to Sootmurk's former shrine, the Bonebreakers buy one priest's release and plan to rescue the other three from [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s warband.
 
 - [[sessions/session-025|Session 25]]
 
@@ -518,4 +519,10 @@ Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sess
 
   **A cave stronghold yields the nineteenth cipher page and evidence of a Northlands scheme**
 
-  Orcs divert the Bonebreakers from the abbey route into the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]. Akal conceals their demand for help against dark orcs, then admits lying after the party is nearly killed by arrow defences and otyughs. One otyugh is killed and two surrender. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. Returning under a wooden covering, the party promises the survivors orcs as food, finds a second entrance, and seizes Syndicate communications and payment records. Page 19 of another [[items/poetry-cipher-book|cipher book]] supplies the key to Lirina's corresponding letter, which has not yet been decoded. Maps suggest a Northlands unification scheme without explaining it. The party reaches a river cavern with the cave orcs undefeated, the contraband still underground, and the otyugh bargain unfulfilled. Agatha has not received the findings.
+  Orcs divert the Bonebreakers from the abbey route into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. Akal conceals their demand for help against dark orcs, then admits lying after the party is nearly killed by arrow defences and otyughs. One otyugh is killed and two surrender. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. Returning under a wooden covering, the party promises the survivors orcs as food, finds a second entrance, and seizes Syndicate communications and payment records. Page 19 of another [[items/poetry-cipher-book|cipher book]] supplies the key to Lirina's corresponding letter, which has not yet been decoded. Maps suggest a Northlands unification scheme without explaining it. The party reaches a river cavern with the cave orcs undefeated, the contraband still underground, and the otyugh bargain unfulfilled. Agatha has not received the findings.
+
+- [[sessions/session-072|Session 72]]
+
+  **Gruumsh escapes and Barny's death sends the party to Barrow Spa**
+
+  The Bonebreakers reject [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, honour the otyugh bargain, and recover the contraband. Gruumsh collapses his escape route and gets away. Barny is dug out alive and sees Lirina apparently winning over a prison guard, but bugbears kill him in his sleep after the party leaves the caves. The Bonebreakers put off Thorngate Abbey and head for Barrow Spa with [[quests/minor/active/resurrecting-barny|four days to resurrect him]].

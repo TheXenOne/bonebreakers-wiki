@@ -14,9 +14,9 @@ See also: [[sessions/index|Sessions]]
 
 Falling rocks strike [[characters/active-players/ben-l/characters/arden-sable|Arden]] as he triggers the trap on the forest trail north of [[locations/world/agria/southlands/ikiria|Ikiria]]. Orcs appear in the surrounding trees with bows trained on the Bonebreakers, taking the party completely by surprise. [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] and [[characters/active-players/deri/characters/akal-dreek|Akal]] address them in Chaotic. Steve convinces them that he is an orc raised by humans, although they remain confused about why he and Akal travel with humans.
 
-The orcs offer passage through their territory if the party helps them against the dark orcs. Akal deliberately gives his companions a different account: he claims that the orcs are frightened of the Bonebreakers and are offering a cave for the night. When their leader descends from the trees, Arden tries to look boastful and intimidating, but the orc shows no fear. He leads them into a ravine and pulls aside a curtain of moss that conceals the entrance to a [[locations/world/agria/grey-syndicate-caverns|cave network]]. The party begins to feel uneasy.
+The orcs offer passage through their territory if the party helps them against the dark orcs. Akal deliberately gives his companions a different account: he claims that the orcs are frightened of the Bonebreakers and are offering a cave for the night. When their leader descends from the trees, Arden tries to look boastful and intimidating, but the orc shows no fear. He leads them into a ravine and pulls aside a curtain of moss that conceals the entrance to a [[locations/world/agria/highlands/grey-syndicate-caverns|cave network]]. The party begins to feel uneasy.
 
-Akal scouts inside alone and finds six bedrolls around a campfire, with a map of the caverns beyond. Outside, Arden casts Speak with Plants on the moss, which mostly answers, “I am moss.” It says only one person has entered recently, referring to Akal, and says none of those entering were green. Arden names it Morvald Moss. The others enter, and Akal estimates that the fire has been cold for about a week. Arden relights it.
+Akal scouts inside alone and finds six bedrolls around a campfire, with a map of the caverns beyond. Outside, Arden casts Speak with Plants on the moss, which mostly answers, “I am moss.” It says only one person has entered recently, referring to Akal, and says none of those entering were green. Arden names it [[npcs/highlands/morvald-moss|Morvald Moss]]. The others enter, and Akal estimates that the fire has been cold for about a week. Arden relights it.
 
 Akal says there is an exit at the back and proposes clearing the caverns before resting. Arden remains wary: they supposedly came here to sleep. He stays at the rear as the party enters a passage so narrow that they must walk in single file. A large wooden portcullis slams down behind them, and arrows pour through murder holes above. [[characters/active-players/marta/characters/nila|Nila]] hides while Steve, Arden, and [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] take heavy wounds. Arden throws oil onto the portcullis and sets it alight as the party runs deeper into the caves.
 
@@ -61,8 +61,8 @@ Of two further exits, the Bonebreakers follow the one towards running water. It 
 
 ## Locations visited
 
-- **The trapped forest trail north of Ikiria** — falling rocks and the outside orcs' ambush interrupt the journey towards Thorngate Abbey.
-- [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] — the moss-hidden ravine entrance, entrance camp, murder-hole corridor, otyugh chamber, eastern barracks, storeroom, communications room, map room, and terraced river cavern.
+- [[locations/world/agria/highlands|The Highlands]] — falling rocks and the outside orcs' ambush on a forest trail interrupt the journey towards Thorngate Abbey.
+- [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] — the moss-hidden ravine entrance, entrance camp, murder-hole corridor, otyugh chamber, eastern barracks, storeroom, communications room, map room, and terraced river cavern.
 - **The high forest trail above the barracks** — a second cave entrance reached by Nila through the chimney.
 - [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — intended destination, not reached.
 
@@ -70,7 +70,7 @@ Of two further exits, the Bonebreakers follow the one towards running water. It 
 
 - **Bonebreakers:** Arden, Steve, Akal, Nila, Michaelis, Ulrich, and Barny.
 - **The outside orcs and their leader** — negotiate in Chaotic, guide the party to the cave, permit its rest, and escort its timber-cutting. Their names and allegiance are unknown.
-- **Morvald Moss** — Arden's name for the moss hiding the ravine entrance, questioned with Speak with Plants.
+- [[npcs/highlands/morvald-moss|Morvald Moss]] — Arden's name for the moss hiding the ravine entrance, questioned with Speak with Plants.
 - **Three otyughs** — one killed and two alive after surrender, with one survivor blinded. The survivors provide information and bargain for the cave orcs as food.
 - **The cave orcs** — ten reported by the otyughs. Arrow fire threatens the party, but no individual defender is identified or confronted face to face.
 - [[npcs/vellure/lirina|Lirina]] and [[npcs/agria/princess-agatha|Princess Agatha]] — absent. The recovered cipher and records bear on the investigation for Agatha.
@@ -87,16 +87,17 @@ Of two further exits, the Bonebreakers follow the one towards running water. It 
 
 ## Threads raised this session
 
-- **[[quests/major/active/grey-syndicate-conspiracy|The Syndicate stronghold]]:** **Partially resolved, active.** Its communications room confirms Syndicate use of the caverns. Whether this is the principal base, how its defenders are organised, and what lies beyond the river cavern remain **Still unresolved**.
+- **[[quests/major/active/grey-syndicate-conspiracy|The Syndicate stronghold]]:** **Partially resolved, active.** Its communications room confirms Syndicate use of the caverns. In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Gruumsh One-Tusk reveals himself as the cave commander. The Bonebreakers defeat his defenders in the river cavern and find his quarters and escape route. Whether this is the Syndicate's principal base remains **Still unresolved**.
 - **Lirina's cipher:** **Partially resolved.** Page 19 supplies the key for the corresponding letter. The letter has not yet been decoded, and the earlier cipher pages and other letters remain unresolved. The abbey has not been reached.
 - **The Northlands plan:** **Still unresolved.** The map table suggests unification, but the party has no explanation of the means, participants, or intended outcome.
 - **[[quests/major/active/princess-agathas-secret-patronage|Evidence for Agatha]]:** **Still unresolved.** The party has seized correspondence and payment records, but has not reported its findings. Lirina's imprisonment does not establish that her network is dismantled.
 - **The outside orcs' bargain and Akal's deception:** **Partially resolved.** Akal admits lying about their fear of the party. Help against the dark orcs has not been completed. The groups' identities, allegiance, and any connection to the earlier hostage ambush remain unknown.
 - **The otyugh infections:** **Resolved in Session 71.** Ulrich cures Akal and Arden cures Michaelis before either disease becomes fatal.
-- **The promise to the otyughs:** **Still unresolved.** Two survivors permit passage in exchange for the promise of orcs as food, but the party has not yet fulfilled its promise.
-- **Contraband and records:** **Partially resolved.** The records and emergency payments are taken, while the crates remain underground. The owners and the identities behind the coded payments remain unknown. The place indicated by the “Harromir” trade label is **Needs review**.
+- **The promise to the otyughs:** **Resolved in Session 72.** The Bonebreakers honour the bargain by handing surviving cave orcs over to the two otyughs.
+- **Contraband and records:** **Partially resolved.** The records and emergency payments are taken. The Bonebreakers recover the crates in Session 72. The owners and the identities behind the coded payments remain unknown. The place indicated by the “Harromir” trade label is **Needs review**.
 
 ## Related sessions
 
 - Previous: [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- Next: [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]] — the original cipher book and letter recovered from Lirina.

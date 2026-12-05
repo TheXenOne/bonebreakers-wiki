@@ -64,6 +64,7 @@ source_sessions:
   - 67
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -144,8 +145,9 @@ Cleric of Belenus and Bishop of the Mercy.
 - In [[sessions/session-063|Session 63]], Arden visits the family of a girl Ulrich cured during Ikiria's plague and recruits her sister, [[npcs/ikiria/elizabeth|Elizabeth]], into the Belenite faith. He trains and employs her as a non-combatant acolyte responsible for healing local people and running the rebuilt Temple of Merciful Life. After reaching Harrow, he loudly announces himself as a cleric of Belenus and tells the Anchor & Chain that the party is seeking work.
 - In [[sessions/session-066|Session 66 - Masquerade]], Arden attends Lirina's masquerade openly as a Belenite bishop, blessing the spectators before entering the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] with Ulrich. He tries to promote Belenite healing to a physician, who withdraws in alarm when Arden says a companion is almost capable of resurrecting the dead.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Arden helps calm the darkened ballroom of the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] by revealing his shining holy symbol and casting Bless over the frightened guests. Searching Lirina's bedroom afterwards, he finds the false back in her wardrobe and the covert clothing hidden behind it.
-- In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Arden offers resurrection to the parents of the murdered hostage, but they refuse and end their Belenite subscription. In the forest north of Ikiria, he befriends a tree he names Trevor and learns that orcs killed a giant boar and concealed the evidence. He leaves the Barrow's glass eyes in Trevor's trunk, hoping to return. After witnessing Barny raise a slain wyvern, Arden confirms that it is undead with Detect Evil. His suspicions grow, although his trust in Barny keeps him from confronting him. Another tree reveals an orc-used trail, where Arden triggers a trap that drops an object onto him.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], The trail trap drops rocks onto Arden before orcs guide the party into the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]. Wary of Akal's account, he stays at the rear, then sets the trapping portcullis alight during the arrow ambush. After the retreat, Akal admits lying about the outside orcs' fear, increasing Arden's suspicion of him. Arden protects the entrance camp with a warning trap, cures Michaelis's lethal otyugh disease, and spends his remaining healing magic on his companions.
+- In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Arden offers resurrection to the parents of the murdered hostage, but they refuse and end their Belenite subscription. In the forest north of Ikiria, he befriends a tree he names [[npcs/highlands/trevor|Trevor]] and learns that orcs killed a giant boar and concealed the evidence. He leaves the Barrow's glass eyes in Trevor's trunk, hoping to return. After witnessing Barny raise a slain wyvern, Arden confirms that it is undead with Detect Evil. His suspicions grow, although his trust in Barny keeps him from confronting him. A [[npcs/highlands/tybalt|trailside tree]] tells him orcs use the nearby path, where Arden triggers a trap that drops an object onto him.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], The trail trap drops rocks onto Arden before orcs guide the party into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. Wary of Akal's account, he stays at the rear, then sets the trapping portcullis alight during the arrow ambush. After the retreat, Akal admits lying about the outside orcs' fear, increasing Arden's suspicion of him. Arden protects the entrance camp with a warning trap, cures Michaelis's lethal otyugh disease, and spends his remaining healing magic on his companions.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Arden considers telling his companions about his suspicions of Barny's necromancy when he finds him trapped. He keeps his concerns to himself and tells the others where Barny is. Barny is rescued from the collapse, then killed in a bugbear ambush after the party leaves the caves.
 
 ## Relationships
 
@@ -153,8 +155,8 @@ Cleric of Belenus and Bishop of the Mercy.
 - Closely linked with Bran, Cedric, and Tess. Bran's death becomes a major personal and religious memory for Arden at the Mercy.
 - Arden is now arranging permanent memorials for Bran and Luthien through Michelangelo's statues.
 - Often works alongside [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] on public-facing schemes.
-- Trusts [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]], but is increasingly suspicious of his magic after witnessing the wyvern's reanimation and confirming that it is undead. He has not confronted him.
-- Befriends Trevor, a tree in the forest north of Ikiria, and hopes to return to him.
+- Arden's trust in [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] is tested when he confirms that Barny raised the wyvern. Arden keeps his concerns to himself before Barny's death.
+- Befriends [[npcs/highlands/trevor|Trevor]], a tree in [[locations/world/agria/highlands|the Highlands]], and hopes to return to him.
 - Becomes suspicious of [[characters/active-players/deri/characters/akal-dreek|Akal]] when he admits lying about the outside orcs being frightened of the party.
 
 ## Current status
@@ -217,3 +219,4 @@ Active.
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]

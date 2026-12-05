@@ -15,7 +15,7 @@ See also: [[sessions/index|Sessions]], [[sessions/session-024|Session 24 - Ninja
 
 ## Narrative recap
 
-The Bonebreakers answer [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]'s ransom by preparing a rescue rather than a payment. They leave the church guarded, bring [[npcs/mercy/captain-fardr|Captain Fardr]], buy wine casks for a possible tribute ploy, and send Luthien forward with a charmed orc to test whether Gruumsh can be bluffed. When the gift approach fails, the party commits to a night infiltration of the [[locations/world/agria/southlands/barrowshire/kelfrek-marsh/shrine-of-the-oozing-serpent|old shrine of Mulvis]].
+The Bonebreakers answer [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s ransom by preparing a rescue rather than a payment. They leave the church guarded, bring [[npcs/mercy/captain-fardr|Captain Fardr]], buy wine casks for a possible tribute ploy, and send Luthien forward with a charmed orc to test whether Gruumsh can be bluffed. When the gift approach fails, the party commits to a night infiltration of the [[locations/world/agria/southlands/barrowshire/kelfrek-marsh/shrine-of-the-oozing-serpent|old shrine of Mulvis]].
 
 Frank scouts the complex invisibly and finds more than hostages: a working forge, sleeping orcs, guarded priests, misty catacombs, [[characters/active-players/callum/retainers-followers/krazak-the-silent|Krazak the Silent]] with a horn, and gnomish automaton parts stored inside the shrine. The Bonebreakers use that information to shape the fight before it starts, laying tripwires, preparing grease traps, and setting up sleep and holding magic around the orcs' own movement routes.
 
@@ -74,7 +74,7 @@ The final confrontation begins when Gruumsh and his remaining elite fighters pus
 
 - The kidnapped priests are fully rescued from Gruumsh's shrine. Status: Resolved in Session 25.
 - The stolen church wealth and ransom money are reclaimed. Status: Resolved in Session 25.
-- Gruumsh survives the encounter and is allowed to leave. Status: Still unresolved.
+- **Gruumsh's fate — Partially resolved.** Frank lets Gruumsh leave alive. He returns in [[sessions/session-072|Session 72]] and repays the reprieve by freeing the Bonebreakers from an ambush. He escapes after they reject his alliance and remains at large.
 - Barny's secret use of Krazak's corpse may have later consequences. Status: Needs review.
 
 ## Related sessions

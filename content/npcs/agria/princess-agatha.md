@@ -23,6 +23,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -78,7 +79,8 @@ Pragmatic, politically dangerous, and willing to reward useful service.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Michaelis reveals to the captive Lirina that the party has been in contact with Agatha, but refuses to disclose her location. Lirina says a contract could be made to cooperate with the princess, without making a commitment. No agreement or report to Agatha follows.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers decide Lirina cannot be trusted, reject her alliance, and firmly side with Agatha. They set out towards Ikiria with the intention of leaving Lirina there and attempting contact with Agatha. A fatal hostage ambush interrupts the journey; the intended report remains undelivered.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria and forbid contact with Arthur, then leave to pursue the cipher lead at Thorngate Abbey. Agatha has not yet received their findings.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the investigation reaches the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]. The party seizes communications and payment records and finds the cipher page for one of Lirina's letters. Maps suggest a Northlands scheme without explaining it, and the findings have not been delivered to Agatha.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the investigation reaches the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. The party seizes communications and payment records and finds the cipher page for one of Lirina's letters. Maps suggest a Northlands scheme without explaining it, and the findings have not been delivered to Agatha.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny's death sends the Bonebreakers towards Barrow Spa to seek his resurrection. The report on the Syndicate investigation remains undelivered while the party is diverted.
 
 ## Current status
 
@@ -100,6 +102,7 @@ Alive and in hiding, last seen in Harrow.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Unresolved threads
 

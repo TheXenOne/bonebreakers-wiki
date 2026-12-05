@@ -38,6 +38,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 ---
 
 ## Overview
@@ -68,7 +69,7 @@ The Syndicate is the main hidden enemy behind the Westfort sabotage arc and late
 - [[locations/world/westmarsh/spiders-market|The Spider's Market]]
 - [[locations/world/westmarsh/invasion-fort|The Invasion Fort]]
 - [[locations/world/westmarsh|Westmarsh]]
-- [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] — concealed communications, provisions, contraband, and planning maps north of Ikiria. Whether it is the principal headquarters remains unknown.
+- [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] — a concealed stronghold north of Ikiria where the Bonebreakers seize records and contraband and defeat the defenders commanded by Gruumsh One-Tusk. Whether it is the principal headquarters remains unknown.
 
 ## Allies and enemies
 
@@ -84,7 +85,7 @@ The Syndicate is the main hidden enemy behind the Westfort sabotage arc and late
 - In [[sessions/session-039|Session 39]] and [[sessions/session-040|Session 40]], the party uncovers more of the Syndicate's hidden infrastructure and written evidence.
 - In [[sessions/session-044|Session 44]] to [[sessions/session-046|Session 46]], the Syndicate becomes directly tied to Arthur and succession intrigue in Agria.
 - In [[sessions/session-047|Session 47]], a captured recruiter describes the Syndicate as dispersed across Westmarsh with some Southlands presence, even after the party steals 20,000 gold meant for its operations.
-- In [[sessions/session-053|Session 53]], orcs from Westmarsh seize the Mercy and say they were ordered to delay the Bonebreakers. Kronk also says the earlier kidnapping of priests from the Mercy was Syndicate work, suggesting [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]] may have been working for them.
+- In [[sessions/session-053|Session 53]], orcs from Westmarsh seize the Mercy and say they were ordered to delay the Bonebreakers. Kronk also says the earlier kidnapping of priests from the Mercy was Syndicate work, suggesting [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] may have been working for them.
 - In [[sessions/session-060|Session 60]], [[npcs/necropolis/lord-varek|Lord Varek]] suggests that the Syndicate may be seeking [[npcs/necropolis/valedictus|Valedictus's]] necromantic power or may intend to destroy him. The party has no proof of either motive.
 - In [[sessions/session-063|Session 63]], Kargaz confirms Syndicate support for his war and its promise to give him Westfort if he captured it.
 - In [[sessions/session-064|Session 64]], Agatha suspects the threat extends beyond the Syndicate and sends the party to investigate Arthur's supporters in Kingsport. No wider mastermind has been identified.
@@ -92,11 +93,12 @@ The Syndicate is the main hidden enemy behind the Westfort sabotage arc and late
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], at the Mercy, Selvar's ESP identifies Lirina as Ash. Her thoughts distinguish Lirina from the Grey Khan, but she affirms that Ash is the Khan; the Bonebreakers conclude that they have captured the Syndicate's leader. She admits using Arthur, justifies replacing Westfort's defenders with her army, and says her plans will continue without her. Her genuine hatred of Valedictus opens the possibility of an alliance, which the Bonebreakers have not accepted.
 - In [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly side with Agatha. Later, ninja orcs demand Lirina's release while the Bonebreakers travel towards Ikiria. The ambush ends with a civilian hostage killed and two orcs escaping; Lirina remains captive. The attackers' allegiance is **Needs review** and Syndicate involvement is unconfirmed.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria under warnings of a likely breakout and orders forbidding contact with Arthur. Morel identifies Thorngate Abbey as a lead for the poetry cipher. The Bonebreakers choose a concealed forest route to avoid Syndicate orcs, but find evidence of recent orc activity; the forest orcs' allegiance is unconfirmed.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the Bonebreakers penetrate the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]], where familiar coded messages identify a Syndicate base. They recover page 19 of another [[items/poetry-cipher-book|poetry cipher book]] and take communications, payment records, and emergency payments. The records concern nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose or means. The cave orcs remain undefeated.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the Bonebreakers penetrate the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]], where familiar coded messages identify a Syndicate base. They recover page 19 of another [[items/poetry-cipher-book|poetry cipher book]] and take communications, payment records, and emergency payments. The records concern nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose or means. The cave orcs remain undefeated.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] offers the Bonebreakers an alliance after releasing them from a net ambush at the cave stronghold. They refuse, defeat his defenders, and remove the contraband. Gruumsh escapes. Lirina is seen in prison, apparently winning over one guard.
 
 ## Current status
 
-Active despite Lirina's imprisonment in Ikiria.
+Active across its wider network. The cave stronghold has lost its defenders and contraband, and Lirina remains in prison in Ikiria.
 
 ## Related sessions
 
@@ -117,6 +119,7 @@ Active despite Lirina's imprisonment in Ikiria.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 
 ## Unresolved threads
 
@@ -127,6 +130,6 @@ Active despite Lirina's imprisonment in Ikiria.
 - Whether a force beyond the Syndicate is involved in the Northlands unrest remains unknown.
 - Page 19 supplies the key to Lirina's corresponding letter, but the letter has not yet been decoded. Earlier cipher pages and the other letters remain unresolved, and Thorngate Abbey is still unreached.
 - Whether the ninja orcs who demand Lirina's release act for the Syndicate, and what the two escaped attackers will do next: **Needs review**.
-- The outside orcs' allegiance and relationship to the cave defenders remain unconfirmed. Their offer of passage requires help against dark orcs, and the party has not yet fulfilled that bargain. Whether the network will attempt to free Lirina also remains unresolved.
-- Whether the caverns are the principal headquarters, who commands the cave orcs, and how the pinned estates and Company routes fit the suspected Northlands plan remain unknown.
+- Whether defeating Gruumsh's orcs fulfils the outside orcs' bargain, and how the two groups are connected, remain unclear. Whether Lirina can enlist the guard's help or the network will try to free her remains unresolved.
+- Whether the caverns are the principal headquarters, what authority Gruumsh holds in the Syndicate, and how the pinned estates and Company routes fit the suspected Northlands plan remain unknown.
 - The identities behind the coded payments, the meaning of the seized records, and ownership of the contraband remain unresolved.

@@ -50,7 +50,6 @@ Named NPC pages organised by primary campaign context. Group pages are retained 
 ## Kelfrek Marsh
 
 - [[npcs/kelfrek-marsh/shrine-of-the-oozing-serpent/index|Shrine of the Oozing Serpent]]
-- [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]
 - [[npcs/kelfrek-marsh/orcs-of-the-marsh|The Orcs of Kelfrek Marsh]]
 
 ## Westfort
@@ -77,6 +76,10 @@ Named NPC pages organised by primary campaign context. Group pages are retained 
 - [[npcs/westmarsh/grey-syndicate/index|Grey Syndicate]]
 - [[npcs/westmarsh/king-of-ghouls|King of Ghouls]]
 - [[npcs/westmarsh/kargaz-the-disciplined|Kargaz the Disciplined]]
+
+## The Highlands
+
+- [[npcs/highlands/index|Highlands NPCs]]
 
 ## Harrow
 

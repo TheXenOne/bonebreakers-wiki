@@ -34,7 +34,7 @@ Disciplined, aggressive, and highly coordinated.
 
 ## Affiliations
 
-- [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]
 
 ## Associated locations
 
@@ -61,4 +61,4 @@ Broken as a coherent force. Surviving remnants: Needs review.
 
 ## Unresolved threads
 
-- The fate of the surviving remnants is unclear.
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh]] later leads the defenders of the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. Whether any were survivors of the Kelfrek Marsh warband is **Needs review**.

@@ -25,7 +25,7 @@ The Bonebreakers decide to return to [[locations/world/agria/southlands/mercy|th
 
 Unable to force the trapdoor, the Bonebreakers rest in the stairwell. Frank tries to cook food in the hope that the smell will lure the orcs below, but the trick fails. Steve and Selvar trade shouted insults through the trapdoor until Barny checks again with the crystal ball and sees only one orc directly above it. Barny charms that guard through the crystal ball, convinces him to open the hatch and send word that an invasion is coming from outside, then turns Frank invisible while Ulrich blesses the party.
 
-The assault into the nave is quick. The Bonebreakers burst up from below, Arden and Ulrich hold two orcs in place, and Luthien puts the rest to sleep. After freeing the prisoners, Frank questions one surviving orc, Kronk, who says his force came from [[locations/world/westmarsh|Westmarsh]] over the mountains and was only following orders. Steve kills the other captives as the interrogation continues, including the squad leader Kronk says would know more. Before Steve kills Kronk as well, Kronk reveals that the first priest kidnapping from the Mercy months earlier was also carried out for the Grey Syndicate, suggesting that [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]] may have been working for them.
+The assault into the nave is quick. The Bonebreakers burst up from below, Arden and Ulrich hold two orcs in place, and Luthien puts the rest to sleep. After freeing the prisoners, Frank questions one surviving orc, Kronk, who says his force came from [[locations/world/westmarsh|Westmarsh]] over the mountains and was only following orders. Steve kills the other captives as the interrogation continues, including the squad leader Kronk says would know more. Before Steve kills Kronk as well, Kronk reveals that the first priest kidnapping from the Mercy months earlier was also carried out for the Grey Syndicate, suggesting that [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] may have been working for them.
 
 While Arden is distracted, Barny secretly reanimates the dead squad leader and the party questions him too. The reanimated leader says the orcs were ordered to delay the Bonebreakers. The party cannot yet tell whether the intended delay was meant to keep them away from renewed trouble at [[locations/world/agria/west-fort|Westfort]] or from whatever lies deeper in the Necropolis below the Mercy.
 
@@ -76,7 +76,7 @@ In Barrow Spa, the party stays at [[locations/world/agria/southlands/barrowshire
 - Kronk, a captured orc from Westmarsh. Dead.
 - The reanimated orc squad leader. Dead and briefly questioned after reanimation.
 - [[npcs/mercy/crimson-bishop|The Crimson Bishop]]
-- [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]
 - An unusually intelligent bear following Luthien. Needs review.
 - Twelve insectoid humanoids. Needs review.
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]

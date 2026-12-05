@@ -5,7 +5,7 @@ tags:
   - character
   - player-character
 player: Callum
-status: active
+status: dead
 aliases:
   - characters/callum/characters/barnobuck-the-bizarre
   - Barny
@@ -67,6 +67,7 @@ source_sessions:
   - 67
   - 68
   - 70
+  - 72
 ---
 
 ## Overview
@@ -154,6 +155,7 @@ Magic-user.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Barny ends his act by producing his magical candle, putting out every light in the ballroom and setting off the panic in which Lirina flees and is captured. He flies to the noble whose nightmare he has revealed, who says he does not know why he has such a dream of Audrey's murder and thanks Barny for his discretion. While the others search Lirina's rooms, Barny steals jewellery and artwork. His threats during her interrogation make no impression on her.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Barny uses Dame Silka Voss's alarm whistle from the opposite side of the palace to divert reinforcements and enable the escape. At the Mercy his telescope shows Lirina's nightmare of plague devastating Agria. He challenges her claim to seek stability by asking why she orchestrated the invasion of Westfort.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Barny flies above the forest to meet a wyvern and blinds it before the party kills it. He then openly raises the corpse in front of his companions. Arden grows suspicious, later confirms that the wyvern is undead, and withholds a confrontation despite his increasing concern.
+- In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny pursues [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] into his escape passage and is trapped when Gruumsh collapses it. While waiting to be freed, he uses the crystal ball and sees Lirina apparently winning over a prison guard. Steve digs him out, but bugbears kill Barny in his sleep after the party leaves the caves.
 
 ## Relationships
 
@@ -163,7 +165,7 @@ Magic-user.
 
 ## Current status
 
-Active, accompanied by an undead wyvern he raises openly. Arden has confirmed the creature's nature and is increasingly suspicious, but has not confronted him.
+Dead. The Bonebreakers are travelling to [[locations/world/agria/southlands/barrowshire/barrow-spa|Barrow Spa]] to [[quests/minor/active/resurrecting-barny|resurrect him]] within the four-day window. His undead wyvern continues to assist the party.
 
 ## Related sessions
 
@@ -223,3 +225,4 @@ Active, accompanied by an undead wyvern he raises openly. Arden has confirmed th
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]

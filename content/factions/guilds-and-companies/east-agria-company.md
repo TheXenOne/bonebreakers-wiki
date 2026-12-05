@@ -77,7 +77,7 @@ The Company combines trade power, political influence, and private operational r
 - In [[sessions/session-051|Session 51]], [[npcs/ikiria/vaessa-silvertread|Vaessa Silvertread]] agrees to ask the Company to lift or ease the quarantine because overcrowding is worsening disease in the Plats.
 - In [[sessions/session-063|Session 63]], a Company secretary gives the Bonebreakers an apparent letter from Agatha summoning them to Harrow, and the Company charters _Agatha's Favour_ to transport them there.
 - In [[sessions/session-064|Session 64]], Agatha, Smith, and Nelson meet the Bonebreakers covertly in Harrow and renew the party’s confidential work for Agatha.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], maps in the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] mark Company trade routes alongside roads, rivers, and noble estates. The arrangement suggests a Northlands unification scheme, but does not establish the Company's role or awareness.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], maps in the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] mark Company trade routes alongside roads, rivers, and noble estates. The arrangement suggests a Northlands unification scheme, but does not establish the Company's role or awareness.
 
 ## Current status
 

@@ -78,7 +78,7 @@ Agria is home to the Bonebreakers and the setting for many of the kingdom's most
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the Bonebreakers identify Lirina as Ash and the Grey Khan. She claims her invasions were intended to stabilise Agria, admits using Arthur, and offers cooperation against Valedictus. The party has agreed to no alliance and has yet to report to Agatha.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly commit to Princess Agatha.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria, where Arthur is also imprisoned. The Bonebreakers prohibit contact between them, warn of a likely breakout, and depart to pursue the poetry cipher at Thorngate Abbey without having reported to Agatha.
-- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications and payment records concerning nobles, merchants, and smugglers. A map table suggests a scheme involving Northlands unification without establishing its purpose, method, or participants.
+- In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications and payment records concerning nobles, merchants, and smugglers. A map table suggests a scheme involving Northlands unification without establishing its purpose, method, or participants.
 
 ## Current status
 

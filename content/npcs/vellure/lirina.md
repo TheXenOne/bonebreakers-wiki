@@ -11,6 +11,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 72
 aliases:
   - npcs/velur/lirina
   - Lirina Kartashyan
@@ -35,7 +36,7 @@ Lirina says Arthur adored her and had an intensely hostile relationship with Aga
 
 ## Covert activities
 
-The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. The letter has not yet been decoded, and other missing pages still prevent a full reading of her correspondence. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
+The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. The letter has not yet been decoded, and other missing pages still prevent a full reading of her correspondence. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
 
 Her bedroom wardrobe has a false back concealing dark clothing for covert work, and a secret exit leads to an alley behind the palace. A locked closet contains daggers, poisons, and a disguise kit, all apparently sized for her. The evidence strongly suggests that she is an assassin herself.
 
@@ -51,7 +52,7 @@ Lirina regards Valedictus as an arch-enemy she wants destroyed. Selvar's ESP con
 
 ## Current status
 
-Imprisoned in Ikiria, with contact with Arthur forbidden.
+Imprisoned in Ikiria, with contact with Arthur forbidden. [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] sees her through his crystal ball and she appears to be winning over a guard through conversation.
 
 ## Open questions
 
@@ -63,7 +64,7 @@ Imprisoned in Ikiria, with contact with Arthur forbidden.
 - How she concealed her identity as Ash, and why she wants back the dagger found in her armoury: **Needs review**.
 - The Watch's response to her removal from Vellure.
 - Who sent the ninja orcs to demand her release, and what the two escaped attackers will do next: **Needs review**.
-- Whether a breakout will be attempted, and whether the guards can keep her isolated from Arthur.
+- Whether the guard is magically charmed or simply persuaded is **Needs review**. Whether Lirina can enlist his help or reach Arthur remains unclear.
 
 ## Related sessions
 
@@ -74,3 +75,4 @@ Imprisoned in Ikiria, with contact with Arthur forbidden.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]

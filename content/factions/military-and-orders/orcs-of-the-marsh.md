@@ -24,7 +24,7 @@ source_sessions:
 
 ## Overview
 
-The Orcs of Kelfrek Marsh are the disciplined warband led by [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]] in [[locations/world/agria/southlands/barrowshire/kelfrek-marsh|Kelfrek Marsh]]. Later testimony suggests their raid on the Mercy may have been connected to the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]], though the exact arrangement is unresolved.
+The Orcs of Kelfrek Marsh are the disciplined warband led by [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] in [[locations/world/agria/southlands/barrowshire/kelfrek-marsh|Kelfrek Marsh]]. Later testimony suggests their raid on the Mercy may have been connected to the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]], though the exact arrangement is unresolved.
 
 ## Purpose or role
 
@@ -32,12 +32,12 @@ They act as a local military threat rather than a loose raider band. Their best-
 
 ## Leadership
 
-- [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]] leads the warband.
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] leads the warband.
 - [[characters/active-players/callum/retainers-followers/krazak-the-silent|Krazak the Silent]] served as his lieutenant and horn-bearer before being killed.
 
 ## Notable members
 
-- [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]]
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]
 - [[characters/active-players/callum/retainers-followers/krazak-the-silent|Krazak the Silent]]
 
 ## Associated locations
@@ -59,7 +59,7 @@ They act as a local military threat rather than a loose raider band. Their best-
 
 ## Current status
 
-Broken as a coherent force. [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tusk]] survives, but the group is heavily defeated.
+Broken as a coherent force. [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] survives, but the group is heavily defeated.
 
 ## Related sessions
 
@@ -69,6 +69,5 @@ Broken as a coherent force. [[npcs/kelfrek-marsh/gruumsh-one-tusk|Gruumsh One-Tu
 
 ## Unresolved threads
 
-- The fate of surviving remnants is unknown.
-- Gruumsh's later role after his defeat is not shown.
-- The precise Grey Syndicate connection remains unresolved.
+- [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh]] later commands the defeated defenders of the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. Whether any belonged to his old warband is **Needs review**.
+- The fate of the old warband's remnants and its precise arrangement with the Grey Syndicate remain unresolved.

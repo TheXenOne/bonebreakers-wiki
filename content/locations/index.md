@@ -19,6 +19,7 @@ tags:
 - [[locations/world/agria/southlands|The Duchy of Southlands]]
 - [[locations/world/agria/northlands|The Duchy of Northlands]]
 - [[locations/world/agria/southlands/barrowshire|The Barony of Barrowshire]]
+- [[locations/world/agria/highlands|The Highlands]]
 
 ## Political divisions of the Northlands
 
@@ -54,7 +55,7 @@ tags:
 
 ## Dangerous sites
 
-- [[locations/world/agria/grey-syndicate-caverns|Grey Syndicate Caverns]]
+- [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]
 - [[locations/world/agria/southlands/barrowshire/barrow|The Barrow]]
 - [[locations/world/agria/southlands/barrowshire/tarantella-manor|Tarantella Manor]]
 - [[locations/world/agria/southlands/barrowshire/tarantella-manor/jewellers-sanctum|The Jeweller's Sanctum]]
