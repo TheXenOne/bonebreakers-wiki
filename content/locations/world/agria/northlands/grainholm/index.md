@@ -18,7 +18,7 @@ Grainholm is the central agricultural county of the [[locations/world/agria/nort
 
 The Bonebreakers learn where Grainholm lies while travelling from Harrow to Kingsport, but do not visit it directly.
 
-[[locations/world/agria/highlands|The Highlands]] lie between Grainholm and [[locations/world/agria/southlands/ikiria|Ikiria]]. The Thorngate River continues north towards the sea. The Bonebreakers enter those woods while seeking [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], without an established arrival in the county.
+[[locations/world/agria/highlands|The Highlands]] lie between Grainholm and [[locations/world/agria/southlands/ikiria|Ikiria]]. The Thornwater continues north towards the sea. The Bonebreakers enter those woods while seeking [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], without an established arrival in the county.
 
 ## Notable locations
 

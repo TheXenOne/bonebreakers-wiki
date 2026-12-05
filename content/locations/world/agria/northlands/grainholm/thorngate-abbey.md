@@ -17,7 +17,7 @@ Thorngate Abbey is a monastic community in [[locations/world/agria/northlands/gr
 
 ## Geography and approach
 
-The Bonebreakers choose a concealed overland route north from [[locations/world/agria/southlands/ikiria|Ikiria]] to avoid the Grey Syndicate's orcs. Their route enters the mountainous, densely forested [[locations/world/agria/highlands|Highlands]], with [[locations/world/agria/northlands/grainholm|Grainholm]] beyond the woods and the Thorngate River continuing north towards the sea.
+The Bonebreakers choose a concealed overland route north from [[locations/world/agria/southlands/ikiria|Ikiria]] to avoid the Grey Syndicate's orcs. Their route enters the mountainous, densely forested [[locations/world/agria/highlands|Highlands]], with [[locations/world/agria/northlands/grainholm|Grainholm]] beyond the woods and the Thornwater continuing north towards the sea.
 
 The abbey lies in Grainholm. Its exact site within the county is **Needs review**. The party has not reached it.
 

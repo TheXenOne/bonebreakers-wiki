@@ -207,5 +207,5 @@ Active. The cave defenders are defeated, Gruumsh is at large, and the wider Synd
 - Orcs ambush the party on the trapped forest trail and guide it to the caves, offering passage for help against dark orcs. Their allegiance, relationship to the defenders, and connection to the earlier boar encounter or hostage ambush remain unknown.
 - Whether the caverns are the principal stronghold and what authority Gruumsh has within the network remain unknown. Where his escape route leads is **Needs review**.
 - The map table's intended outcome and the roles of the marked estates and Company routes remain unknown.
-- The identities behind the coded payments and the owners of the contraband remain unknown. The place indicated by the “Harromir” trade label is **Needs review**.
+- The identities behind the coded payments and the owners of the contraband remain unknown. The crates carry [[locations/world/agria/northlands/harrowmere|Harrowmere]] trade markings.
 - Whether defeating Gruumsh's orcs fulfils the outside orcs' request for help against dark orcs is **Needs review**.

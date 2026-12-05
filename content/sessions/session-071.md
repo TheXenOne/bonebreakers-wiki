@@ -36,7 +36,7 @@ The following day, the party cuts down a tree under the outside orcs' escort and
 
 The route reaches a sparsely furnished barracks with daylight falling through a chimney-like opening above. Black cloaks, rope, caltrops, arrows, and other supplies lie around the edges. Arden takes a plain black cloak, and Steve gathers the remaining equipment. Nila climbs the chimney and emerges onto a forest trail on high ground with a wide view, discovering another entrance to the caves. She jumps back down, and Steve and Akal catch her in a cloak. Of the barracks' two onward passages, one smells of dried meat and herbs, while Akal hears running water from the other. The party follows the smell.
 
-The storeroom beyond holds enough locally prepared meat and herbs to feed about twenty orcs for six weeks, or a larger group for less time. Sealed commercial crates bear trade markings reading “Harromir.” The place behind that name is **Needs review**. Opening them reveals contraband, rare dyes, silk, alchemical ingredients, jewellery, and silverware with identifying marks deliberately removed. The Bonebreakers estimate the goods at about 12,000 gold pieces, but leave the crates in place because carrying them out will be difficult.
+The storeroom beyond holds enough locally prepared meat and herbs to feed about twenty orcs for six weeks, or a larger group for less time. Sealed commercial crates bear trade markings from [[locations/world/agria/northlands/harrowmere|Harrowmere]]. Opening them reveals contraband, rare dyes, silk, alchemical ingredients, jewellery, and silverware with identifying marks deliberately removed. The Bonebreakers estimate the goods at about 12,000 gold pieces, but leave the crates in place because carrying them out will be difficult.
 
 Two passages continue from the storeroom, one towards running water and one silent. Following the silent route, the party enters a communications room. Familiar coded messages lie in a desk, and the Bonebreakers realise that they have entered a [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]] lair, perhaps even its principal stronghold. Its place in the wider network is not established.
 
@@ -46,7 +46,7 @@ A brazier in the centre of the room appears to have been used to burn messages a
 
 A passage from the communications room leads to another cavern with a plain wooden table covered in maps. Pins mark roads, rivers, noble estates, and [[factions/guilds-and-companies/east-agria-company|East Agria Company]] trade routes. The arrangement suggests a wider plan involving the unification of the [[locations/world/agria/northlands|Northlands]], but no accompanying explanation reveals its purpose or intended means. The party's interpretation remains a suspicion.
 
-Of two further exits, the Bonebreakers follow the one towards running water. It opens into a natural cavern about eighty feet long, sixty feet wide, and thirty feet high, divided into three terraces among stone columns. A river cuts across the lowest level, with stepping stones providing a crossing. Three exits lead away, while the opening through which the river enters is too low to offer a useful transport route. The party reaches this chamber without yet confronting the cave orcs. [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] remains unreached, and the new evidence has not been delivered to [[npcs/agria/princess-agatha|Agatha]].
+Of two further exits, the Bonebreakers follow the one towards running water. It opens into a natural cavern about eighty feet wide, sixty feet deep, and thirty feet high, divided into three terraces among stone columns. A river cuts across the lowest level, with stepping stones providing a crossing. Two exits lead away, while the opening through which the river enters is too low to offer a useful transport route. The party reaches this chamber without yet confronting the cave orcs. [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] remains unreached, and the new evidence has not been delivered to [[npcs/agria/princess-agatha|Agatha]].
 
 ## Important events
 
@@ -79,7 +79,7 @@ Of two further exits, the Bonebreakers follow the one towards running water. It 
 
 - **[[items/poetry-cipher-book|Poetry cipher book, page 19]]:** intact in the cave copy, matching Lirina's numbered letter. The preceding pages are removed. The letter has not yet been decoded.
 - **Syndicate communications and payment records:** messages concerning nobles, merchants, and smugglers, taken for evidence or possible blackmail. Ten coded emergency-payment packets contain about 10,000 gold pieces in valuables, probably for couriers.
-- **Contraband crates:** about 12,000 gold pieces in goods, left in the storeroom. The trade label “Harromir” has no confirmed identification: **Needs review**.
+- **Contraband crates:** about 12,000 gold pieces in goods, left in the storeroom. The crates carry Harrowmere trade markings.
 - **Pinned maps:** roads, rivers, noble estates, and Company routes suggest a Northlands scheme. Its objective and method remain unknown.
 - **Listening holes:** Akal identifies an acoustic means of monitoring conversations between chambers. Whether anyone overhears the party is unknown.
 - **Disease and cures:** otyugh bites infect Michaelis and Akal with lethal diseases. Arden cures Michaelis, and Ulrich cures Akal. Neither infection remains active.
@@ -94,7 +94,7 @@ Of two further exits, the Bonebreakers follow the one towards running water. It 
 - **The outside orcs' bargain and Akal's deception:** **Partially resolved.** Akal admits lying about their fear of the party. Help against the dark orcs has not been completed. The groups' identities, allegiance, and any connection to the earlier hostage ambush remain unknown.
 - **The otyugh infections:** **Resolved in Session 71.** Ulrich cures Akal and Arden cures Michaelis before either disease becomes fatal.
 - **The promise to the otyughs:** **Resolved in Session 72.** The Bonebreakers honour the bargain by handing surviving cave orcs over to the two otyughs.
-- **Contraband and records:** **Partially resolved.** The records and emergency payments are taken. The Bonebreakers recover the crates in Session 72. The owners and the identities behind the coded payments remain unknown. The place indicated by the “Harromir” trade label is **Needs review**.
+- **Contraband and records:** **Partially resolved.** The records and emergency payments are taken. The Bonebreakers recover the crates in Session 72. The owners and the identities behind the coded payments remain unknown. The crates carry Harrowmere trade markings.
 
 ## Related sessions
 

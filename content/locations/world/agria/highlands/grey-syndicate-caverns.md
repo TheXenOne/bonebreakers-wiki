@@ -38,7 +38,7 @@ A sparsely furnished room beneath the chimney entrance holds plain black cloaks,
 
 ### Storeroom
 
-Locally prepared meat and herbs could feed about twenty orcs for six weeks. Commercial crates hold rare dyes, silk, alchemical ingredients, jewellery, and silverware whose identifying marks have been removed. The Bonebreakers initially leave the crates here and later haul them out through the eastern barracks chimney. The crates bear a trade label reading “Harromir.” Its place of origin is **Needs review**.
+Locally prepared meat and herbs could feed about twenty orcs for six weeks. Commercial crates hold rare dyes, silk, alchemical ingredients, jewellery, and silverware whose identifying marks have been removed. The Bonebreakers initially leave the crates here and later haul them out through the eastern barracks chimney. The crates bear trade markings from [[locations/world/agria/northlands/harrowmere|Harrowmere]].
 
 ### Communications room
 
@@ -52,7 +52,7 @@ A plain wooden table holds maps pinned at roads, rivers, noble estates, and [[fa
 
 ### Terraced river cavern
 
-A natural council chamber about eighty by sixty feet and thirty feet high contains three terraces and numerous stone columns. A fast, shallow river crosses the lowest level, with stepping stones across it. There are three exits, and the river is too shallow and confined for boats. Ledges overlook the entrances, and the pillars and railings give archers cover. Gruumsh's orcs use nets and these elevated positions to ambush the party. Captain Gazra dies here as the Bonebreakers defeat the defenders.
+A natural council chamber about eighty feet wide, sixty feet deep, and thirty feet high contains three terraces and numerous stone columns. A fast, shallow river crosses the lowest level, with stepping stones across it. There are two exits, and the river is too shallow and confined for boats. Ledges overlook the entrances, and the pillars and railings give archers cover. Gruumsh's orcs use nets and these elevated positions to ambush the party. Captain Gazra dies here as the Bonebreakers defeat the defenders.
 
 ### Gruumsh's quarters and escape passage
 

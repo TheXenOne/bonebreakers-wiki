@@ -29,7 +29,7 @@ At [[locations/world/agria/southlands/ikiria/flux-academy|Flux Academy]], the pa
 
 The Bonebreakers ask Morel about the half-orc poet whose work provides the cipher for Lirina's encoded correspondence. He has never heard of the poet, despite confirming that the book was published in Agria, and considers the poetry extremely well written. Further examination reveals that monks copied it. Morel identifies [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], where monks publish literary works, brew alcohol, and make other produce.
 
-The party decides that the abbey may hold another copy of the poetry book and potentially the missing key to Lirina's letters. To avoid the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]'s orcs, they choose the most concealed route they can through unfamiliar parts of Agria. They head directly north from Ikiria into [[locations/world/agria/highlands|the Highlands]], where dense forest covers the mountains. [[locations/world/agria/northlands/grainholm|Grainholm]] lies beyond the woods, with the Thorngate River continuing north towards the sea. The abbey remains their destination; they have not reached it.
+The party decides that the abbey may hold another copy of the poetry book and potentially the missing key to Lirina's letters. To avoid the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]'s orcs, they choose the most concealed route they can through unfamiliar parts of Agria. They head directly north from Ikiria into [[locations/world/agria/highlands|the Highlands]], where dense forest covers the mountains. [[locations/world/agria/northlands/grainholm|Grainholm]] lies beyond the woods, with the Thornwater continuing north towards the sea. The abbey remains their destination; they have not reached it.
 
 Shortly before entering the woods, the party encounters several jackalweres. [[characters/active-players/deri/characters/akal-dreek|Akal]] enlarges himself, and Arden casts Growth of Animal on Akal's wolf. [[characters/active-players/alessandro/characters/selvar|Selvar]] casts Fireball into the attackers. Steve and [[characters/active-players/john/characters/michaelis|Michaelis]] are caught at its edge but dodge the worst of the blast. The Bonebreakers defeat the jackalweres and recover gems and money, but Akal's wolf is killed in the fighting.
 
@@ -68,7 +68,7 @@ Arden heads up the trail. A trap triggers, dropping something onto him and injur
 - [[locations/world/agria/southlands/ikiria|Ikiria]] — Lirina is jailed in the dungeons, with Arthur already imprisoned in the city.
 - [[locations/world/agria/southlands/ikiria/flux-academy|Flux Academy]] — Morel reports his research and identifies the abbey lead.
 - [[locations/world/agria/highlands|The Highlands]] — the route towards Thorngate Abbey, including the jackalwere encounter, wyvern attack, boar remains, and trapped trail.
-- [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — intended destination, not reached. Grainholm and the Thorngate River provide orientation; no arrival there is established.
+- [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — intended destination, not reached. Grainholm and the Thornwater provide orientation; no arrival there is established.
 
 ## NPCs and characters involved
 
