@@ -51,7 +51,7 @@ Militarily serious, proud, and power-focused.
 
 - Commands the marsh orc warband.
 - Former superior of [[characters/active-players/callum/retainers-followers/krazak-the-silent|Krazak the Silent]] before Krazak's death and reanimation.
-- Captain Gazra helps command the cavern defenders until Selvar kills her.
+- Captain Ghazra helps command the cavern defenders until Selvar kills her.
 
 ## Campaign events
 

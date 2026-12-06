@@ -52,7 +52,7 @@ A plain wooden table holds maps pinned at roads, rivers, noble estates, and [[fa
 
 ### Terraced river cavern
 
-A natural council chamber about eighty feet wide, sixty feet deep, and thirty feet high contains three terraces and numerous stone columns. A fast, shallow river crosses the lowest level, with stepping stones across it. There are two exits, and the river is too shallow and confined for boats. Ledges overlook the entrances, and the pillars and railings give archers cover. Gruumsh's orcs use nets and these elevated positions to ambush the party. Captain Gazra dies here as the Bonebreakers defeat the defenders.
+A natural council chamber about eighty feet wide, sixty feet deep, and thirty feet high contains three terraces and numerous stone columns. A fast, shallow river crosses the lowest level, with stepping stones across it. There are two exits, and the river is too shallow and confined for boats. Ledges overlook the entrances, and the pillars and railings give archers cover. Gruumsh's orcs use nets and these elevated positions to ambush the party. Captain Ghazra dies here as the Bonebreakers defeat the defenders.
 
 ### Gruumsh's quarters and escape passage
 

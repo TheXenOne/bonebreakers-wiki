@@ -21,11 +21,11 @@ The Bonebreakers enter the terraced council cavern in the [[locations/world/agri
 
 The commander orders his archers to hold and tells the party to cut itself free. The three in the river climb out as the others get clear of the nets. He reveals himself as [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]], the warlord the Bonebreakers spared after rescuing the Mercy's priests. Gruumsh says sparing them now makes them even and offers an alliance. Selvar briefly considers it, but the rest of the party refuse and fighting breaks out.
 
-The archers fire at [[characters/active-players/ben/characters/ulrich|Ulrich]], who blesses the party while Selvar puts two orcs to sleep. [[characters/active-players/deri/characters/akal-dreek|Akal]] shoots one of the defenders, [[characters/active-players/ben-l/characters/arden-sable|Arden]] throws oil over Captain Gazra, and [[characters/active-players/john/characters/michaelis|Michaelis]] vaults the river with his spear. Ulrich paralyses one orc. [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] casts Fly and crosses the cavern towards Gruumsh, who retreats through the rear doorway.
+The archers fire at [[characters/active-players/ben/characters/ulrich|Ulrich]], who blesses the party while Selvar puts two orcs to sleep. [[characters/active-players/deri/characters/akal-dreek|Akal]] shoots one of the defenders, [[characters/active-players/ben-l/characters/arden-sable|Arden]] throws oil over Captain Ghazra, and [[characters/active-players/john/characters/michaelis|Michaelis]] vaults the river with his spear. Ulrich paralyses one orc. [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] casts Fly and crosses the cavern towards Gruumsh, who retreats through the rear doorway.
 
 Barny follows Gruumsh into what appears to be the warlord's bedroom. Gruumsh strips off his armour to squeeze into a narrow fissure in the wall. Arden follows and starts removing his own armour to help pursue him, but Gruumsh makes it through the several-hundred-foot passage and triggers a trap from the far side. The passage collapses behind him, burying Barny and cutting off the pursuit.
 
-In the council cavern, Gazra wakes one of the sleeping orcs, Steve charges her, and Nila kills a defender from hiding. At Steve's signal, Selvar waits for him to drink a Potion of Fire Resistance and casts Fireball. The blast kills Gazra and three orcs. The party kills the sleeping and paralysed defenders and overcomes the remaining resistance.
+In the council cavern, Ghazra wakes one of the sleeping orcs, Steve charges her, and Nila kills a defender from hiding. At Steve's signal, Selvar waits for him to drink a Potion of Fire Resistance and casts Fireball. The blast kills Ghazra and three orcs. The party kills the sleeping and paralysed defenders and overcomes the remaining resistance.
 
 Arden considers telling the others how uneasy Barny's raising of the dead has made him. He leaves that concern unspoken and tells them Barny is trapped. Steve digs through the rubble from the bedroom. While stuck in the passage, Barny finds an emergency sack containing valuables worth about 10,000 gold pieces that Gruumsh left behind. He also checks on [[npcs/vellure/lirina|Lirina]] through his [[items/party-inventory/crystal-ball|crystal ball]]. She is still imprisoned in [[locations/world/agria/southlands/ikiria|Ikiria]], but appears to be winning over one of her guards simply by talking to him. The party had already warned the prison about a likely breakout and forbidden her contact with Arthur. Whether the guard is under magical influence is **Needs review**.
 
@@ -38,7 +38,7 @@ With four days to bring Barny back, the Bonebreakers put the journey to [[locati
 ## Important events
 
 - Gruumsh springs a net ambush, frees the party in return for his earlier reprieve, and offers an alliance. The Bonebreakers refuse.
-- Gruumsh escapes through a fissure and triggers a collapse that traps Barny. Steve digs him out, while Selvar's Fireball kills Captain Gazra and three defenders.
+- Gruumsh escapes through a fissure and triggers a collapse that traps Barny. Steve digs him out, while Selvar's Fireball kills Captain Ghazra and three defenders.
 - Barny sees Lirina apparently winning over a prison guard. The nature and effect of her influence remain unclear.
 - The party hands surviving cave orcs to the otyughs and hauls the contraband out through the barracks chimney.
 - Bugbears kill Barny in his sleep and badly wound Michaelis. The Bonebreakers divert to Barrow Spa to try to resurrect Barny within four days.
@@ -54,7 +54,7 @@ With four days to bring Barny back, the Bonebreakers put the journey to [[locati
 
 - **Bonebreakers:** Selvar, Nila, Steve, Ulrich, Akal, Arden, Michaelis, and Barny.
 - **Gruumsh One-Tusk** — commands the cave defenders and escapes after the party rejects his alliance.
-- **Captain Gazra and the cave orcs** — hold the council cavern. Gazra is killed by Selvar's Fireball.
+- **Captain Ghazra and the cave orcs** — hold the council cavern. Ghazra is killed by Selvar's Fireball.
 - **The two surviving otyughs** — receive the promised cave orcs.
 - **Lirina and an unnamed prison guard** — Barny observes them remotely. Lirina appears to be winning the guard over.
 - **Bugbears and crab spiders** — ambush the party in separate encounters after it leaves the caverns.
