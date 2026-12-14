@@ -78,10 +78,11 @@ source_sessions:
     70,
     71,
     72,
+    73,
   ]
 ---
 
-The Bonebreakers through [[sessions/session-072|Session 72]]. [[#Sessions 71–80|Jump to the latest events]].
+The Bonebreakers through [[sessions/session-073|Session 73]]. [[#Sessions 71–80|Jump to the latest events]].
 
 Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sessions 21–30|21–30]] · [[#Sessions 31–40|31–40]] · [[#Sessions 41–50|41–50]] · [[#Sessions 51–60|51–60]] · [[#Sessions 61–70|61–70]] · [[#Sessions 71–80|71–80]]
 
@@ -525,4 +526,10 @@ Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sess
 
   **Gruumsh escapes and Barny's death sends the party to Barrow Spa**
 
-  The Bonebreakers reject [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, honour the otyugh bargain, and recover the contraband. Gruumsh collapses his escape route and gets away. Barny is dug out alive and sees Lirina apparently winning over a prison guard, but bugbears kill him in his sleep after the party leaves the caves. The Bonebreakers put off Thorngate Abbey and head for Barrow Spa with [[quests/minor/active/resurrecting-barny|four days to resurrect him]].
+  The Bonebreakers reject [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, honour the otyugh bargain, and recover the contraband. Gruumsh collapses his escape route and gets away. Barny is dug out alive and sees Lirina apparently winning over a prison guard, but bugbears kill him in his sleep after the party leaves the caves. The Bonebreakers put off Thorngate Abbey and head for Barrow Spa with [[quests/minor/completed/resurrecting-barny|four days to resurrect him]].
+
+- [[sessions/session-073|Session 73]]
+
+  **The Grey Khan's offer leads the Bonebreakers to the Royal Chamberlain**
+
+  Judas resurrects Barny in Barrow Spa. The [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]] claims Lirina is free and offers to surrender Arthur if the Bonebreakers destroy Valedictus and his phylacteries. Barny's scrying finds a dead guard in Lirina's former cell. He decodes the nineteenth letter and uncovers a possible contact in the Chamberlain's organisation. The Bonebreakers refuse the offer and trace their reply to [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]. In Kingsport, Lady Miranda agrees to seek an audience with the Queen while Barny and Steve follow the Chamberlain as he leaves carrying a separate coded letter.

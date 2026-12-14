@@ -33,6 +33,7 @@ related_sessions:
   - 69
   - 70
   - 71
+  - 73
 related_locations:
   - The Mercy
   - Necropolis
@@ -83,6 +84,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 73
 ---
 
 ## Overview
@@ -143,6 +145,7 @@ After the rescue from Westmarsh, the party returns to the Mercy in [[sessions/se
 - In [[sessions/session-062|Session 62]], the party obtains eleven Potions of Water Breathing from Erasmus Vale after breaking the siege of Westfort. This removes the practical obstacle that previously forced the Bonebreakers to withdraw from the flooded Sunken Market routes.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the captive [[npcs/vellure/lirina|Lirina]], identified as Ash and the Grey Khan, offers an alliance against the Necropolis's evil. She wants Valedictus destroyed, but the party is divided over cooperating with her.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers decide Lirina cannot be trusted, reject her alliance, and firmly side with Agatha before leaving for Ikiria.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan again asks the Bonebreakers to destroy Valedictus and his phylacteries, offering intelligence on him and the Necropolis. The Bonebreakers refuse the bargain and pursue the Royal Chamberlain lead in Kingsport.
 
 ## Current status
 
@@ -227,6 +230,7 @@ Active, with exploration temporarily deferred.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Loose ends
 

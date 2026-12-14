@@ -5,7 +5,7 @@ tags:
   - character
   - player-character
 player: Callum
-status: dead
+status: active
 aliases:
   - characters/callum/characters/barnobuck-the-bizarre
   - Barny
@@ -68,6 +68,7 @@ source_sessions:
   - 68
   - 70
   - 72
+  - 73
 ---
 
 ## Overview
@@ -131,7 +132,7 @@ Magic-user.
 - In [[sessions/session-038|Session 38]], he puts the fortress's outer guards to sleep, is badly injured in the ensuing fight before Cedric heals him, and uses the crystal ball to confirm that the priests at the Mercy are sick and that Jeremy has returned to the cliffside fort.
 - In [[sessions/session-039|Session 39]], Barny improves the crystal ball and confirms that three priests at the Mercy are dead and more are seriously ill. He helps put thirteen hawks and their goblin riders out of action with Sleep, casts Fly on the invisible Steve during the counterattack, and spies on Jeremy and Ash with the Seer's Dagger. He keeps the crystal-ball evidence about the Mercy's illness from the party.
 - In [[sessions/session-040|Session 40]], Barny leans toward accepting Ash's [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]] offer to investigate the Necropolis. He later uses the crystal ball to confirm Westfort's survival and the devastation of the battlefield, but lies about seeing gravely ill priests because he wants to return to Westmarsh. He gathers Rhian and Rattius before setting out for the Mercy.
-- In [[sessions/session-041|Session 41]], Barny sleeps alone in the lower area of the Mercy despite a voice trying to lure him onward, then uses the Seer's Dagger on Rattius to scout the impossible staircase. He examines Cornelius Vane's maps, identifies the necromantic implications of [[npcs/necropolis/valedictus|Valedictus]]'s work, and reads the soul-binding treatise, gaining `+1` Intelligence.
+- In [[sessions/session-041|Session 41]], Barny sleeps alone in the lower area of the Mercy despite a voice trying to lure him onward, then uses the Seer's Dagger on Rattius to scout the impossible staircase. He examines Cornelius Vane's maps, identifies the necromantic implications of [[npcs/necropolis/valedictus|Valedictus]]'s work, and reads the [[items/valedictus-necromantic-treatise|soul-binding treatise]], gaining `+1` Intelligence.
 - In [[sessions/session-044|Session 44]], Barny casts Invisibility on Rose so she can place poisoned bait for the ancient chimera without being detected.
 - In [[sessions/session-046|Session 46]], he questions [[npcs/agria/prince-arthurs-retinue/wendell|Wendell]], Prince Arthur's secretary, and investigates a captive with Tobold's face who shows no recognition of him. He uses the crystal ball to inspect the Invasion Fort and sees that its war preparations have resumed on a smaller scale, then buys another wand at the Spider's Market.
 - In [[sessions/session-047|Session 47]], Barny and Cyder put the decoy tent's occupants to sleep. He charms the captured recruiter, learning that the Grey Syndicate has no single headquarters, that another invasion is being prepared at the hobgoblin fort, that Gorm sometimes acts as a contact, and that the Necropolis lies roughly fifty miles west of the [[locations/world/westmarsh/spiders-market|Spider's Market]]. He also learns that the secretary was meant to be killed after the planned exchange, then confirms the renewed but reduced invasion preparations at the [[locations/world/westmarsh/invasion-fort|Invasion Fort]] with the crystal ball.
@@ -156,6 +157,7 @@ Magic-user.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Barny uses Dame Silka Voss's alarm whistle from the opposite side of the palace to divert reinforcements and enable the escape. At the Mercy his telescope shows Lirina's nightmare of plague devastating Agria. He challenges her claim to seek stability by asking why she orchestrated the invasion of Westfort.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Barny flies above the forest to meet a wyvern and blinds it before the party kills it. He then openly raises the corpse in front of his companions. Arden grows suspicious, later confirms that the wyvern is undead, and withholds a confrontation despite his increasing concern.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny pursues [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] into his escape passage and is trapped when Gruumsh collapses it. While waiting to be freed, he uses the crystal ball and sees Lirina apparently winning over a prison guard. Steve digs him out, but bugbears kill Barny in his sleep after the party leaves the caves.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas resurrects Barny at the Second Chance. Barny scries on Lirina's former cell and decodes the letter that points to a contact in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s organisation. [[npcs/necropolis/valedictus|Valedictus]] appears in a dream and tells him he achieved immortality through necromancy. In Kingsport, he and Steve find the party's reply to the Khan and a second coded letter, then follow the Chamberlain.
 
 ## Relationships
 
@@ -165,7 +167,7 @@ Magic-user.
 
 ## Current status
 
-Dead. The Bonebreakers are travelling to [[locations/world/agria/southlands/barrowshire/barrow-spa|Barrow Spa]] to [[quests/minor/active/resurrecting-barny|resurrect him]] within the four-day window. His undead wyvern continues to assist the party.
+Alive and active after [[quests/minor/completed/resurrecting-barny|his resurrection]] by Judas. His [[quests/minor/active/barnys-search-for-immortality|search for immortality]] continues.
 
 ## Related sessions
 
@@ -226,3 +228,4 @@ Dead. The Bonebreakers are travelling to [[locations/world/agria/southlands/barr
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

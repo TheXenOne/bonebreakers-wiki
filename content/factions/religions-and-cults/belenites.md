@@ -31,6 +31,7 @@ source_sessions:
   - 63
   - 66
   - 70
+  - 73
 ---
 
 ## Overview
@@ -79,6 +80,7 @@ The faith is associated with healing, public charity, and resistance to undead c
 - In [[sessions/session-063|Session 63]], the party finds the Temple of Merciful Life rebuilt. Arden trains and employs Elizabeth to run it, gather followers, and provide local healing.
 - In [[sessions/session-066|Session 66 - Masquerade]], Arden publicly represents the faith at Lirina's masquerade in the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]], blessing the spectators and attending with Ulrich as a fellow cleric. His attempt to promote Belenite healing alarms a physician when he mentions a companion approaching the ability to resurrect the dead.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the murdered hostage's parents reveal that they are Belenite subscribers who feel betrayed by their daughter's death. They reject Arden's offer of resurrection and leave the faith, accepting only Steve's offer to pay for the funeral. Arden agrees to cancel their subscription.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Mercy's priests report further subscription cancellations after the death of the farmer's daughter. Arden tells them the farmer's fee waiver applies only to his family and instructs them to collect the usual fee on other cancellations.
 
 ## Current status
 
@@ -96,6 +98,7 @@ Active at both the Mercy and the rebuilt Temple of Merciful Life. Elizabeth now 
 - [[sessions/session-063|Session 63]]
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 

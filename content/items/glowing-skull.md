@@ -11,6 +11,7 @@ source_sessions:
   - 46
   - 60
   - 61
+  - 73
 ---
 
 ## Overview
@@ -23,10 +24,11 @@ The glowing skull is a relic found in the Foundation Chamber of [[locations/worl
 - In [[sessions/session-046|Session 46]], [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] trades the skull for masks at the Broken Crown in the Spider's Market.
 - In [[sessions/session-060|Session 60]], Lord Varek reveals that Valedictus has three phylacteries. Barny's Nightmare-Revealing Telescope then shows a powerful spirit dreaming of a glowing skull in lizardfolk hands, convincing the party that the traded skull is one of them.
 - In [[sessions/session-061|Session 61]], Barny clarifies that the figure holding the skull was a lizardfolk shaman from an unidentified clan who was studying it closely.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan writes that the skull left the Broken Crown and travelled north into the marshes of Westmarsh, where a lizardfolk shaman keeps it. This agrees with the keeper Barny saw in the vision.
 
 ## Current status
 
-No longer in the party's possession. It was traded at the Broken Crown, while the later nightmare places it with a lizardfolk shaman from an unidentified clan. How it changed hands, where the shaman is, and why the skull is being studied remain unknown.
+Traded away at the Broken Crown. The Khan places it with a lizardfolk shaman in the marshes of Westmarsh. The shaman's exact location is unknown. The Bonebreakers still suspect it is one of Valedictus's phylacteries.
 
 ## Related sessions
 
@@ -34,10 +36,11 @@ No longer in the party's possession. It was traded at the Broken Crown, while th
 - [[sessions/session-046|Session 46]]
 - [[sessions/session-060|Session 60]]
 - [[sessions/session-061|Session 61]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Open questions
 
-- Where is the skull now?
+- The party later recalled Steve handing the skull directly to a lizardfolk in the Sunken Market. How that account fits the Broken Crown trade is **Needs review**.
 - Who is the lizardfolk shaman studying it, and what clan do they belong to?
 - How can it be destroyed or neutralised if it is a phylactery?
 - Why was it bound with stakes and chains, and who severed them?

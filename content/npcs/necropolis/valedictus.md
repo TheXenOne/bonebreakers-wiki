@@ -14,6 +14,7 @@ source_sessions:
   - 61
   - 68
   - 69
+  - 73
 ---
 
 ## Overview
@@ -22,7 +23,7 @@ Valedictus is an ancient imperial high priest and necromancer who sought dominio
 
 ## Known history
 
-- In [[sessions/session-041|Session 41]], the party finds Valedictus's treatise chained to a plinth in [[locations/world/westmarsh/necropolis/arch-vii|Arch VII]].
+- In [[sessions/session-041|Session 41]], the party finds [[items/valedictus-necromantic-treatise|Valedictus's treatise]] chained to a plinth in [[locations/world/westmarsh/necropolis/arch-vii|Arch VII]].
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] reads the treatise and gains increased intelligence from it.
 - In [[sessions/session-059|Session 59]], Varro describes priests meddling with necromancy in events that appear connected to the empire's downfall.
 - Varro says the priests did something evil in the vault. When the party asks who the priest involved was, he considers the answer too unlucky to speak and instead writes “Valedictus,” implying a connection without explaining precisely what Valedictus did.
@@ -33,6 +34,7 @@ Valedictus is an ancient imperial high priest and necromancer who sought dominio
 - In [[sessions/session-061|Session 61]], Barny clarifies that the probable skull phylactery is being studied closely by a lizardfolk shaman from an unidentified clan.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Lirina names Valedictus as an arch-enemy she wants destroyed. Selvar's ESP confirms her hatred. Her offer to help the Bonebreakers combat the Necropolis's evil remains undecided.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's proposed help against Valedictus because they cannot trust her and firmly side with Agatha.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and all his phylacteries. The Bonebreakers refuse. The letter places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes. After Barny's resurrection, Valedictus appears in his dream and says he achieved immortality through necromancy.
 
 ## Current status
 
@@ -53,6 +55,7 @@ Still in power according to Lord Varek, though the Bonebreakers have not entered
 - [[sessions/session-061|Session 61]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Open questions
 

@@ -7,6 +7,7 @@ parent_location: "[[locations/world/agria/northlands|The Duchy of Northlands]]"
 source_sessions:
   - 64
   - 65
+  - 73
 ---
 
 ## Overview
@@ -26,13 +27,18 @@ After [[npcs/kingsport/corvin-dace|Corvin Dace]]'s arrest on evidence planted by
 
 [[npcs/kingsport/brother-sedge|Brother Sedge]] lives in a simple building across the city from the harbour. His access to Arthur's Palace gives the Bonebreakers their first route inside the prince's circle.
 
+The [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s building houses the office where the Bonebreakers find their returned letter. [[npcs/vellure/lady-miranda|Lady Miranda]], a royal cousin, offers the party hospitality while Frank seeks an audience with the Queen.
+
 ## Campaign events
 
 In [[sessions/session-064|Session 64]], the Bonebreakers arrive after three days of sailing from Harrow. Tess impersonates Wendell Prye to secure Sedge's help entering Arthur's Palace.
 
 In [[sessions/session-065|Session 65]], the palace search reveals Arthur's ties to Lirina and Velluria. Steve tracks Corvin to the entrance of the Royal Chamberlain's building, catches him when he runs, and returns him to the palace. Michaelis plants stolen jewellery on him, and Elswyth's support persuades [[npcs/kingsport/sir-aldric-hale|Sir Aldric Hale]] to arrest him.
 
+In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Frank brings the Bonebreakers into Kingsport under diplomatic cover. Lady Miranda agrees to seek a royal audience after hearing his concerns about the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]. In the Chamberlain's office, Barny and Steve find the party's reply to the Khan and a second coded letter, which the Chamberlain carries away.
+
 ## Related sessions
 
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-065|Session 65]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

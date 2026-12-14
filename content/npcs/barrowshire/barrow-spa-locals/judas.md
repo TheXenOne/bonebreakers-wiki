@@ -14,6 +14,7 @@ source_sessions:
   - 10
   - 11
   - 19
+  - 73
 ---
 
 ## Overview
@@ -48,6 +49,7 @@ Respectable and businesslike.
 ## Campaign events
 
 - Judas becomes especially relevant during the cure-poison and resurrection episodes around [[sessions/session-010|Session 10]], [[sessions/session-011|Session 11]], and the aftermath of [[sessions/session-019|Session 19]].
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas detects a strange aura around Barny and raises concerns about necromancy. Arden vouches for Barny's importance to the Bonebreakers, and Judas resurrects him.
 
 ## Current status
 
@@ -58,7 +60,8 @@ Alive in Barrow Spa.
 - [[sessions/session-010|Session 10]]
 - [[sessions/session-011|Session 11]]
 - [[sessions/session-019|Session 19]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
-- None central.
+- His religious allegiance is unknown. The Bonebreakers see no sign of it at the Second Chance.

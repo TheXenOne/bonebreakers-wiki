@@ -24,6 +24,7 @@ source_sessions:
   - 70
   - 71
   - 72
+  - 73
 ---
 
 ## Overview
@@ -81,6 +82,7 @@ Pragmatic, politically dangerous, and willing to reward useful service.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria and forbid contact with Arthur, then leave to pursue the cipher lead at Thorngate Abbey. Agatha has not yet received their findings.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the investigation reaches the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. The party seizes communications and payment records and finds the cipher page for one of Lirina's letters. Maps suggest a Northlands scheme without explaining it, and the findings have not been delivered to Agatha.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny's death sends the Bonebreakers towards Barrow Spa to seek his resurrection. The report on the Syndicate investigation remains undelivered while the party is diverted.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the decoded letter from Lirina's study says Opal's people watched events in Harrow but had no further information about the hooded figures. The Bonebreakers pursue a possible Syndicate contact in Kingsport and have yet to deliver their findings to Agatha.
 
 ## Current status
 
@@ -103,10 +105,11 @@ Alive and in hiding, last seen in Harrow.
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
 - Who is orchestrating the wider threat to her life remains unknown; her suspicion of a force beyond the Syndicate is unconfirmed.
-- The Bonebreakers have jailed [[npcs/vellure/lirina|Lirina]], identified as Ash and the Grey Khan, in Ikiria but have not yet reported to Agatha. Lirina knows the party can contact the princess without knowing her whereabouts.
+- [[npcs/vellure/lirina|Lirina]] appears to have escaped custody. She knows the Bonebreakers can contact Agatha. It is unknown whether the Syndicate knows who was at the Harrow meeting or where Agatha is now.
 - Arthur would be the only surviving heir if she died, despite the proceedings against him.
 - The precise authorship of the Harrow letter was not explicitly confirmed, although the party successfully found Agatha there.

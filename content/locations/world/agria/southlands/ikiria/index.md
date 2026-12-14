@@ -25,6 +25,7 @@ source_sessions:
   - 64
   - 70
   - 72
+  - 73
 ---
 
 ## Overview
@@ -72,6 +73,7 @@ Ikiria is a tiered coastal metropolis built atop cliffs and around busy docks be
 - In the same session, [[npcs/ikiria/vaessa-silvertread|Vaessa Silvertread]] accepts testimony against the civilian inquisitors, agrees to raise the quarantine problem with the [[factions/guilds-and-companies/east-agria-company|East Agria Company]], and says the city will pay to rebuild [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|the Temple of Merciful Life]].
 - In [[sessions/session-063|Session 63]], the party returns to find Ikiria functional and the temple rebuilt. Reports that Agatha and Commander Smith are both missing lead them to investigate an apparent summons to Harrow.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina, inspect the prison, warn the guards of a likely breakout attempt, and forbid contact with Arthur. Commander Smith assures them of its security. At Flux Academy, Morel reports Fos Imeras's gnomish history and identifies Thorngate Abbey as a lead for Lirina's poetry cipher; the party leaves northwards by a concealed forest route.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Barny scries on Lirina's former cell and finds a dead guard with his throat cut, his sword and keys missing. The Syndicate claims Lirina is free and that it has Arthur.
 
 ## Related sessions
 
@@ -91,6 +93,7 @@ Ikiria is a tiered coastal metropolis built atop cliffs and around busy docks be
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads or mysteries
 
@@ -98,4 +101,4 @@ Ikiria is a tiered coastal metropolis built atop cliffs and around busy docks be
 - The civilian inquisitors active in the Plats have no clear leadership on-page yet, though Vaessa now intends to move against them.
 - Agatha and Smith have been found alive in Harrow, but the threat keeping Agatha in hiding remains unresolved.
 - Arkeus survives long enough to be freed but disappears into an astral disturbance.
-- [[npcs/vellure/lirina|Lirina]] appears to be winning over one of her prison guards when Barny scries on her in [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]. Whether the guard is under magical influence is **Needs review**. Lirina is still in custody and contact with Arthur remains forbidden.
+- The scene in Lirina's former cell supports her apparent escape. Who killed the guard and whether Lirina reached Arthur remain unknown. Arthur's fate and the status of his trial are unknown.

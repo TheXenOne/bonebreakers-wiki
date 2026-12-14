@@ -12,6 +12,7 @@ source_sessions:
   - 70
   - 71
   - 72
+  - 73
 aliases:
   - npcs/velur/lirina
   - Lirina Kartashyan
@@ -22,7 +23,7 @@ aliases:
 
 Lirina Kartashyan is Countess of [[locations/world/agria/northlands/velluria|Velluria]], mistress of the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] in Vellure, and the woman behind [[npcs/westmarsh/grey-syndicate/ash|Ash]] and the [[npcs/westmarsh/grey-syndicate/the-grey-khan|Grey Khan]]. Tall, slender, and beautiful, she has a graceful, poised manner; [[npcs/kingsport/hugh-mallory|Hugh Mallory]] describes her as exceptionally charming and charismatic. She runs a spy network and pursues the ducal seat, treating [[npcs/agria/prince-arthur|Arthur]] as a useful tool. She claims that her violent campaigns serve Agria's stability.
 
-The Bonebreakers know her as an enemy responsible for killing one of their companions, kidnapping children, burning an inn with the party inside, and orchestrating invasions that caused enormous suffering. She invokes Agria's stability to justify her violence while pursuing greater political power. She is imprisoned in [[locations/world/agria/southlands/ikiria|Ikiria]], with guards instructed to prevent contact with Arthur. Her offer of cooperation against [[npcs/necropolis/valedictus|Valedictus]], whom she hates, fails to win their trust: the Bonebreakers reject the alliance and firmly side with [[npcs/agria/princess-agatha|Princess Agatha]].
+The Bonebreakers know her as an enemy responsible for killing one of their companions, kidnapping children, burning an inn with the party inside, and orchestrating invasions that caused enormous suffering. She invokes Agria's stability to justify her violence while pursuing greater political power. She appears to have escaped custody in [[locations/world/agria/southlands/ikiria|Ikiria]], where guards had orders to keep her apart from Arthur. Her offer of cooperation against [[npcs/necropolis/valedictus|Valedictus]], whom she hates, fails to win their trust: the Bonebreakers reject the alliance and firmly side with [[npcs/agria/princess-agatha|Princess Agatha]].
 
 ## Relationship with Arthur
 
@@ -36,7 +37,7 @@ Lirina says Arthur adored her and had an intensely hostile relationship with Aga
 
 ## Covert activities
 
-The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. The letter has not yet been decoded, and other missing pages still prevent a full reading of her correspondence. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
+The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. Barny decodes the letter, which describes Opal's surveillance and refers to a contact in the Royal Chamberlain's organisation. Missing pages still prevent a full reading of the correspondence. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
 
 Her bedroom wardrobe has a false back concealing dark clothing for covert work, and a secret exit leads to an alley behind the palace. A locked closet contains daggers, poisons, and a disguise kit, all apparently sized for her. The evidence strongly suggests that she is an assassin herself.
 
@@ -52,19 +53,19 @@ Lirina regards Valedictus as an arch-enemy she wants destroyed. Selvar's ESP con
 
 ## Current status
 
-Imprisoned in Ikiria, with contact with Arthur forbidden. [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] sees her through his crystal ball and she appears to be winning over a guard through conversation.
+Apparently at large. The Syndicate says Lirina is free, and Barny sees a dead guard in her former cell with his sword and keys missing. Her whereabouts are unknown. The Khan's rejected offer sought her return to Vellure with her title and protection from prosecution.
 
 ## Open questions
 
-- The nineteenth letter has not yet been decoded. The remaining encoded correspondence and the extent of her spy network remain unknown.
+- The writer of the nineteenth letter, the identity of the Chamberlain contact, and the contents of the remaining encoded correspondence are unknown.
 - Whether the cave stronghold's maps suggesting Northlands unification reflect her wider plans, and how the seized payment records fit them.
-- Which plans and forces will continue operating while she is captive.
+- Which plans and forces are still operating, and how much of the network she directs personally.
 - Her precise role in Arthur's decisions and the continuing threat to Agatha.
 - The cause and likelihood of the kingdom-wide plague she fears.
 - How she concealed her identity as Ash, and why she wants back the dagger found in her armoury: **Needs review**.
 - The Watch's response to her removal from Vellure.
 - Who sent the ninja orcs to demand her release, and what the two escaped attackers will do next: **Needs review**.
-- Whether the guard is magically charmed or simply persuaded is **Needs review**. Whether Lirina can enlist his help or reach Arthur remains unclear.
+- How Lirina escaped and who killed the guard remain unknown. The Bonebreakers also do not know whether magic was involved or whether she reached Arthur.
 
 ## Related sessions
 
@@ -76,3 +77,4 @@ Imprisoned in Ikiria, with contact with Arthur forbidden. [[characters/active-pl
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

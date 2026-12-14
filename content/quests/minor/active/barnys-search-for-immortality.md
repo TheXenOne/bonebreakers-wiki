@@ -1,7 +1,7 @@
 ---
 title: Barny's Search for Immortality
 type: campaign-thread
-status: dormant
+status: active
 importance: minor
 tags:
   - campaign-thread
@@ -15,6 +15,7 @@ related_sessions:
   - 23
   - 51
   - 72
+  - 73
 related_locations:
   - Ikiria
   - The Mercy
@@ -30,6 +31,7 @@ source_sessions:
   - 23
   - 51
   - 72
+  - 73
 ---
 
 ## Overview
@@ -47,10 +49,11 @@ Barny states the goal openly in [[sessions/session-018|Session 18]] while the pa
 - In [[sessions/session-023|Session 23]], he continues collecting grimoires and other dangerous texts.
 - In [[sessions/session-051|Session 51]], two false Barnys appear inside [[locations/world/westmarsh/necropolis|the Necropolis]]. One claims it has found the secret to eternal life through faith, which Barny rejects.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], bugbears kill Barny in his sleep after the party leaves the Grey Syndicate Caverns.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas resurrects Barny. That night [[npcs/necropolis/valedictus|Valedictus]] appears in Barny's dream. He discusses the *Treatise on Immortality*, claims he achieved immortality through necromancy, and speaks about raising more undead.
 
 ## Current status
 
-Dormant following Barny's death. The Bonebreakers' immediate goal is to [[quests/minor/active/resurrecting-barny|resurrect him]].
+Active. Barny is alive again and has a possible lead on immortality through necromancy. The dream supplies no verified method.
 
 ## Related characters and NPCs
 
@@ -70,8 +73,10 @@ Dormant following Barny's death. The Bonebreakers' immediate goal is to [[quests
 - [[sessions/session-023|Session 23]]
 - [[sessions/session-051|Session 51]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Loose ends
 
 - Baronbold and the scroll of immortality remain unresolved.
 - The nature of the false Barnys and whether their claims reveal anything real about immortality remain unresolved.
+- Whether Valedictus communicated with Barny through the dream remains unknown.

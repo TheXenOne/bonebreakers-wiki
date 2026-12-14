@@ -67,3 +67,4 @@ Barrow Spa is the capital of Barrowshire and a luxury resort town built around c
 ## Unresolved threads or mysteries
 
 - Barrow Spa remains important to the local economy, but few major local mysteries remain active.
+- What the town's intermediaries knew about the correspondence delivered to the Royal Chamberlain is unknown.

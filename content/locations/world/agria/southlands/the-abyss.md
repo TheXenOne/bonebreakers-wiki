@@ -26,7 +26,7 @@ The Bonebreakers know it as both a practical route into the Necropolis and a dan
 - Around 200 years ago, the site above it was built as a church to Bahal, a healing god.
 - Early worshippers knew of the Abyss, feared it, and regarded it as powerful.
 - The stairway in the basement was built over the older Abyss.
-- A treatise found by Barny describes the Abyss as a kind of stairway to heaven.
+- A [[items/treatise-on-the-abyss|treatise]] found by Barny describes the Abyss as a kind of stairway to heaven.
 
 ## Campaign events
 

@@ -21,7 +21,7 @@ source_sessions:
 
 ## Overview
 
-Wendell is the keeper of the ledger documenting [[npcs/agria/prince-arthur|Prince Arthur's]] meetings with the [[npcs/westmarsh/grey-syndicate/index|Grey Syndicate]]. After testifying against Arthur in [[sessions/session-047|Session 47]], he is likely no longer acting as Arthur's secretary.
+Wendell kept the [[items/wendell-pryes-ledger|ledger]] documenting [[npcs/agria/prince-arthur|Prince Arthur's]] meetings with the [[npcs/westmarsh/grey-syndicate/index|Grey Syndicate]]. After testifying against Arthur in [[sessions/session-047|Session 47]], he is likely no longer acting as Arthur's secretary.
 
 ## Appearance
 

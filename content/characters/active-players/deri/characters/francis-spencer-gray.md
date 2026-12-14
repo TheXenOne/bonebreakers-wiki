@@ -40,6 +40,7 @@ source_sessions:
   - 63
   - 66
   - 67
+  - 73
 ---
 
 ## Overview
@@ -95,6 +96,7 @@ Thief.
 - In [[sessions/session-063|Session 63]], Frank gives [[npcs/ikiria/gilly|Gilly]] enough money to rent an upper-city apartment and dress for high society, asking her to gather information about eligible widows he might pursue. Her report that Agatha remains missing and Commander Smith has also disappeared helps prompt the party's investigation.
 - In [[sessions/session-066|Session 66 - Masquerade]], [[npcs/agria/east-agria-company/captain-winston|Captain Winston]] introduces Frank to a forger, allowing him to secure two masquerade invitations. Posing as a Ramen noble with Steve as his bodyguard, he enters the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] and successfully flirts with an unmarried noblewoman who appears to be a distant royal cousin. Nila takes a letter from her; its contents remain unknown.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Frank speaks with the frightened [[npcs/vellure/lady-miranda|Lady Miranda]], the royal cousin he has been flirting with, and escorts her to her guards. He then joins the search of Lirina's rooms and discovers a secret exit from her bedroom into an alley behind the palace.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Frank persuades Ruby Sunbeam to identify the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] as the recipient of the party's reply to the Khan. Using his diplomatic cover, he brings the party into Kingsport and persuades Lady Miranda to seek an audience with the Queen.
 
 ## Relationships
 
@@ -136,3 +138,4 @@ Active.
 - [[sessions/session-063|Session 63]]
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

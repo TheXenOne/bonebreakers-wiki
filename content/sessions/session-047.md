@@ -83,9 +83,9 @@ The final move is into locked-down [[locations/world/agria/southlands/ikiria|Iki
 - Cyder's Invisibility spells and [[characters/active-players/ben/characters/ulrich|Ulrich]]'s Silence spell shape the raid plan.
 - The party uses an invisible, silenced rabbit as part of the operation.
 - The Bonebreakers seize 20,000 gold in two separate hauls from the decoy operation.
-- [[characters/active-players/laura/characters/rose|Rose]] collects her dragon-scale armour.
+- [[characters/active-players/laura/characters/rose|Rose]] collects her [[items/party-inventory/roses-dragon-scale-armour|dragon-scale armour]].
 - [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] collects his orcish mail.
-- [[characters/active-players/john/characters/michaelis|Michaelis]] commissions a spear for 500 gold pieces.
+- [[characters/active-players/john/characters/michaelis|Michaelis]] commissions [[items/party-inventory/michaelis-springy-spear|a spear]] for 500 gold pieces.
 - The party recovers its stored pre-imperial treasure and evidence from the Mercy.
 - The captured recruiter confirms that the Syndicate has no single headquarters and works through a dispersed network.
 - The captured recruiter also says she cannot confirm who the Grey Khan is.

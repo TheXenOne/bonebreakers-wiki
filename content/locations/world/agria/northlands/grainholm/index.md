@@ -22,7 +22,7 @@ The Bonebreakers learn where Grainholm lies while travelling from Harrow to King
 
 ## Notable locations
 
-- [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — a monastic community and the party's destination in the poetry-cipher investigation.
+- [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] — a monastic community known for publishing and brewing.
 
 ## Related sessions
 

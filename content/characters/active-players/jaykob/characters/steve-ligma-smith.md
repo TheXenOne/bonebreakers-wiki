@@ -41,6 +41,7 @@ source_sessions:
   - 68
   - 70
   - 71
+  - 73
 ---
 
 ## Overview
@@ -90,13 +91,14 @@ Barbarian.
 - In [[sessions/session-055|Session 55]], Steve's sword proves ineffective against the pool serpents; he is badly bitten but resists their poison, fails to pull Fred free, and helps kill the creatures. He then smashes open the counting-house chests, kills one of the snake-men, and uses the chaotic tongue to tell the dark druids that the party does not want a fight.
 - In [[sessions/session-056|Session 56]], he buys a [[items/party-inventory/massive-crossbow|massive crossbow]] that hits hard but is slow to use. During the journey toward Westfort, nine gryphons kill the party's horses, leaving the Bonebreakers to capture two of the creatures as possible mounts.
 - In [[sessions/session-059|Session 59]], Steve tries and fails to lift the immovable soul-bound chest, forces open the barracks doors, and uses his strength to help kill both minotaurs after Michaelis turns the imperial eagle toward them; he also tests the prison portcullis without triggering its pressure plate, opens a hidden trapdoor by pulling a wall sconce, and asks Captain Varro for access to the imperial armoury.
-- Steve takes the [[items/glowing-skull|glowing skull]] from Arch VII's Foundation Chamber in [[sessions/session-041|Session 41]] and trades it for masks at the Broken Crown in [[sessions/session-046|Session 46]]. He later gives the skull to a lizardfolk in the Sunken Market; in [[sessions/session-060|Session 60]], the party strongly suspects it is one of Valedictus's phylacteries.
-- In [[sessions/session-065|Session 65]], he uses his sword to cast Charm Person on [[npcs/kingsport/elswyth-crane|Mistress Elswyth Crane]] after she catches Selvar at a royal seal, then opens and reseals the archive cabinet. He blames [[npcs/kingsport/corvin-dace|Corvin Dace]] for the party's jewellery theft, tracks and captures him, and secures his arrest with Elswyth's support and Michaelis's planted evidence.
+- Steve takes the [[items/glowing-skull|glowing skull]] from Arch VII's Foundation Chamber in [[sessions/session-041|Session 41]] and trades it for masks at the Broken Crown in [[sessions/session-046|Session 46]]. In [[sessions/session-060|Session 60]], the party strongly suspects it is one of Valedictus's phylacteries. The Khan later says the traded skull reached a lizardfolk shaman in the marshes of Westmarsh. Its exact route to the shaman is unknown.
+- In [[sessions/session-065|Session 65]], he uses [[items/party-inventory/steves-sword-of-charm|his sword]] to cast Charm Person on [[npcs/kingsport/elswyth-crane|Mistress Elswyth Crane]] after she catches Selvar at a royal seal, then opens and reseals the archive cabinet. He blames [[npcs/kingsport/corvin-dace|Corvin Dace]] for the party's jewellery theft, tracks and captures him, and secures his arrest with Elswyth's support and Michaelis's planted evidence.
 - In [[sessions/session-066|Session 66 - Masquerade]], Steve poses as Frank's Ramen bodyguard at the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] masquerade. Frank presents a forged invitation and Steve's gift of bear hide and leatherwork before the pair enter the palace.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Steve slips into the servants' quarters during the blackout and physically restrains [[npcs/vellure/lirina|Lirina]] when she runs into the party, then takes her diamond necklace. Rose uses his sword to charm Lord Petran Cask. During Lirina's interrogation he begins preparing to torture her, and the rest of the party stops him.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Steve carries Lirina off the palace balcony and hides with her in the gardens, then charms a checkpoint guard to secure the escape. At the Mercy his questioning, alongside Selvar's ESP, connects Lirina to Ash and Ash to the Grey Khan.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Steve's attempt to give money to the murdered hostage's parents offends them, but they accept his offer to pay for the funeral. Later, protected by Bran's Heroic Aura, he faces a wyvern's failed attack and delivers the killing blow before Barny raises it. He also fashions Trevor's damaged branch into a cudgel for Arden and investigates a cord trap without an obvious result.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], Steve convinces the forest orcs that he is an orc raised by humans while negotiating in Chaotic alongside Akal. In the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]], he pulls Michaelis away from the otyughs with a lasso and later breaks through the burning portcullis, allowing the party to escape the murder-hole corridor. He and Akal obtain the outside orcs' agreement to leave the Bonebreakers alone while they rest.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Steve invisibly follows the party's reply to the Khan through Barrow Spa. In Kingsport, he and Barny find the reply and a second coded letter in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office, then leave to follow the Chamberlain.
 
 ## Relationships
 
@@ -138,3 +140,4 @@ Active.
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

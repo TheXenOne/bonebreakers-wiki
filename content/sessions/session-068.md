@@ -95,7 +95,7 @@ The debate ends without a decision. Lirina remains their prisoner at the Mercy, 
 
 - ESP exposes the failed impersonation and later links Lirina, Ash, and the Grey Khan. Her mental separation of the identities explains the apparently contradictory answers.
 - The [[items/party-inventory/nightmare-revealing-telescope|Nightmare-Revealing Telescope]] shows Lirina fearing a kingdom-wide plague; it does not establish a prophecy or its cause.
-- Steve uses his sword's Charm Person to persuade the checkpoint guard that he saw nothing in the second carriage.
+- Steve uses [[items/party-inventory/steves-sword-of-charm|his sword]] to cast Charm Person and persuade the checkpoint guard that he saw nothing in the second carriage.
 - Voss's whistle becomes the diversion that clears the escape route. Nila takes the head servant's keys, and Rose takes Opal's dagger and key.
 - Lirina confirms her hatred of Valedictus and offers the party the Necropolis's treasure in exchange for help against its evil. The offer is not accepted.
 

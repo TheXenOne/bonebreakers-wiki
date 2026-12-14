@@ -12,10 +12,10 @@ Quests, mysteries, and recurring dangers from across the campaign.
 
 ### Active Threads
 
-- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — The Bonebreakers hold records and the key to one letter. Barny's death delays the abbey search and the report to Agatha.
-- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — The cave defenders are defeated, Gruumsh escapes, and the wider network remains active. Lirina appears to be winning over a prison guard.
+- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — Lady Miranda agrees to seek an audience with the Queen. Agatha still awaits the party's findings.
+- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — Lirina appears to have escaped. The Bonebreakers reject the trade for Arthur and trace their reply to the Royal Chamberlain.
 - [[quests/major/active/necropolis-beneath-the-mercy|Necropolis Beneath the Mercy]]
-- [[quests/major/active/valedictus-and-his-phylacteries|Valedictus and His Phylacteries]] — The Bonebreakers reject Lirina's help because they cannot trust her; the phylacteries remain unsecured.
+- [[quests/major/active/valedictus-and-his-phylacteries|Valedictus and His Phylacteries]] — The Khan's rejected offer places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes.
 
 ### Completed Threads
 
@@ -36,7 +36,7 @@ Quests, mysteries, and recurring dangers from across the campaign.
 
 ### Active Threads
 
-- [[quests/minor/active/resurrecting-barny|Resurrecting Barny]] — The party is racing to reach Barrow Spa before the four-day window closes.
+- [[quests/minor/active/barnys-search-for-immortality|Barny's Search for Immortality]] — Valedictus speaks to Barny in a dream about immortality through necromancy.
 - [[quests/minor/active/sister-aldriths-relic-bounty|Sister Aldrith's Relic Bounty]]
 - [[quests/minor/active/ulrichs-search-for-the-one-true-god|Ulrich's Search for the One True God]]
 - [[quests/minor/active/grazka-and-the-gnolls-of-westmarsh|Grazka and the Gnolls of Westmarsh]]
@@ -47,10 +47,7 @@ Quests, mysteries, and recurring dangers from across the campaign.
 - [[quests/minor/completed/the-mercys-poisoned-well|The Mercy's Poisoned Well]]
 - [[quests/minor/completed/plague-in-ikiria|Plague in Ikiria]]
 - [[quests/minor/completed/the-purified-of-fos-imeras|The Purified of Fos Imeras]]
-
-### Dormant Threads
-
-- [[quests/minor/active/barnys-search-for-immortality|Barny's Search for Immortality]] — On hold after his death.
+- [[quests/minor/completed/resurrecting-barny|Resurrecting Barny]] — Judas brings Barny back in Barrow Spa.
 
 ### Retired Threads
 

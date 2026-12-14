@@ -82,7 +82,7 @@ Sedge escorts the Bonebreakers to the palace and unlocks its door with a key fro
 - Ulrich's mace remains in the [[locations/world/agria/northlands/kingsport/guardhouse|guardhouse safe]], and Nila has secretly taken its key. The guards return the party’s weapons after Corvin’s arrest in [[sessions/session-065|Session 65]]. Status: Resolved in Session 65.
 - [[quests/major/active/princess-agathas-secret-patronage|Agatha's secret patronage]]: the search for Agatha and Smith is resolved; the threat forcing Agatha into hiding remains. Status: Partially resolved, patronage active.
 - [[quests/major/active/grey-syndicate-conspiracy|The wider conspiracy]]: Agatha suspects Arthur and the Syndicate do not explain everything. Venn's referral and Tess's deception open a route into Arthur's circle. Status: Still unresolved, active.
-- Arthur's trial and succession: his fate remains undecided, and Agatha says her death would leave him the only surviving heir. The precise stage of the proceedings: **Needs review**. Status: Still unresolved.
+- Arthur's trial and succession: his fate remains undecided, and Agatha says her death would leave him the only surviving heir. The stage of his trial is unknown. Status: Still unresolved.
 - The Bonebreakers must conceal Agatha's commission and Venn's referral while posing as Arthur's supporters. Sedge has admitted them to the palace, but no supporters inside have yet been identified. Status: Still unresolved.
 - [[quests/major/active/necropolis-beneath-the-mercy|The Necropolis]]: exploration is deferred for Agatha's investigation; its outstanding dangers remain. Status: Active, temporarily deprioritised.
 

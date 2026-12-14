@@ -34,6 +34,7 @@ source_sessions:
   - 70
   - 71
   - 72
+  - 73
 ---
 
 ## Overview
@@ -80,10 +81,11 @@ Leadership is shared and situational rather than strictly formal.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the company jails Lirina in Ikiria and follows Morel's poetry-cipher lead towards Thorngate Abbey. Akal's wolf is killed by jackalweres. Barny openly raises a slain wyvern, increasing Arden's suspicions. The party's concealed forest route reveals recent orc activity and traps before it reaches the abbey.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the company survives the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]' arrow defences and otyughs. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. The party penetrates the stronghold, takes communications and payment records, and finds the cipher page for one of Lirina's letters. Maps suggest a wider Northlands scheme, but the cave orcs remain undefeated and the bargain to feed them to the surviving otyughs is unfulfilled.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], the Bonebreakers refuse [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, and fulfil their bargain with the otyughs. Gruumsh escapes. Bugbears kill Barny after the party leaves the caves, forcing it to divert to Barrow Spa to seek his resurrection.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas brings Barny back. The company rejects the Khan's offer, decodes the letter from Lirina's study, and travels to Kingsport to investigate the Royal Chamberlain and seek an audience with the Queen.
 
 ## Current status
 
-Active as Agatha's covert agents. The company is prioritising its attempt to [[quests/minor/active/resurrecting-barny|resurrect Barny]] before continuing the cipher investigation.
+Active as Agatha's covert agents. The company is pursuing the Chamberlain lead and seeking a royal audience in Kingsport.
 
 ## Related sessions
 
@@ -106,6 +108,7 @@ Active as Agatha's covert agents. The company is prioritising its attempt to [[q
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
@@ -113,6 +116,6 @@ Active as Agatha's covert agents. The company is prioritising its attempt to [[q
 - Its future relationship with Agatha, Arthur, and the Mercy's growing political weight remains unresolved.
 - Whether its captured gryphons can be safely trained and bred as mounts remains unresolved.
 - How the Vellurian Watch will respond to the party's escape remains unresolved.
-- Page 19 supplies the key to one letter. Securing other cipher pages, interpreting the seized records and maps, reporting to Agatha, and preventing Lirina's escape remain unfinished.
+- Barny decodes letter 19. The company still needs to interpret the seized records and maps, identify the Syndicate contact, locate Arthur and Lirina, and report to Agatha.
 - The cave defenders are defeated and the promise to the otyughs is fulfilled. Who holds the caverns after the party's departure and whether the fight satisfies the outside orcs' request remain unresolved.
 - Arden keeps his concerns about Barny's necromancy to himself before Barny's death. The undead wyvern still fights alongside the party.

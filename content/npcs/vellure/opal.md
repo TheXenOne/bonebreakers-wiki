@@ -8,6 +8,7 @@ tags:
 source_sessions:
   - 66
   - 68
+  - 73
 ---
 
 ## Overview
@@ -24,11 +25,14 @@ When Voss tests Rose by asking the attendant's name, Selvar supplies “Opal” 
 
 Selvar puts Opal and the four crossbowmen to sleep when the party resists. Rose takes Opal's dagger and key before the Bonebreakers lock their prisoners in a room and escape with Lirina.
 
+The letter Barny decodes in [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]] says Opal's people watched events in Harrow and gathered intelligence on the Bonebreakers. The letter leaves her personal whereabouts and her watchers' sources unclear.
+
 ## Current status
 
-Last left alive and confined with the other prisoners at the Gilt Palace. Whether she has since been released: **Needs review**.
+Last left alive and confined with the other prisoners at the Gilt Palace. Whether she has since been released is unknown.
 
 ## Related sessions
 
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

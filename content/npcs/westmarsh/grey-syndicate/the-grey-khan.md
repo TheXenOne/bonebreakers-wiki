@@ -6,8 +6,7 @@ tags:
   - syndicate
 aliases:
   - Grey Khan
-status: captured
-primary_location: Ikiria
+status: apparently-at-large
 affiliations:
   - Grey Syndicate
 source_sessions:
@@ -20,11 +19,12 @@ source_sessions:
   - 70
   - 71
   - 72
+  - 73
 ---
 
 ## Overview
 
-The Grey Khan is the leader of the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]], whose support [[npcs/agria/prince-arthur|Prince Arthur]] sought in his plot against Agatha. The Bonebreakers identify the Khan with [[npcs/westmarsh/grey-syndicate/ash|Ash]] and [[npcs/vellure/lirina|Countess Lirina]] through their captive's answers and Selvar's ESP. Lirina keeps these identities distinct in her mind, explaining why a direct question about being the Khan produces an apparent denial. She is imprisoned in Ikiria, but says her plans will continue without her.
+The Grey Khan is the leader of the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]], whose support [[npcs/agria/prince-arthur|Prince Arthur]] sought in his plot against Agatha. The Bonebreakers identify the Khan with [[npcs/westmarsh/grey-syndicate/ash|Ash]] and [[npcs/vellure/lirina|Countess Lirina]] through their captive's answers and Selvar's ESP. Lirina keeps these identities distinct in her mind, explaining why a direct question about being the Khan produces an apparent denial. She appears to have escaped custody in Ikiria. The network has continued to operate through her capture and apparent breakout.
 
 ## Appearance
 
@@ -46,7 +46,7 @@ Ruthless, transactional, and ambitious. Lirina presents herself as a force for A
 
 - [[locations/world/westmarsh/spiders-market|The Spider's Market]]
 - Westmarsh
-- [[locations/world/agria/southlands/ikiria|Ikiria]] — imprisoned as Lirina.
+- [[locations/world/agria/southlands/ikiria|Ikiria]] — where she was held as Lirina before the apparent breakout.
 
 ## Relationships
 
@@ -64,10 +64,11 @@ Ruthless, transactional, and ambitious. Lirina presents herself as a force for A
 - In [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly side with Agatha. Later, ninja orcs demand Lirina in exchange for a farming couple's captive daughter while the Bonebreakers travel towards Ikiria. The girl is killed, most attackers die, and two escape. Lirina remains captive; the ambushers' allegiance is **Needs review**.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, warn the guards of a likely breakout, and prohibit contact with Arthur. They leave to pursue the poetry cipher towards Thorngate Abbey.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the party penetrates the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] and seizes communications and payment records. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key to Lirina's corresponding letter, potentially providing evidence against her. Maps suggest a Northlands scheme but do not explain it.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], a letter signed by the Khan claims Lirina is free and Arthur is with the Syndicate. It offers Arthur in exchange for Valedictus's destruction and protections for Lirina and Ash. The Bonebreakers refuse.
 
 ## Current status
 
-Imprisoned in Ikiria as [[npcs/vellure/lirina|Lirina]], with contact with Arthur forbidden. Barny's scrying suggests she is winning over a prison guard.
+Apparently at large as [[npcs/vellure/lirina|Lirina]]. The party's view of her former cell supports a breakout from Ikiria. How she escaped and where she went are unknown.
 
 ## Related sessions
 
@@ -80,9 +81,10 @@ Imprisoned in Ikiria as [[npcs/vellure/lirina|Lirina]], with contact with Arthur
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
-- How the network operates while its leader is captive.
-- The contents of Lirina's encoded correspondence and the limits of her authority.
+- How the network operated during Lirina's captivity and whether it currently holds Arthur.
+- The remaining encoded correspondence and the limits of Lirina's authority.
 - Who sent the ninja orcs demanding Lirina's release, and what the two escaped attackers will do next: **Needs review**.

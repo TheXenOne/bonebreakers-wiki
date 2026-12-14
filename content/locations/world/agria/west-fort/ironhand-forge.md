@@ -29,7 +29,7 @@ Ironhand Forge is a smithy in [[locations/world/agria/west-fort|Westfort]] known
 
 ## Campaign events
 
-- In [[sessions/session-039|Session 39]], Steve is loaned a charm-deflecting shield here on condition that he helps defend Westfort.
+- In [[sessions/session-039|Session 39]], Steve is loaned a [[items/party-inventory/steves-charm-deflecting-shield|charm-deflecting shield]] here on condition that he helps defend Westfort.
 - Ulrich also secures enchanted plate during the same preparation phase.
 
 ## Related sessions

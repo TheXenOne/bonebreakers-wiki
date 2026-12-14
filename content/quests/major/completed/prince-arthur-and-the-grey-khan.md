@@ -17,6 +17,7 @@ related_sessions:
   - 64
   - 65
   - 68
+  - 73
 related_locations:
   - Road toward Ikiria
   - The Mercy
@@ -37,6 +38,7 @@ source_sessions:
   - 64
   - 65
   - 68
+  - 73
 ---
 
 ## Overview
@@ -93,10 +95,11 @@ The consequences of the conspiracy and arrest for Princess Agatha and the Crown 
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-065|Session 65]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Loose ends
 
-- Arthur's final fate is unresolved.
+- The Grey Syndicate claims to have Arthur. Arthur's fate and the status of his trial are unknown.
 - Ash's claim is accepted after Lirina's interrogation in [[sessions/session-068|Session 68 - Ashes to Ashes]]. The wider network remains part of the [[quests/major/active/grey-syndicate-conspiracy|active Syndicate investigation]].
 - The consequences for Princess Agatha and the Crown remain unknown.
 
@@ -107,3 +110,5 @@ Arthur's arrest remains complete, but his trial and supporters still matter. In 
 In [[sessions/session-065|Session 65]], correspondence and travel records point toward [[npcs/vellure/lirina|Lirina]] and Velluria, while an incomplete letter anticipates Agatha’s disgrace. These discoveries advance the wider investigation without changing Arthur’s arrested status or resolving his trial. Corvin’s arrest is based on jewels planted by the party and does not prove his involvement in Arthur’s conspiracy.
 
 In [[sessions/session-068|Session 68 - Ashes to Ashes]], the party identifies Lirina as Ash and the Grey Khan. She admits treating Arthur as a useful tool but insists his mistakes were his own.
+
+In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims Arthur is with them and offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses. His whereabouts and the succession threat are now part of the [[quests/major/active/grey-syndicate-conspiracy|active investigation]].

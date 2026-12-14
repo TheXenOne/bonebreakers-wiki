@@ -14,6 +14,7 @@ source_sessions:
   - 10
   - 44
   - 47
+  - 73
 ---
 
 ## Overview
@@ -49,6 +50,7 @@ Cheerful, useful, practical, and dependable.
 ## Campaign events
 
 - Ruby is part of the early Barrow Spa economy, handles the party's repeated loot sales, later advises them on imperial coinage in [[sessions/session-044|Session 44]], and hosts them during the Wendell testimony preparations in [[sessions/session-047|Session 47]].
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Guildmaster Reginald gives Ruby the Bonebreakers' reply to the Khan. Ruby passes it to a pixie and, after Frank explains the danger posed by the conspiracy, tells the Bonebreakers it is going to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]].
 
 ## Current status
 
@@ -60,7 +62,8 @@ Alive in Barrow Spa.
 - [[sessions/session-010|Session 10]]
 - [[sessions/session-044|Session 44]]
 - [[sessions/session-047|Session 47]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
-- None central.
+- How much Ruby knew about the message and how its delivery was arranged is unknown.

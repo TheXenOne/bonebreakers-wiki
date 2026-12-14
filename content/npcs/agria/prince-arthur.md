@@ -5,8 +5,7 @@ tags:
   - npc
   - nobility
 aliases: []
-status: arrested
-primary_location: Ikiria
+status: custody-unconfirmed
 affiliations:
   - Crown of Agria
   - Grey Syndicate
@@ -21,6 +20,7 @@ source_sessions:
   - 67
   - 68
   - 70
+  - 73
 ---
 
 ## Overview
@@ -77,10 +77,11 @@ Ambitious, jealous of Agatha, and politically compromised. His correspondence sh
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], [[npcs/vellure/lirina|Lirina]]'s thoughts confirm that she intends at least to become Duchess during his absence. A letter stolen from [[npcs/vellure/lady-miranda|Lady Miranda]] shows that an unidentified writer claiming to be Arthur's friend wants her to speak to [[npcs/agria/prince-arthurs-retinue/wendell|Wendell Prye]] before he gives evidence.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Lirina is identified as Ash and the Grey Khan. She describes Arthur as a useful tool who adored her and resented Agatha, while denying responsibility for his mistakes. Her offer to the party links greater rewards to her becoming Duchess, without any change to Arthur's title or arrested status.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], he remains imprisoned in Ikiria when Lirina is jailed there. The Bonebreakers expressly forbid the guards to let the two speak.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], an offer signed by the Khan claims Arthur is with the Syndicate and promises to deliver the prince alive and provide written testimony against Arthur for treason if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses the deal.
 
 ## Current status
 
-Imprisoned in Ikiria and facing trial. Lirina is also jailed in the city, with the guards ordered never to allow the two to speak. Agatha says he would remain the only surviving heir if she died. The precise stage of the proceedings: **Needs review**.
+Last independently confirmed in custody in Ikiria facing trial. The Grey Syndicate claims it now holds him. Arthur's fate and the status of his trial are unknown.
 
 ## Related sessions
 
@@ -94,10 +95,11 @@ Imprisoned in Ikiria and facing trial. Lirina is also jailed in the city, with t
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
-- Arthur's final fate is unresolved.
+- Whether Arthur is still in custody, how the Syndicate might have reached him, and whether he will face trial remain unresolved.
 - It is still unclear how far knowledge of his conspiracy has spread beyond Smith, the party, and the immediate witnesses.
 - Lirina admits using him, but the extent of her direction of his plans, the purpose of each visit to Velluria, and whether she has abandoned him remain unresolved.
 - Rumours that the Queen intends to close his palace are unconfirmed.

@@ -7,7 +7,8 @@ tags:
 aliases:
   - The Notice Board
 parent_location: "[[locations/world/agria/southlands/barrowshire/barrow-spa|Barrow Spa]]"
-source_sessions: []
+source_sessions:
+  - 73
 ---
 
 ## Overview
@@ -25,11 +26,11 @@ The Notice Board is a public board in [[locations/world/agria/southlands/barrows
 
 ## Campaign events
 
-- No specific events are currently tied directly to the Notice Board. Needs review.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], an offer signed by the Khan appears on the town notice board. The Bonebreakers return it with their refusal written on the back and watch a boy collect it for Guildmaster Reginald.
 
 ## Related sessions
 
-- Needs review.
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads or mysteries
 

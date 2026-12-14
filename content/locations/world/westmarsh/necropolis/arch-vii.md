@@ -35,7 +35,7 @@ Past the camp, the party finds an inverted room with an imperial eagle set into 
 
 ## Valedictus's chamber
 
-Deeper in is a level chamber with smooth walls and a stone plinth. Chained to the plinth is an iron-bound book covered in soul-binding sigils, surrounded by eight iron plates marked with compulsion runes and numbered one to eight.
+Deeper in is a level chamber with smooth walls and a stone plinth. Chained to the plinth is [[items/valedictus-necromantic-treatise|an iron-bound book]] covered in soul-binding sigils, surrounded by eight iron plates marked with compulsion runes and numbered one to eight.
 
 [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] reads the book, a necromantic treatise by Valedictus, and gains increased intelligence from it.
 

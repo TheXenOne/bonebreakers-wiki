@@ -17,7 +17,7 @@ See also: [[sessions/index|Sessions]], [[sessions/session-037|Session 37 - Drums
 
 [[characters/active-players/laura/characters/rose|Rose]]'s reconnaissance of [[locations/world/westmarsh/invasion-fort|The Invasion Fort]] pays off immediately. Still invisible and flying, she slips through a high skylight into the cliffside stronghold and finds a forge producing weapons, soldiers in the main hall, and a planning room dominated by maps of Westmarsh and East Agria. A hawk feather matching the one tied to [[characters/active-players/david/characters/tobold-took|Tobold]]'s abduction proves the kidnappings and the army are connected.
 
-Unable to find the fort's hidden section, Rose creates chaos instead: she throws oil into the forge, kills several hobgoblins in the explosion, steals the invasion maps and papers, and escapes. Luthien and Selvar translate the documents for the party, confirming that [[locations/world/agria/west-fort|Westfort]] is a near-term target. The Bonebreakers decide the visible garrison may be vulnerable enough to strike before the army moves.
+Unable to find the fort's hidden section, Rose creates chaos instead: she throws oil into the forge, kills several hobgoblins in the explosion, steals the [[items/invasion-fort-maps-and-battle-plans|invasion maps and papers]], and escapes. Luthien and Selvar translate the documents for the party, confirming that [[locations/world/agria/west-fort|Westfort]] is a near-term target. The Bonebreakers decide the visible garrison may be vulnerable enough to strike before the army moves.
 
 The raid begins well. Ulrich blesses the party, Barny puts the outer guards to sleep, Rose opens the gate from inside, and Selvar drops the main-hall hobgoblins with magic. That success draws several hobgoblin officers into the hall, turning the assault into a much rougher fight that leaves several party members badly hurt. The Bonebreakers still win, loot gold and powerful arms from the fallen, and press deeper until they catch a crowned hobgoblin opening a secret passage.
 
@@ -74,7 +74,7 @@ The return to Westfort brings a second crisis. A letter from [[locations/world/a
 
 - The fortress plans confirm an invasion of Agria and an attack on Westfort.
 - The recovered hawk feather ties the kidnappings to the fortress network.
-- The party loots 3,000 gold pieces, a `+2` shield, and `+2` armour.
+- The party loots 3,000 gold pieces. Ulrich takes a [[items/party-inventory/ulrichs-plus-two-shield|+2 shield]], and Selvar takes [[items/party-inventory/selvars-plus-two-armour|+2 armour]].
 - The last jar of dragon grease is used to seal off the hidden passage.
 - Dr. Erasmus Vale identifies a potion of flying and sells antitoxins and healing potions.
 - The Crown of Bomfluke is sent toward the Mercy as protection against poison.

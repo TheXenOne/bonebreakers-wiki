@@ -79,7 +79,7 @@ By Day 193 the Bonebreakers hold the Countess of Velluria captive in her own pal
 - Lirina wants back a dagger found in the armoury. Its nature and significance: **Needs review**.
 - Miranda's letter comes from an unidentified writer claiming to be Arthur's friend, urging her to speak to Wendell before he gives evidence.
 - One encoded message is intended for the Grey Khan, warning that the Bonebreakers are known to be operating in the Northlands and are expected at the masquerade.
-- Rose casts Charm Person on Petran through Steve's sword.
+- Rose casts Charm Person on Petran through [[items/party-inventory/steves-sword-of-charm|Steve's sword]].
 
 ## Threads raised this session
 

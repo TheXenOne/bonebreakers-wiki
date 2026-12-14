@@ -68,16 +68,17 @@ With four days to bring Barny back, the Bonebreakers put the journey to [[locati
 
 ## Threads raised this session
 
-- **[[quests/minor/active/resurrecting-barny|Resurrecting Barny]]** — **Still unresolved.** The party is heading for Barrow Spa with four days to bring him back. It has yet to reach town or arrange the resurrection.
+- **[[quests/minor/completed/resurrecting-barny|Resurrecting Barny]]** — **Resolved in Session 73.** The party sets out for Barrow Spa with four days to bring him back. Judas resurrects him after they reach town.
 - **[[quests/major/active/grey-syndicate-conspiracy|The cave stronghold]]** — **Partially resolved.** Gruumsh is identified as the cave commander and the party defeats his defenders and recovers the contraband. He escapes, and the party leaves without establishing lasting control. His precise arrangement with the Syndicate remains unclear.
 - **The otyugh bargain** — **Resolved in Session 72.** The Bonebreakers hand surviving cave orcs over to the two otyughs in exchange for passage.
 - **The forest orcs' request** — **Still unresolved.** It remains unclear whether defeating Gruumsh's defenders satisfies the request for help against dark orcs or how either group relates to the earlier hostage ambush.
-- **Lirina's custody** — **Still unresolved.** She is still in prison when Barny observes her. Whether the guard is magically charmed, persuaded, or able to help her is **Needs review**.
-- **[[quests/major/active/princess-agathas-secret-patronage|Evidence for Agatha]]** — **Still unresolved.** The party holds the cave records and the key to one letter, which it has yet to decode. The abbey search is on hold and the report has yet to reach Agatha.
+- **Lirina's custody** — **Partially resolved.** She is still in prison when Barny observes her. The Khan claims she is free in [[sessions/session-073|Session 73]], and Barny finds a dead guard in her former cell. Whether magic was involved is unknown.
+- **[[quests/major/active/princess-agathas-secret-patronage|Evidence for Agatha]]** — **Still unresolved.** The party holds the cave records and the key to one letter, which it has yet to decode. The abbey search is on hold and the report has yet to reach Agatha. Barny decodes the letter in [[sessions/session-073|Session 73]].
 - **Arden's suspicions about Barny** — **Still unresolved.** Arden says where Barny is trapped without raising his concerns about the necromancy. The wyvern still aids the party after Barny's death. Who can direct it is **Needs review**.
 
 ## Related sessions
 
 - Previous: [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- Next: [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 - [[sessions/session-025|Session 25 - A Deal with Gruumsh (And Other Bad Ideas)]] — Frank spares Gruumsh after the fight at the shrine.
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]] — the party jails Lirina, learns of Thorngate Abbey, and sees Barny raise the wyvern.

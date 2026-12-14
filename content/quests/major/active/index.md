@@ -6,7 +6,7 @@ tags:
 
 Ongoing major campaign threads with unresolved objectives or active consequences.
 
-- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — The Bonebreakers hold records and the key to one letter. Barny's death delays the abbey search and the report to Agatha.
-- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — The cave defenders are defeated, Gruumsh escapes, and the wider network remains active. Lirina appears to be winning over a prison guard.
+- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — Lady Miranda agrees to seek an audience with the Queen. Agatha still awaits the party's findings.
+- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — Lirina appears to have escaped. The Bonebreakers reject the trade for Arthur and trace their reply to the Royal Chamberlain.
 - [[quests/major/active/necropolis-beneath-the-mercy|Necropolis Beneath the Mercy]]
-- [[quests/major/active/valedictus-and-his-phylacteries|Valedictus and His Phylacteries]] — The Bonebreakers reject Lirina's help because they cannot trust her; the phylacteries remain unsecured.
+- [[quests/major/active/valedictus-and-his-phylacteries|Valedictus and His Phylacteries]] — The Khan's rejected offer places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes.

@@ -8,4 +8,4 @@ Published session pages are listed at [[sessions/index|Sessions]].
 
 Most recent session:
 
-- [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]

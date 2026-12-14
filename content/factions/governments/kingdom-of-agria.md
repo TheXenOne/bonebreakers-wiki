@@ -31,6 +31,7 @@ source_sessions:
   - 69
   - 70
   - 71
+  - 73
 ---
 
 ## Overview
@@ -79,6 +80,7 @@ Agria is home to the Bonebreakers and the setting for many of the kingdom's most
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly commit to Princess Agatha.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria, where Arthur is also imprisoned. The Bonebreakers prohibit contact between them, warn of a likely breakout, and depart to pursue the poetry cipher at Thorngate Abbey without having reported to Agatha.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications and payment records concerning nobles, merchants, and smugglers. A map table suggests a scheme involving Northlands unification without establishing its purpose, method, or participants.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims to hold Arthur. The Bonebreakers trace its correspondence to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office and ask Lady Miranda to seek an audience with the Queen.
 
 ## Current status
 
@@ -96,8 +98,10 @@ Active, with the royal succession threatened by Arthur's conspiracy and the Grey
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads
 
 - How much [[npcs/agria/queen-audrey-ii|Queen Audrey II]] knows about Arthur's plot is still unknown.
 - The long-term effect of the Arthur evidence on succession remains unresolved.
+- Arthur's fate and the status of his trial are unknown. The extent of the Syndicate's reach into the Chamberlain's organisation remains unclear.

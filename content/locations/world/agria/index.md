@@ -21,6 +21,7 @@ source_sessions:
   - 68
   - 70
   - 71
+  - 73
 ---
 
 ## Overview
@@ -33,7 +34,7 @@ Agria is ruled by [[npcs/agria/queen-audrey-ii|Queen Audrey II]], with regional 
 
 The Southlands are the duchy of [[npcs/agria/princess-agatha|Princess Agatha]], the Queen's daughter and recognised heir. Its major coastal city, [[locations/world/agria/southlands/ikiria|Ikiria]], is also Agatha's seat as mayor and home to the [[factions/guilds-and-companies/east-agria-company|East Agria Company]], which she governs. Farther west, [[locations/world/agria/southlands/barrowshire|the Barony of Barrowshire]] includes [[locations/world/agria/southlands/barrowshire/barrow-spa|Barrow Spa]]. The Bonebreakers hold [[locations/world/agria/southlands/mercy|the Mercy]], a former enemy cathedral in the countryside northwest of Ikiria. On the western frontier, [[locations/world/agria/west-fort|Westfort]] guards the crossing of the [[locations/world/agria/west-flow-river|West Flow River]] into [[locations/world/westmarsh|Westmarsh]].
 
-The Northlands lie north of the Southlands. [[npcs/agria/prince-arthur|Prince Arthur]], Agatha's younger brother, holds the ducal title, although he is under arrest and awaiting trial for plotting against her. The region's known political divisions are:
+The Northlands lie north of the Southlands. [[npcs/agria/prince-arthur|Prince Arthur]], Agatha's younger brother, holds the ducal title. His arrest for plotting against her exposed a dispute over the succession. The region's known political divisions are:
 
 - **[[locations/world/agria/northlands/kingsport|Kingsport]]:** Agria's wealthy capital and a city-state in its own right, dominated by the Queen's Palace and Arthur's Palace. It lies northwest of Ikiria and almost directly north of Barrow Spa.
 - **[[locations/world/agria/northlands/velluria|Velluria]]:** the western county, ruled by [[npcs/vellure/lirina|Lirina]], Countess of Velluria. It contains [[locations/world/agria/northlands/velluria/vellure|Vellure]], where she has a palace, about one day's travel from Kingsport. Kingsport itself is outside the county.
@@ -54,7 +55,7 @@ Agatha has asked the Bonebreakers to investigate the wider Northlands conspiracy
 
 - [[npcs/agria/queen-audrey-ii|Queen Audrey II]] reigns as monarch.
 - [[npcs/agria/princess-agatha|Princess Agatha]] is the heir and the Bonebreakers’ secret patron, directing their investigation while she remains in hiding.
-- [[npcs/agria/prince-arthur|Prince Arthur]], Duke of the Northlands, awaits trial after the party exposes his plot against Agatha.
+- [[npcs/agria/prince-arthur|Prince Arthur]], Duke of the Northlands, was arrested after the party exposed his plot against Agatha. His current custody is unconfirmed.
 
 ## Campaign events
 
@@ -67,6 +68,7 @@ Agatha has asked the Bonebreakers to investigate the wider Northlands conspiracy
 - In [[sessions/session-066|Session 66 - Masquerade]], the party enters Lirina's masquerade at the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]]. She appears to recognise the Bonebreakers. Nila hears rumours that the countess wants Arthur's place, but no change to his position is confirmed.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria, with contact between her and Arthur forbidden. The Bonebreakers pursue her poetry cipher towards [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], travelling through [[locations/world/agria/highlands|the Highlands]] north of the city. Grainholm lies beyond the woods, with the Thornwater continuing north towards the sea.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the route towards the abbey leads into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] in the wooded highlands north of Ikiria. Recovered communications and payment records concern nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining it.
+- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims Lirina is free and that it holds Arthur. The Bonebreakers return to Kingsport to investigate the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] and seek an audience with Queen Audrey II.
 
 ## Related sessions
 
@@ -82,9 +84,10 @@ Agatha has asked the Bonebreakers to investigate the wider Northlands conspiracy
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
 
 ## Unresolved threads or mysteries
 
 - The full reach of the Grey Syndicate inside Agrian politics remains unresolved.
-- Arthur's upcoming trial, the wider threat to Agatha, and the political consequences for the Northlands remain unresolved.
+- Arthur's fate and the status of his trial are unknown. The wider threat to Agatha and the political consequences for the Northlands remain unresolved.
 - The cause and seriousness of Queen Audrey's reported illness remain unclear.
