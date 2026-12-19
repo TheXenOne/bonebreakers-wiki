@@ -33,6 +33,7 @@ related_sessions:
   - 71
   - 72
   - 73
+  - 74
 related_locations:
   - Fos Imeras
   - Ikiria
@@ -87,6 +88,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -115,11 +117,12 @@ The party first meets Agatha as a stranded noble on [[locations/world/fos-imeras
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, inspect the prison, warn of a likely breakout, and prohibit contact with Arthur. Smith assures them that it is the safest available prison. Morel traces the poetry cipher to monastic copying and identifies [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The party takes a concealed route north to avoid Syndicate orcs, but trees reveal recent orc activity; those orcs' allegiance is unconfirmed. The abbey has not been reached and no report to Agatha has been delivered.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], orcs lead the party into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] after offering passage in exchange for help against dark orcs. Akal conceals the terms, then admits lying after the party is badly hurt by arrow defences and otyughs. Beyond them, familiar coded messages reveal a Syndicate stronghold. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key for Lirina's matching letter. The Bonebreakers take emergency funds, correspondence, and payment records concerning nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose. The party reaches the river cavern with the contraband still underground. Agatha has yet to receive the findings.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], the party defeats the cave defenders and removes the contraband while Gruumsh One-Tusk escapes. Barny's scrying suggests Lirina is winning over a guard. After bugbears kill him, the Bonebreakers divert to Barrow Spa to seek his resurrection, delaying the abbey search and the report to Agatha.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Barny decodes the nineteenth letter, which describes Opal's surveillance and points to a contact in the Chamberlain's organisation. The Bonebreakers reject the Khan's trade, trace their reply to the Chamberlain's office, and return to Kingsport. Lady Miranda agrees to request an audience with the Queen. Barny and Steve follow the Chamberlain when he leaves carrying a second coded letter.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Barny decodes the nineteenth letter, which describes Opal's surveillance and points to a contact in the Chamberlain's organisation. The Bonebreakers reject the Khan's trade, trace their reply to the Chamberlain's office, and return to Kingsport. Lady Miranda agrees to request an audience with the Queen. Barny and Steve follow the Chamberlain when he leaves carrying a second coded letter.
+- In [[sessions/session-074|Session 74]], Miranda reports that the Chamberlain turned down her request for an audience. Nila hears rumours of Audrey's failing health. Barny learns that the Chamberlain and Corvin gathered information for Opal, whom the party captures with a message for the Syndicate.
 
 ## Current status
 
-Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findings. Lady Miranda has agreed to seek a royal audience so the party can warn Queen Audrey. Barny and Steve are following the Royal Chamberlain while the abbey search remains on hold.
+Active. Agatha remains in hiding and has yet to receive the party's findings. Miranda doubts the Queen will see them. The Bonebreakers have reached Thorngate Abbey and located the third copy of the cipher book.
 
 ## Consequences
 
@@ -137,6 +140,7 @@ Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findin
 - Taking Lirina towards Ikiria brings a hostage demand for her release. The road ambush ends with a civilian hostage killed and Lirina still captive; the attackers' allegiance is unclear.
 - The scene in Lirina's former cell suggests a breakout. The Syndicate's claim to have Arthur threatens the trial if true.
 - The decoded letter describes Opal's surveillance around Harrow, and the party's reply to the Khan reaches the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office. Frank seeks a royal audience through Lady Miranda.
+- The Chamberlain is now undead under Barny's orders. Opal's account distinguishes the Velvet Hand from the Syndicate. The message she was taking to Harrow remains unread.
 
 ## Related characters and NPCs
 
@@ -173,6 +177,7 @@ Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findin
 - [[factions/guilds-and-companies/east-agria-company|East Agria Company]]
 - [[factions/other/bonebreakers|Bonebreakers]]
 - [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]
+- [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]]
 
 ## Related sessions
 
@@ -194,7 +199,8 @@ Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findin
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Loose ends
 
@@ -207,7 +213,7 @@ Active. Agatha remains in hiding and has yet to receive the Bonebreakers' findin
 - The noble's nightmare of Audrey's murder has no confirmed connection to a plot; he says he does not know why he has such a dream.
 - Elswyth supports the party while charmed. The consequences of Corvin's false arrest and the fate of the letters he took remain unresolved.
 - What “Smith already knows” means, including which Smith is meant, remains unclear.
-- Queen Audrey II's reported illness remains unexplained: **Needs review**.
+- The Queen's prognosis is unknown.
 - Agatha's personal authorship of the letter was not explicitly confirmed, although the summons led to her.
 - The recovered records may provide evidence or blackmail material, but the identities behind the coded payments and their connection to the threat against Agatha remain unknown.
-- The Chamberlain's role, the danger to the Crown, and the contents and destination of the second coded letter are unknown. The contact named only by their connection to his office remains unidentified.
+- Who supplied the coded message for the Syndicate in Harrow and which informant the nineteenth letter refers to are unknown.

@@ -24,7 +24,7 @@ The glowing skull is a relic found in the Foundation Chamber of [[locations/worl
 - In [[sessions/session-046|Session 46]], [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] trades the skull for masks at the Broken Crown in the Spider's Market.
 - In [[sessions/session-060|Session 60]], Lord Varek reveals that Valedictus has three phylacteries. Barny's Nightmare-Revealing Telescope then shows a powerful spirit dreaming of a glowing skull in lizardfolk hands, convincing the party that the traded skull is one of them.
 - In [[sessions/session-061|Session 61]], Barny clarifies that the figure holding the skull was a lizardfolk shaman from an unidentified clan who was studying it closely.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan writes that the skull left the Broken Crown and travelled north into the marshes of Westmarsh, where a lizardfolk shaman keeps it. This agrees with the keeper Barny saw in the vision.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Khan writes that the skull left the Broken Crown and travelled north into the marshes of Westmarsh, where a lizardfolk shaman keeps it. This agrees with the keeper Barny saw in the vision.
 
 ## Current status
 
@@ -36,7 +36,7 @@ Traded away at the Broken Crown. The Khan places it with a lizardfolk shaman in 
 - [[sessions/session-046|Session 46]]
 - [[sessions/session-060|Session 60]]
 - [[sessions/session-061|Session 61]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Open questions
 

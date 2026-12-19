@@ -16,6 +16,7 @@ related_sessions:
   - 51
   - 72
   - 73
+  - 74
 related_locations:
   - Ikiria
   - The Mercy
@@ -32,11 +33,12 @@ source_sessions:
   - 51
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
 
-Barny repeatedly talks about lost greatness, immortality, and the possibility of a forgotten scroll or related lore. The thread is character-driven but keeps resurfacing in important arcane discoveries.
+Barny repeatedly talks about lost greatness, immortality, and the possibility of a forgotten scroll or related lore. He has now accepted a lesson in necromancy from [[npcs/necropolis/valedictus|Valedictus]], who claims that necromancy made him immortal.
 
 ## How it began
 
@@ -49,16 +51,18 @@ Barny states the goal openly in [[sessions/session-018|Session 18]] while the pa
 - In [[sessions/session-023|Session 23]], he continues collecting grimoires and other dangerous texts.
 - In [[sessions/session-051|Session 51]], two false Barnys appear inside [[locations/world/westmarsh/necropolis|the Necropolis]]. One claims it has found the secret to eternal life through faith, which Barny rejects.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], bugbears kill Barny in his sleep after the party leaves the Grey Syndicate Caverns.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas resurrects Barny. That night [[npcs/necropolis/valedictus|Valedictus]] appears in Barny's dream. He discusses the *Treatise on Immortality*, claims he achieved immortality through necromancy, and speaks about raising more undead.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Judas resurrects Barny. That night [[npcs/necropolis/valedictus|Valedictus]] appears in Barny's dream. He discusses the *Treatise on Immortality*, claims he achieved immortality through necromancy, and speaks about raising more undead.
+- In [[sessions/session-074|Session 74]], Barny returns to the dream library and agrees to trade favours with Valedictus. The lich teaches him to improve his necromancy spell.
 
 ## Current status
 
-Active. Barny is alive again and has a possible lead on immortality through necromancy. The dream supplies no verified method.
+Active. Barny owes Valedictus a favour. His improved spell gives him greater power over undeath, but a way to achieve immortality remains unknown.
 
 ## Related characters and NPCs
 
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barnobuck "Barny" the Bizarre]]
 - [[npcs/flux-academy/alric-zexerus|Alric Zexerus]]
+- [[npcs/necropolis/valedictus|Valedictus]]
 
 ## Related locations
 
@@ -73,10 +77,11 @@ Active. Barny is alive again and has a possible lead on immortality through necr
 - [[sessions/session-023|Session 23]]
 - [[sessions/session-051|Session 51]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Loose ends
 
 - Baronbold and the scroll of immortality remain unresolved.
 - The nature of the false Barnys and whether their claims reveal anything real about immortality remain unresolved.
-- Whether Valedictus communicated with Barny through the dream remains unknown.
+- What Valedictus will ask in return and how he reaches Barny are unknown.

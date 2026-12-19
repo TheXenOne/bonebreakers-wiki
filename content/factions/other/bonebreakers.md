@@ -35,6 +35,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -81,11 +82,12 @@ Leadership is shared and situational rather than strictly formal.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the company jails Lirina in Ikiria and follows Morel's poetry-cipher lead towards Thorngate Abbey. Akal's wolf is killed by jackalweres. Barny openly raises a slain wyvern, increasing Arden's suspicions. The party's concealed forest route reveals recent orc activity and traps before it reaches the abbey.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the company survives the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]' arrow defences and otyughs. Ulrich cures Akal's lethal infection and Arden cures Michaelis's. The party penetrates the stronghold, takes communications and payment records, and finds the cipher page for one of Lirina's letters. Maps suggest a wider Northlands scheme, but the cave orcs remain undefeated and the bargain to feed them to the surviving otyughs is unfulfilled.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], the Bonebreakers refuse [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]]'s alliance, defeat his cave defenders, and fulfil their bargain with the otyughs. Gruumsh escapes. Bugbears kill Barny after the party leaves the caves, forcing it to divert to Barrow Spa to seek his resurrection.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas brings Barny back. The company rejects the Khan's offer, decodes the letter from Lirina's study, and travels to Kingsport to investigate the Royal Chamberlain and seek an audience with the Queen.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Judas brings Barny back. The company rejects the Khan's offer, decodes the letter from Lirina's study, and travels to Kingsport to investigate the Royal Chamberlain and seek an audience with the Queen.
+- In [[sessions/session-074|Session 74]], the company captures Opal, intercepts a letter for the Syndicate and finds the third cipher book at Thorngate Abbey. Frank leaves the company to marry Lady Miranda.
 
 ## Current status
 
-Active as Agatha's covert agents. The company is pursuing the Chamberlain lead and seeking a royal audience in Kingsport.
+Active as Agatha's covert agents. The Bonebreakers hold Opal prisoner in Grainholm. Frank has said his farewells to the company and retired from adventuring.
 
 ## Related sessions
 
@@ -108,7 +110,8 @@ Active as Agatha's covert agents. The company is pursuing the Chamberlain lead a
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Unresolved threads
 

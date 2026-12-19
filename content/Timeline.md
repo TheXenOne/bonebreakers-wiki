@@ -79,10 +79,11 @@ source_sessions:
     71,
     72,
     73,
+    74,
   ]
 ---
 
-The Bonebreakers through [[sessions/session-073|Session 73]]. [[#Sessions 71–80|Jump to the latest events]].
+The Bonebreakers through [[sessions/session-074|Session 74]]. [[#Sessions 71–80|Jump to the latest events]].
 
 Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sessions 21–30|21–30]] · [[#Sessions 31–40|31–40]] · [[#Sessions 41–50|41–50]] · [[#Sessions 51–60|51–60]] · [[#Sessions 61–70|61–70]] · [[#Sessions 71–80|71–80]]
 
@@ -533,3 +534,9 @@ Jump to: [[#Sessions 1–10|1–10]] · [[#Sessions 11–20|11–20]] · [[#Sess
   **The Grey Khan's offer leads the Bonebreakers to the Royal Chamberlain**
 
   Judas resurrects Barny in Barrow Spa. The [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]] claims Lirina is free and offers to surrender Arthur if the Bonebreakers destroy Valedictus and his phylacteries. Barny's scrying finds a dead guard in Lirina's former cell. He decodes the nineteenth letter and uncovers a possible contact in the Chamberlain's organisation. The Bonebreakers refuse the offer and trace their reply to [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]. In Kingsport, Lady Miranda agrees to seek an audience with the Queen while Barny and Steve follow the Chamberlain as he leaves carrying a separate coded letter.
+
+- [[sessions/session-074|Session 74]]
+
+  **The Bonebreakers capture Opal and Frank retires**
+
+  Barny kills and raises Lord Edmund Sallow, who identifies [[npcs/vellure/opal|Opal]] as head of the [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]]. The party intercepts her carrying a letter to the Syndicate in Harrow. On the voyage to Grainholm, Barny trades a future favour for training from Valedictus. Frank returns to Kingsport to marry Lady Miranda. At Thorngate Abbey, the librarian produces the third cipher book and reports the theft of the other two.

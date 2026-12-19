@@ -64,7 +64,7 @@ Ruthless, transactional, and ambitious. Lirina presents herself as a force for A
 - In [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly side with Agatha. Later, ninja orcs demand Lirina in exchange for a farming couple's captive daughter while the Bonebreakers travel towards Ikiria. The girl is killed, most attackers die, and two escape. Lirina remains captive; the ambushers' allegiance is **Needs review**.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, warn the guards of a likely breakout, and prohibit contact with Arthur. They leave to pursue the poetry cipher towards Thorngate Abbey.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the party penetrates the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] and seizes communications and payment records. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key to Lirina's corresponding letter, potentially providing evidence against her. Maps suggest a Northlands scheme but do not explain it.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], a letter signed by the Khan claims Lirina is free and Arthur is with the Syndicate. It offers Arthur in exchange for Valedictus's destruction and protections for Lirina and Ash. The Bonebreakers refuse.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], a letter signed by the Khan claims Lirina is free and Arthur is with the Syndicate. It offers Arthur in exchange for Valedictus's destruction and protections for Lirina and Ash. The Bonebreakers refuse.
 
 ## Current status
 
@@ -81,7 +81,7 @@ Apparently at large as [[npcs/vellure/lirina|Lirina]]. The party's view of her f
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads
 

@@ -40,6 +40,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -96,11 +97,12 @@ The Syndicate is the main hidden enemy behind the Westfort sabotage arc and late
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria under warnings of a likely breakout and orders forbidding contact with Arthur. Morel identifies Thorngate Abbey as a lead for the poetry cipher. The Bonebreakers choose a concealed forest route to avoid Syndicate orcs, but find evidence of recent orc activity; the forest orcs' allegiance is unconfirmed.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the Bonebreakers penetrate the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]], where familiar coded messages identify a Syndicate base. They recover page 19 of another [[items/poetry-cipher-book|poetry cipher book]] and take communications, payment records, and emergency payments. The records concern nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose or means. The cave orcs remain undefeated.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] offers the Bonebreakers an alliance after releasing them from a net ambush at the cave stronghold. They refuse, defeat his defenders, and remove the contraband. Gruumsh escapes. Lirina is seen in prison, apparently winning over one guard.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan claims Lirina is free and the Syndicate holds Arthur. The Bonebreakers reject its offer to surrender the prince and provide written testimony against Arthur in exchange for Valedictus's destruction. They trace their returned letter to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Khan claims Lirina is free and the Syndicate holds Arthur. The Bonebreakers reject its offer to surrender the prince and provide written testimony against Arthur in exchange for Valedictus's destruction. They trace their returned letter to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office.
+- In [[sessions/session-074|Session 74]], the party captures [[npcs/vellure/opal|Opal]] with a coded letter bound for the Syndicate in Harrow. Selvar learns that she considers the [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]] separate and believes her patron Lirina has no part in the Syndicate.
 
 ## Current status
 
-Active across its wider network. The cave stronghold has lost its defenders and contraband, but Lirina appears to have escaped from Ikiria. The Syndicate claims to hold Arthur and the Bonebreakers have refused its bargain. The Chamberlain's role and Arthur's whereabouts remain unverified.
+Active across its wider network. The cave stronghold has lost its defenders and contraband, but Lirina appears to have escaped from Ikiria. The Syndicate claims to hold Arthur and the Bonebreakers have refused its bargain. The party has intercepted a courier to the Syndicate. Arthur's whereabouts remain unknown.
 
 ## Related sessions
 
@@ -122,7 +124,8 @@ Active across its wider network. The cave stronghold has lost its defenders and 
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Unresolved threads
 
@@ -131,7 +134,7 @@ Active across its wider network. The cave stronghold has lost its defenders and 
 - Whether the orc delay order was meant to keep the Bonebreakers away from Westfort, the Necropolis, or something else remains unresolved.
 - Lirina justifies the invasion as a way to garrison Westfort with her own army; how this fits the promise of control to Kargaz remains unclear.
 - Whether a force beyond the Syndicate is involved in the Northlands unrest remains unknown.
-- The decoded letter describes Opal's surveillance and mentions a contact in the Chamberlain's organisation. The contact's identity is unknown. Earlier cipher pages and the other letters remain unresolved.
+- The decoded letter describes Opal's surveillance and mentions a contact in the Chamberlain's organisation. The contact's identity is unknown. Thorngate Abbey holds a third cipher book. The remaining letters are unread.
 - Whether the ninja orcs who demand Lirina's release act for the Syndicate, and what the two escaped attackers will do next: **Needs review**.
 - Whether defeating Gruumsh's orcs fulfils the outside orcs' bargain, and how the two groups are connected, remain unclear.
 - Whether the caverns are the principal headquarters, what authority Gruumsh holds in the Syndicate, and how the pinned estates and Company routes fit the suspected Northlands plan remain unknown.

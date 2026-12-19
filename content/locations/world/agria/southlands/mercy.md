@@ -79,7 +79,7 @@ The cathedral later became the Church of the Crimson Flame and fell into corrupt
 - Frank commissions new defensive works: a moat and walls raised to 30 feet.
 - In [[sessions/session-060|Session 60]], the party returns from the Necropolis and a waiting priest begins preparations for [[characters/active-players/marta/characters/luthien|Luthien's]] funeral.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the Bonebreakers bring the captured Lirina here and identify her as Ash and the Grey Khan. The following day, in [[sessions/session-069|Session 69 - A Cruel Bargain]], they leave with her for Ikiria, intending to leave her there and contact Agatha.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Bonebreakers secure the contraband from the Grey Syndicate Caverns in the cathedral vault, with Akal remaining to guard it. Barny uses the recovered cipher page to read the letter from Lirina's study. The priests report further subscription cancellations after the death of the farmer's daughter.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Bonebreakers secure the contraband from the Grey Syndicate Caverns in the cathedral vault, with Akal remaining to guard it. Barny uses the recovered cipher page to read the letter from Lirina's study. The priests report further subscription cancellations after the death of the farmer's daughter.
 
 ## Related sessions
 
@@ -96,7 +96,7 @@ The cathedral later became the Church of the Crimson Flame and fell into corrupt
 - [[sessions/session-060|Session 60]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads or mysteries
 

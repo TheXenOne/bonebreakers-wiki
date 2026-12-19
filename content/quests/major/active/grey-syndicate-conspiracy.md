@@ -31,6 +31,7 @@ related_sessions:
   - 71
   - 72
   - 73
+  - 74
 related_locations:
   - Westfort
   - Spider's Market
@@ -85,6 +86,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -114,11 +116,12 @@ The thread becomes visible when the party exposes Vex's sabotage cell in [[sessi
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, inspect the prison, warn of a likely breakout, and prohibit contact with Arthur. Smith assures them that it is the safest available prison. Morel traces the poetry cipher to monastic copying and identifies [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The party takes a concealed route north to avoid Syndicate orcs, but trees reveal recent orc activity; those orcs' allegiance is unconfirmed. The abbey has not been reached and no report to Agatha has been delivered.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], orcs lead the party into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] after offering passage in exchange for help against dark orcs. Akal conceals the terms, then admits lying after the party is badly hurt by arrow defences and otyughs. Beyond them, familiar coded messages reveal a Syndicate stronghold. Page 19 of another [[items/poetry-cipher-book|poetry cipher book]] supplies the key for Lirina's matching letter. The Bonebreakers take emergency funds, correspondence, and payment records concerning nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining its purpose. The party reaches the river cavern with the contraband still underground. Agatha has yet to receive the findings.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] reveals himself as the cave commander and offers an alliance. The Bonebreakers refuse, defeat his defenders, and recover the contraband. Gruumsh escapes. Barny sees Lirina apparently winning over a prison guard, then dies in a bugbear ambush after the party leaves the caves. The Bonebreakers divert to Barrow Spa to try to resurrect him.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], an offer signed by the Khan claims Lirina is free and the Syndicate holds Arthur. It proposes surrendering Arthur and providing evidence in exchange for destroying Valedictus and his phylacteries, leaving the Khan alone, protecting Lirina and Ash from prosecution or accusation, and keeping the deal secret. Barny's scrying reveals a dead guard in Lirina's former cell. The Bonebreakers refuse the deal and follow their reply to the Royal Chamberlain's office in Kingsport. The decoded letter from Lirina's study independently points to a contact in the same official's organisation.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], an offer signed by the Khan claims Lirina is free and the Syndicate holds Arthur. It proposes surrendering Arthur and providing evidence in exchange for destroying Valedictus and his phylacteries, leaving the Khan alone, protecting Lirina and Ash from prosecution or accusation, and keeping the deal secret. Barny's scrying reveals a dead guard in Lirina's former cell. The Bonebreakers refuse the deal and follow their reply to the Royal Chamberlain's office in Kingsport. The decoded letter from Lirina's study independently points to a contact in the same official's organisation.
+- In [[sessions/session-074|Session 74]], the Chamberlain passes a coded letter to Opal. Barny kills and raises the Chamberlain, who names himself and Corvin as informants for Opal's [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]]. The party captures Opal and intercepts the delivery to the Syndicate in Harrow.
 
 ## Current status
 
-Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider network remains active despite the loss of its cave defenders. The Bonebreakers have refused the Khan's offer. They are investigating a possible Syndicate link inside the Royal Chamberlain's organisation while the abbey search is on hold.
+Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider network remains active despite the loss of its cave defenders. The Bonebreakers have refused the Khan's offer. They hold Opal and her unread message in Grainholm. The librarian at Thorngate Abbey has produced the third cipher book.
 
 ## Consequences
 
@@ -138,6 +141,7 @@ Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider 
 - The stronghold reveals a store of communications and potential blackmail material extending beyond the previously identified handlers. Possession of records does not establish every named person's culpability.
 - The map table raises a possible Northlands unification objective, but the party has no explanatory orders confirming it.
 - The party hands surviving cave orcs to the otyughs, fulfilling its bargain for passage. It leaves without establishing control of the stronghold.
+- Opal regards Lirina as her patron and believes she is outside the Syndicate. The librarian reports that both copies of the cipher book found by the Bonebreakers were stolen about a year ago.
 
 ## Related characters and NPCs
 
@@ -173,6 +177,7 @@ Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider 
 
 - [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]
 - [[factions/military-and-orders/west-fort-garrison|Westfort Garrison]]
+- [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]]
 
 ## Related sessions
 
@@ -194,7 +199,8 @@ Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider 
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Loose ends
 
@@ -205,10 +211,10 @@ Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider 
 - Lirina genuinely wants Valedictus destroyed, but the Bonebreakers have rejected cooperation. What her wider plans entail remains unresolved.
 - Agatha has been found alive in hiding; Smith is now in Ikiria. The wider threat to Agatha, and any force beyond the Syndicate, remain unidentified.
 - Lirina admits treating Arthur as a useful tool but blames him for his own mistakes. Her precise influence over his decisions and the means of her intended rise to Duchess remain unclear.
-- The writer of the nineteenth letter and the identity of the Chamberlain contact are unknown. Earlier cipher pages, other letters, and whether Thorngate Abbey holds a complete copy remain unresolved.
+- The writer of the nineteenth letter, the identity of the contact it mentions and the thief who took the two books are unknown.
 - The burned message “Smith already knows,” the payment for discretion in Harrow, and Corvin's repeated visits need explanation.
 - The hidden letter's author, recipient, and unclear reference to “con”: **Needs review**.
-- Corvin's arrest does not establish his actual role; the fate of the letters he took is **Needs review**.
+- What became of the correspondence Corvin took from Arthur's palace is unknown.
 - Who sent the ninja orcs, how they knew to seek Lirina on the road, and whether they have any connection to the Syndicate: **Needs review**. Two escape; the fate of the hostage's killer is also **Needs review**.
 - How Lirina escaped and who killed the guard remain unknown. The Bonebreakers also do not know whether he was charmed or whether she reached Arthur.
 - Orcs ambush the party on the trapped forest trail and guide it to the caves, offering passage for help against dark orcs. Their allegiance, relationship to the defenders, and connection to the earlier boar encounter or hostage ambush remain unknown.
@@ -216,4 +222,4 @@ Active. Lirina appears to be out of custody, Gruumsh is at large, and the wider 
 - The map table's intended outcome and the roles of the marked estates and Company routes remain unknown.
 - The identities behind the coded payments and the owners of the contraband remain unknown. The crates carry [[locations/world/agria/northlands/harrowmere|Harrowmere]] trade markings.
 - Whether defeating Gruumsh's orcs fulfils the outside orcs' request for help against dark orcs is **Needs review**.
-- The Chamberlain's role, the purpose of his separate coded letter, and what the people who relayed the offer knew are unknown.
+- The author and contents of the intercepted letter and the extent of cooperation between the two networks are unknown.

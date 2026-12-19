@@ -69,6 +69,7 @@ source_sessions:
   - 70
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -157,7 +158,8 @@ Magic-user.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Barny uses Dame Silka Voss's alarm whistle from the opposite side of the palace to divert reinforcements and enable the escape. At the Mercy his telescope shows Lirina's nightmare of plague devastating Agria. He challenges her claim to seek stability by asking why she orchestrated the invasion of Westfort.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Barny flies above the forest to meet a wyvern and blinds it before the party kills it. He then openly raises the corpse in front of his companions. Arden grows suspicious, later confirms that the wyvern is undead, and withholds a confrontation despite his increasing concern.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny pursues [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] into his escape passage and is trapped when Gruumsh collapses it. While waiting to be freed, he uses the crystal ball and sees Lirina apparently winning over a prison guard. Steve digs him out, but bugbears kill Barny in his sleep after the party leaves the caves.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas resurrects Barny at the Second Chance. Barny scries on Lirina's former cell and decodes the letter that points to a contact in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s organisation. [[npcs/necropolis/valedictus|Valedictus]] appears in a dream and tells him he achieved immortality through necromancy. In Kingsport, he and Steve find the party's reply to the Khan and a second coded letter, then follow the Chamberlain.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Judas resurrects Barny at the Second Chance. Barny scries on Lirina's former cell and decodes the letter that points to a contact in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s organisation. [[npcs/necropolis/valedictus|Valedictus]] appears in a dream and tells him he achieved immortality through necromancy. In Kingsport, he and Steve find the party's reply to the Khan and a second coded letter, then follow the Chamberlain.
+- In [[sessions/session-074|Session 74]], Barny kills [[npcs/kingsport/royal-chamberlain|Lord Edmund Sallow]], raises him with his own life force and orders him to report on the Velvet Hand. He flies out to help capture Opal. In the dream library he accepts training from Valedictus in exchange for a future favour.
 
 ## Relationships
 
@@ -167,7 +169,7 @@ Magic-user.
 
 ## Current status
 
-Alive and active after [[quests/minor/completed/resurrecting-barny|his resurrection]] by Judas. His [[quests/minor/active/barnys-search-for-immortality|search for immortality]] continues.
+Alive and active after [[quests/minor/completed/resurrecting-barny|his resurrection]] by Judas. His [[quests/minor/active/barnys-search-for-immortality|search for immortality]] has left him owing Valedictus a favour.
 
 ## Related sessions
 
@@ -228,4 +230,5 @@ Alive and active after [[quests/minor/completed/resurrecting-barny|his resurrect
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

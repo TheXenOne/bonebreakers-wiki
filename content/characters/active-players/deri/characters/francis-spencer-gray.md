@@ -5,7 +5,7 @@ tags:
   - character
   - player-character
 player: Deri
-status: active
+status: retired
 aliases:
   - characters/deri/characters/francis-spencer-gray
   - Frank
@@ -41,11 +41,12 @@ source_sessions:
   - 66
   - 67
   - 73
+  - 74
 ---
 
 ## Overview
 
-Francis "Frank" Spencer Gray is a thief who was raised on the streets after a noble took his mother away from him; his mother had worked in a brothel. His ambitions become increasingly social and political: he wants wealth, status, and influence among the elite, ideally by marrying into nobility and becoming the person powerful people turn to for quiet work. Many of his plans involve informants, deception, and leverage, though he also undercuts Agatha's secrecy by having Merrick spread word of the Bonebreakers' connection to her.
+Francis "Frank" Spencer Gray is a retired thief who was raised on the streets after a noble took his mother away from him; his mother had worked in a brothel. His ambitions become increasingly social and political: he wants wealth, status, and influence among the elite, ideally by marrying into nobility and becoming the person powerful people turn to for quiet work. Many of his plans involve informants, deception, and leverage, though he also undercuts Agatha's secrecy by having Merrick spread word of the Bonebreakers' connection to her.
 
 ## Player
 
@@ -96,16 +97,18 @@ Thief.
 - In [[sessions/session-063|Session 63]], Frank gives [[npcs/ikiria/gilly|Gilly]] enough money to rent an upper-city apartment and dress for high society, asking her to gather information about eligible widows he might pursue. Her report that Agatha remains missing and Commander Smith has also disappeared helps prompt the party's investigation.
 - In [[sessions/session-066|Session 66 - Masquerade]], [[npcs/agria/east-agria-company/captain-winston|Captain Winston]] introduces Frank to a forger, allowing him to secure two masquerade invitations. Posing as a Ramen noble with Steve as his bodyguard, he enters the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] and successfully flirts with an unmarried noblewoman who appears to be a distant royal cousin. Nila takes a letter from her; its contents remain unknown.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Frank speaks with the frightened [[npcs/vellure/lady-miranda|Lady Miranda]], the royal cousin he has been flirting with, and escorts her to her guards. He then joins the search of Lirina's rooms and discovers a secret exit from her bedroom into an alley behind the palace.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Frank persuades Ruby Sunbeam to identify the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] as the recipient of the party's reply to the Khan. Using his diplomatic cover, he brings the party into Kingsport and persuades Lady Miranda to seek an audience with the Queen.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Frank persuades Ruby Sunbeam to identify the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] as the recipient of the party's reply to the Khan. Using his diplomatic cover, he brings the party into Kingsport and persuades Lady Miranda to seek an audience with the Queen.
+- In [[sessions/session-074|Session 74]], Frank learns that Miranda could not secure a royal audience. He questions Opal at sea, then leaves the party in Grainholm and rides back to Kingsport. He proposes with the cursed bronze [[items/nightmare-ring|Nightmare Ring]], deepening Miranda's dependence on him.
 
 ## Relationships
 
 - Closely tied to Akal and Merrick.
 - Often partners with Arden on public schemes, including the [[factions/religions-and-cults/belenites|Belenite]] project, and with stealth-oriented party members on reconnaissance.
+- Married to Lady Miranda, whom he courted in the guise of a Ramen noble.
 
 ## Current status
 
-Active.
+Frank retired from adventuring and said his farewells to the Bonebreakers in Grainholm. He has married [[npcs/vellure/lady-miranda|Lady Miranda]], a distant royal cousin.
 
 ## Related sessions
 
@@ -138,4 +141,5 @@ Active.
 - [[sessions/session-063|Session 63]]
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

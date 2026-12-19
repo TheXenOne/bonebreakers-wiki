@@ -7,6 +7,7 @@ tags:
 parent_location: "[[locations/world/agria/northlands/grainholm|Grainholm]]"
 source_sessions:
   - 70
+  - 74
 ---
 
 ## Overview
@@ -15,11 +16,15 @@ Thorngate Abbey is a monastery in [[locations/world/agria/northlands/grainholm|G
 
 ## Location
 
-The abbey's exact site within Grainholm is unknown to the Bonebreakers.
+The town of Grainholm clusters around the abbey. Monks greet visitors at the landing and direct them to register their names and reasons for visiting with Brother Harkin.
+
+## Library
+
+In [[sessions/session-074|Session 74]], Selvar begins genealogical research here. Ulrich meets the librarian who made all three copies of the half-orc poet's book. She reproduces even the original brushstrokes, spending about a year per copy. She shows Ulrich the third copy and says the other two were stolen about a year ago.
 
 ## Current status
 
-The monks publish literary works and brew alcohol.
+The monks publish literary works and brew alcohol. The library holds the last of the three copies of the cipher book.
 
 ## Related threads
 
@@ -29,3 +34,4 @@ The monks publish literary works and brew alcohol.
 ## Related sessions
 
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

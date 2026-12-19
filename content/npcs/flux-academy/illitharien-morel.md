@@ -15,6 +15,7 @@ source_sessions:
   - 18
   - 63
   - 70
+  - 74
 ---
 
 ## Overview
@@ -62,9 +63,10 @@ At Flux Academy.
 - [[sessions/session-018|Session 18]]
 - [[sessions/session-063|Session 63]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Unresolved threads
 
 - The identity and location of the island headquarters and laboratory, and their precise connection to Fos Imeras, are **Needs review**.
 - Which of the texts entrusted to him contains the headquarters account is **Needs review**.
-- Whether Thorngate Abbey can provide another copy of the poetry book and the cipher key remains unknown.
+- Morel's lead proves sound in [[sessions/session-074|Session 74]]. The abbey librarian produces a third copy. Whether it supplies the entire missing key is unknown.

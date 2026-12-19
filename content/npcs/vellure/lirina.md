@@ -13,6 +13,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 aliases:
   - npcs/velur/lirina
   - Lirina Kartashyan
@@ -35,9 +36,11 @@ Lirina says Arthur adored her and had an intensely hostile relationship with Aga
 
 [[npcs/vellure/opal|Opal]] attends Lirina during the masquerade at the Gilt Palace. She later recognises Rose's impersonation of the countess and alerts Dame Silka Voss during the Watch's search.
 
+In [[sessions/session-074|Session 74]], Selvar learns through ESP that Lirina cared for Opal as an orphan and remains her patron. Opal runs the [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]] and believes Lirina is outside the Grey Syndicate, despite what the Bonebreakers learned from Lirina's own thoughts.
+
 ## Covert activities
 
-The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. Barny decodes the letter, which describes Opal's surveillance and refers to a contact in the Royal Chamberlain's organisation. Missing pages still prevent a full reading of the correspondence. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
+The Bonebreakers recover encoded letters belonging to her spy network and the poetry book used as their cipher from her study in the Gilt Palace. [[npcs/flux-academy/illitharien-morel|Illitharien Morel]] confirms that the poetry was published in Agria and copied by monks, identifying [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]] as a lead for another copy and the missing key. The [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield another [[items/poetry-cipher-book|poetry cipher book]] with page 19 intact, supplying the key to her corresponding letter. Barny decodes the letter, which describes Opal's surveillance and refers to a contact in the Royal Chamberlain's organisation. The librarian at Thorngate Abbey has since produced a third copy and reported the theft of the other two. The remaining letters are unread. The party also seizes communications and payment records concerning nobles, merchants, and smugglers, potentially useful as evidence against her network.
 
 Her bedroom wardrobe has a false back concealing dark clothing for covert work, and a secret exit leads to an alley behind the palace. A locked closet contains daggers, poisons, and a disguise kit, all apparently sized for her. The evidence strongly suggests that she is an assassin herself.
 
@@ -77,4 +80,5 @@ Apparently at large. The Syndicate says Lirina is free, and Barny sees a dead gu
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

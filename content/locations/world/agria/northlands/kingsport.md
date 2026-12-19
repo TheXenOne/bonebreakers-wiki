@@ -8,6 +8,7 @@ source_sessions:
   - 64
   - 65
   - 73
+  - 74
 ---
 
 ## Overview
@@ -35,10 +36,13 @@ In [[sessions/session-064|Session 64]], the Bonebreakers arrive after three days
 
 In [[sessions/session-065|Session 65]], the palace search reveals Arthur's ties to Lirina and Velluria. Steve tracks Corvin to the entrance of the Royal Chamberlain's building, catches him when he runs, and returns him to the palace. Michaelis plants stolen jewellery on him, and Elswyth's support persuades [[npcs/kingsport/sir-aldric-hale|Sir Aldric Hale]] to arrest him.
 
-In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Frank brings the Bonebreakers into Kingsport under diplomatic cover. Lady Miranda agrees to seek a royal audience after hearing his concerns about the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]. In the Chamberlain's office, Barny and Steve find the party's reply to the Khan and a second coded letter, which the Chamberlain carries away.
+In [[sessions/session-073|Session 73 - P.S. Fuck You]], Frank brings the Bonebreakers into Kingsport under diplomatic cover. Lady Miranda agrees to seek a royal audience after hearing his concerns about the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]. In the Chamberlain's office, Barny and Steve find the party's reply to the Khan and a second coded letter, which the Chamberlain carries away.
+
+In [[sessions/session-074|Session 74]], the Chamberlain hands a coded letter to Opal in an alley. Barny kills and raises him in his mansion, ordering him to continue in office. Steve intercepts Opal aboard a merchant ship leaving the docks. Frank later returns alone to marry Miranda.
 
 ## Related sessions
 
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-065|Session 65]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

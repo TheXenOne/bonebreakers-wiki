@@ -15,6 +15,7 @@ source_sessions:
   - 68
   - 69
   - 73
+  - 74
 ---
 
 ## Overview
@@ -34,7 +35,8 @@ Valedictus is an ancient imperial high priest and necromancer who sought dominio
 - In [[sessions/session-061|Session 61]], Barny clarifies that the probable skull phylactery is being studied closely by a lizardfolk shaman from an unidentified clan.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Lirina names Valedictus as an arch-enemy she wants destroyed. Selvar's ESP confirms her hatred. Her offer to help the Bonebreakers combat the Necropolis's evil remains undecided.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's proposed help against Valedictus because they cannot trust her and firmly side with Agatha.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and all his phylacteries. The Bonebreakers refuse. The letter places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes. After Barny's resurrection, Valedictus appears in his dream and says he achieved immortality through necromancy.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and all his phylacteries. The Bonebreakers refuse. The letter places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes. After Barny's resurrection, Valedictus appears in his dream and says he achieved immortality through necromancy.
+- In [[sessions/session-074|Session 74]], Barny asks Valedictus in the dream library how much he sees. The lich says he cannot see everything. He improves Barny's necromancy spell in return for a future favour.
 
 ## Current status
 
@@ -55,13 +57,15 @@ Still in power according to Lord Varek, though the Bonebreakers have not entered
 - [[sessions/session-061|Session 61]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Open questions
 
 - What role did Valedictus play in the priests' necromantic work and the fall of the empire?
 - Why does Varro consider his name too unlucky to speak?
-- What does Varro mean when he says that Valedictus “sees all”?
+- In [[sessions/session-059|Session 59]], [[npcs/necropolis/captain-varro|Captain Varro]] says Valedictus “sees all.” When Barny asks how much he can see in [[sessions/session-074|Session 74]], Valedictus says he cannot see everything. Varro may have meant everything within the Necropolis, while Barny may have been asking about the lich’s sight more generally. Its exact reach is unknown.
+- What favour will Valedictus ask of Barny?
 - Whether Valedictus is connected to the soul-bound chest or the codex seen through the Nightmare-Revealing Telescope remains unclear.
 - What is the Stylus, and how does it threaten or constrain Valedictus?
 - Where are Valedictus's three phylacteries, and how can they be destroyed?

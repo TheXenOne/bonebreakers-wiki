@@ -77,7 +77,7 @@ Ambitious, jealous of Agatha, and politically compromised. His correspondence sh
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], [[npcs/vellure/lirina|Lirina]]'s thoughts confirm that she intends at least to become Duchess during his absence. A letter stolen from [[npcs/vellure/lady-miranda|Lady Miranda]] shows that an unidentified writer claiming to be Arthur's friend wants her to speak to [[npcs/agria/prince-arthurs-retinue/wendell|Wendell Prye]] before he gives evidence.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Lirina is identified as Ash and the Grey Khan. She describes Arthur as a useful tool who adored her and resented Agatha, while denying responsibility for his mistakes. Her offer to the party links greater rewards to her becoming Duchess, without any change to Arthur's title or arrested status.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], he remains imprisoned in Ikiria when Lirina is jailed there. The Bonebreakers expressly forbid the guards to let the two speak.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], an offer signed by the Khan claims Arthur is with the Syndicate and promises to deliver the prince alive and provide written testimony against Arthur for treason if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses the deal.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], an offer signed by the Khan claims Arthur is with the Syndicate and promises to deliver the prince alive and provide written testimony against Arthur for treason if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses the deal.
 
 ## Current status
 
@@ -95,7 +95,7 @@ Last independently confirmed in custody in Ikiria facing trial. The Grey Syndica
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads
 

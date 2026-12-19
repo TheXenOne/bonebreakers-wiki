@@ -31,12 +31,12 @@ In [[sessions/session-072|Session 72]], Steve digs Barny out of Gruumsh One-Tusk
 
 ## Current status
 
-Completed. In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Judas notices a strange aura and asks about necromancy. Arden vouches for Barny, and Judas resurrects him at [[locations/world/agria/southlands/barrowshire/barrow-spa/second-chance|the Second Chance]]. Barny's [[quests/minor/active/barnys-search-for-immortality|search for immortality]] continues.
+Completed. In [[sessions/session-073|Session 73 - P.S. Fuck You]], Judas notices a strange aura and asks about necromancy. Arden vouches for Barny, and Judas resurrects him at [[locations/world/agria/southlands/barrowshire/barrow-spa/second-chance|the Second Chance]]. Barny's [[quests/minor/active/barnys-search-for-immortality|search for immortality]] continues.
 
 ## Related sessions
 
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Loose ends
 

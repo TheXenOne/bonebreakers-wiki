@@ -87,7 +87,7 @@ Thanking the party for its supposed service, the guards take the Bonebreakers ba
 
 - [[quests/major/active/grey-syndicate-conspiracy|The wider conspiracy]]: the palace yields evidence of Arthur's political ambitions and ties to Lirina, but does not establish her role or identify a mastermind. Status: Partially resolved; investigation active.
 - Lirina's masquerade offers a lead in Vellure. Status: Partially resolved. The Bonebreakers gain entry in [[sessions/session-066|Session 66]], but her involvement, the report that she abandoned Arthur, and the meaning of her warning remain unresolved.
-- Corvin is arrested on planted evidence. His actual purpose, repeated visits, and the fate of the letters he took remain unknown. The false accusation could have continuing consequences. Status: Still unresolved.
+- Corvin is arrested on planted evidence. **Partially resolved in [[sessions/session-074|Session 74]].** Lord Edmund Sallow identifies Corvin as a fellow informant for Opal's Velvet Hand. The purpose of Corvin's repeated visits, the fate of the letters and the consequences of the false accusation remain unknown.
 - [[quests/major/active/princess-agathas-secret-patronage|Agatha's commission]] continues; the party has not yet reported its discoveries to her. Status: Active.
 - The meaning of “Smith already knows” remains unknown. Status: Still unresolved.
 - Rumours of palace closure and magical control of Arthur remain unconfirmed; the latter may refer to the party's earlier charm. Status: Still unresolved.

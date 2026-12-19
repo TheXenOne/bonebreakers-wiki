@@ -39,7 +39,7 @@ The Crystal Ball is a remote-viewing magic item recovered from the [[locations/w
 - In [[sessions/session-053|Session 53]], Barny uses it to observe orcs occupying the Mercy, then charms the orc guarding the Abyss trapdoor so the party can escape from below.
 - In [[sessions/session-061|Session 61]], Barny uses it to inspect the renewed siege of Westfort. He finds the battle still stalemated but conditions inside the fort better than when the party last saw them, helping confirm that a relief attempt remains possible.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Barny scries on [[npcs/vellure/lirina|Lirina]] from Gruumsh's collapsed passage. She is still in Ikiria's prison and appears to be winning over a guard just by talking to him.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Barny sees a dead guard in Lirina's former cell with his sword and keys missing. Looking again later, he sees that Lirina is absent from her Gilt Palace bedroom.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Barny sees a dead guard in Lirina's former cell with his sword and keys missing. Looking again later, he sees that Lirina is absent from her Gilt Palace bedroom.
 
 ## Current status
 
@@ -56,4 +56,4 @@ Barny continues to use the crystal ball after his resurrection.
 - [[sessions/session-053|Session 53]]
 - [[sessions/session-061|Session 61]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]

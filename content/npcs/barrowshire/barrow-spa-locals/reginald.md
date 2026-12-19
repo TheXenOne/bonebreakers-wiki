@@ -48,7 +48,7 @@ Pompous and status-conscious.
 ## Campaign events
 
 - Reginal appears in the early Barrow Spa arc and later helps connect the party to the Tarantella family troubles.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Steve sees a boy bring Reginald the Bonebreakers' reply to the Khan. Reginald carries it to [[npcs/barrowshire/barrow-spa-locals/ruby-sunbeam|Ruby Sunbeam]] at the Bean Counter.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Steve sees a boy bring Reginald the Bonebreakers' reply to the Khan. Reginald carries it to [[npcs/barrowshire/barrow-spa-locals/ruby-sunbeam|Ruby Sunbeam]] at the Bean Counter.
 
 ## Current status
 
@@ -58,7 +58,7 @@ Alive.
 
 - [[sessions/session-004|Session 4]]
 - [[sessions/session-008|Session 8]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads
 

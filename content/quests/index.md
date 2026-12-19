@@ -12,8 +12,8 @@ Quests, mysteries, and recurring dangers from across the campaign.
 
 ### Active Threads
 
-- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — Lady Miranda agrees to seek an audience with the Queen. Agatha still awaits the party's findings.
-- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — Lirina appears to have escaped. The Bonebreakers reject the trade for Arthur and trace their reply to the Royal Chamberlain.
+- [[quests/major/active/princess-agathas-secret-patronage|Princess Agatha's Secret Patronage]] — The Chamberlain turns down Miranda's request for an audience. Agatha still awaits the party's findings.
+- [[quests/major/active/grey-syndicate-conspiracy|Grey Syndicate Conspiracy]] — Lirina appears to have escaped. The party captures Opal carrying a message to the Syndicate and finds the third cipher book.
 - [[quests/major/active/necropolis-beneath-the-mercy|Necropolis Beneath the Mercy]]
 - [[quests/major/active/valedictus-and-his-phylacteries|Valedictus and His Phylacteries]] — The Khan's rejected offer places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes.
 
@@ -36,7 +36,7 @@ Quests, mysteries, and recurring dangers from across the campaign.
 
 ### Active Threads
 
-- [[quests/minor/active/barnys-search-for-immortality|Barny's Search for Immortality]] — Valedictus speaks to Barny in a dream about immortality through necromancy.
+- [[quests/minor/active/barnys-search-for-immortality|Barny's Search for Immortality]] — Barny owes Valedictus a favour for training in necromancy.
 - [[quests/minor/active/sister-aldriths-relic-bounty|Sister Aldrith's Relic Bounty]]
 - [[quests/minor/active/ulrichs-search-for-the-one-true-god|Ulrich's Search for the One True God]]
 - [[quests/minor/active/grazka-and-the-gnolls-of-westmarsh|Grazka and the Gnolls of Westmarsh]]

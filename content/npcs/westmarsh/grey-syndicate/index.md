@@ -80,7 +80,7 @@ The Grey Syndicate is the main covert organisation behind the Westfort sabotage 
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], the Bonebreakers jail Lirina in Ikiria, warn of a likely breakout, and forbid her from speaking with Arthur. Morel identifies Thorngate Abbey as a lead for another copy of the poetry cipher and its missing key.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications, payment records, and page 19 of another [[items/poetry-cipher-book|poetry cipher book]], supplying the key to Lirina's matching letter. Maps suggest a wider Northlands scheme without establishing its purpose.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Gruumsh offers the Bonebreakers an alliance. They refuse, defeat his defenders, and carry out the contraband. He escapes the caverns.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], an offer signed by the Khan claims Lirina is free and the Syndicate has Arthur. The Bonebreakers refuse the trade and trace their reply to the Royal Chamberlain's office.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], an offer signed by the Khan claims Lirina is free and the Syndicate has Arthur. The Bonebreakers refuse the trade and trace their reply to the Royal Chamberlain's office.
 
 ## Current status
 
@@ -99,7 +99,7 @@ The network remains active. Lirina appears to be at large. The Syndicate claims 
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads
 

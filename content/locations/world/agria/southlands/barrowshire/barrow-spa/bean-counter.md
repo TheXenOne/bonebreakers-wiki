@@ -39,7 +39,7 @@ The Bean Counter is a vegan cafe and cooperative bank in [[locations/world/agria
 - In [[sessions/session-010|Session 10]], the Bean Counter buys the silver statues recovered from [[locations/world/agria/southlands/barrowshire/tarantella-manor/jewellers-sanctum|the Jeweller's Sanctum]].
 - Across later expeditions, the Bonebreakers routinely return here to sell accumulated loot through Ruby rather than treating each sale as a separate arrangement.
 - In [[sessions/session-047|Session 47]], the party stops here for coffee with Ruby Sunbeam and persuades Wendell to testify against Prince Arthur.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Ruby Sunbeam receives the Bonebreakers' reply to the Khan from Guildmaster Reginald and passes it to a pixie. She tells the party the letter is being sent to the Royal Chamberlain.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Ruby Sunbeam receives the Bonebreakers' reply to the Khan from Guildmaster Reginald and passes it to a pixie. She tells the party the letter is being sent to the Royal Chamberlain.
 
 ## Related sessions
 
@@ -49,7 +49,7 @@ The Bean Counter is a vegan cafe and cooperative bank in [[locations/world/agria
 - [[sessions/session-040|Session 40]]
 - [[sessions/session-044|Session 44]]
 - [[sessions/session-047|Session 47]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads or mysteries
 

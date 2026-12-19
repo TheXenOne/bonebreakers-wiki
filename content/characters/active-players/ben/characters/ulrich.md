@@ -55,6 +55,7 @@ source_sessions:
   - 66
   - 67
   - 71
+  - 74
 ---
 
 ## Overview
@@ -126,6 +127,7 @@ Cleric of none.
 - In [[sessions/session-066|Session 66 - Masquerade]], Ulrich accompanies Arden as a fellow cleric to the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] masquerade. He casts Continual Light on the symbol atop Arden's hat and on the gem they present as a gift.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Ulrich restores light to the darkened ballroom with light stones and organises the orderly evacuation of Lirina's guests. In her study he recognises a poetry book as the cipher for her encoded letters, and he opens her hidden armoury with Skeleton Key. During her interrogation he bluffs her with a fake cipher page assembled from the book's burned fragments; her panic lets Selvar read that one message is a warning to the [[npcs/westmarsh/grey-syndicate/the-grey-khan|Grey Khan]] about the Bonebreakers.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], Ulrich blinds an otyugh in the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] with Light and barely survives the party's retreat. After the Bonebreakers reach safety, he cures Akal's lethal disease. Akal's gratitude leads him to say that Ulrich must follow the underground gods. The source of Ulrich's magic remains unknown.
+- In [[sessions/session-074|Session 74]], Ulrich studies royal succession and a palace floor plan, then rides one of seven hippocampi that guide the party to Grainholm. At [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], he locates the third [[items/poetry-cipher-book|cipher book]] and learns of the theft of the other two.
 
 ## Relationships
 
@@ -184,3 +186,4 @@ Active.
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

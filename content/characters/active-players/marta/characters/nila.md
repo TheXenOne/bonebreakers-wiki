@@ -16,6 +16,7 @@ source_sessions:
   - 66
   - 67
   - 71
+  - 74
 ---
 
 ## Overview
@@ -42,6 +43,7 @@ Thief.
 - In [[sessions/session-066|Session 66 - Masquerade]], Nila infiltrates the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] as a server and hears rumours that Lirina is trying to take Arthur's place. She learns that the noblewoman Frank approaches has royal family connections and steals a letter from her. The letter's contents remain unknown.
 - In [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]], Nila helps capture [[npcs/vellure/lirina|Lirina]] and binds her, then chases down two servant witnesses and convinces them that the bound woman is an impostor by showing them Rose in the countess's clothes. She reads the letter stolen from [[npcs/vellure/lady-miranda|Lady Miranda]], which urges Miranda to meet Wendell Prye before he gives his evidence, and gathers the servants' conflicting rumours about the night's supposed assassins.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], Nila kills one otyugh in the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] before the two survivors surrender. She later climbs the eastern barracks' chimney and discovers a second entrance on a high forest trail. In the communications room, she checks the coded payment packets for traps before the party opens them and seizes the records.
+- In [[sessions/session-074|Session 74]], Nila overhears gossip at Lady Miranda's mansion that [[npcs/agria/queen-audrey-ii|Queen Audrey II]] may have only months to live.
 
 ## Current status
 
@@ -58,3 +60,4 @@ Active.
 - [[sessions/session-066|Session 66 - Masquerade]]
 - [[sessions/session-067|Session 67 - Will the Real Countess Please Stand Up?]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

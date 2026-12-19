@@ -22,6 +22,7 @@ source_sessions:
   - 70
   - 71
   - 73
+  - 74
 ---
 
 ## Overview
@@ -68,7 +69,8 @@ Agatha has asked the Bonebreakers to investigate the wider Northlands conspiracy
 - In [[sessions/session-066|Session 66 - Masquerade]], the party enters Lirina's masquerade at the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]]. She appears to recognise the Bonebreakers. Nila hears rumours that the countess wants Arthur's place, but no change to his position is confirmed.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria, with contact between her and Arthur forbidden. The Bonebreakers pursue her poetry cipher towards [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]], travelling through [[locations/world/agria/highlands|the Highlands]] north of the city. Grainholm lies beyond the woods, with the Thornwater continuing north towards the sea.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the route towards the abbey leads into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] in the wooded highlands north of Ikiria. Recovered communications and payment records concern nobles, merchants, and smugglers. A map table suggests a Northlands unification scheme without explaining it.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims Lirina is free and that it holds Arthur. The Bonebreakers return to Kingsport to investigate the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] and seek an audience with Queen Audrey II.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Syndicate claims Lirina is free and that it holds Arthur. The Bonebreakers return to Kingsport to investigate the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]] and seek an audience with Queen Audrey II.
+- In [[sessions/session-074|Session 74]], the Bonebreakers learn that Queen Audrey's brother died childless. Nila hears unconfirmed reports that the Queen may have only months to live. Barny kills and raises the Royal Chamberlain, leaving an undead official under orders to resume his duties in Kingsport.
 
 ## Related sessions
 
@@ -84,7 +86,8 @@ Agatha has asked the Bonebreakers to investigate the wider Northlands conspiracy
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Unresolved threads or mysteries
 

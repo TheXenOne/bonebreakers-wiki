@@ -12,4 +12,4 @@ tags:
 - [[npcs/kingsport/sir-aldric-hale|Sir Aldric Hale]]
 - [[npcs/kingsport/hugh-mallory|Hugh Mallory]]
 - [[npcs/kingsport/nessa|Nessa]]
-- [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]
+- [[npcs/kingsport/royal-chamberlain|Lord Edmund Sallow, Royal Chamberlain]]

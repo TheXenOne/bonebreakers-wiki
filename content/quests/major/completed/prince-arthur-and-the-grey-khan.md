@@ -95,7 +95,7 @@ The consequences of the conspiracy and arrest for Princess Agatha and the Crown 
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-065|Session 65]]
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Loose ends
 
@@ -111,4 +111,4 @@ In [[sessions/session-065|Session 65]], correspondence and travel records point 
 
 In [[sessions/session-068|Session 68 - Ashes to Ashes]], the party identifies Lirina as Ash and the Grey Khan. She admits treating Arthur as a useful tool but insists his mistakes were his own.
 
-In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims Arthur is with them and offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses. His whereabouts and the succession threat are now part of the [[quests/major/active/grey-syndicate-conspiracy|active investigation]].
+In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Syndicate claims Arthur is with them and offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and his phylacteries. The party refuses. His whereabouts and the succession threat are now part of the [[quests/major/active/grey-syndicate-conspiracy|active investigation]].

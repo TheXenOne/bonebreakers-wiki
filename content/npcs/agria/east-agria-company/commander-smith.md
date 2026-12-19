@@ -70,7 +70,7 @@ Efficient, discreet, and easily irritated by public loose ends.
 - In [[sessions/session-064|Session 64]], he is revealed beside Agatha and Nelson at the secret meeting in Harrow, resolving the party’s uncertainty about his whereabouts.
 - In [[sessions/session-065|Session 65]], the party finds a burned letter in Arthur's private salon preserving only “Smith already knows.” Whether it refers to the Commander, and what the writer believed Smith knew, are **Needs review**.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], he assures the Bonebreakers that Ikiria's prison is the safest available place to hold Lirina. The party warns of a likely breakout and forbids contact between the countess and the imprisoned Arthur.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Barny sees a dead guard in Lirina's former cell after the Syndicate claims she is free and that it holds Arthur. Smith's response to the apparent breach is unknown.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Barny sees a dead guard in Lirina's former cell after the Syndicate claims she is free and that it holds Arthur. Smith's response to the apparent breach is unknown.
 
 ## Current status
 
@@ -89,7 +89,7 @@ Alive and last seen in [[locations/world/agria/southlands/ikiria|Ikiria]]. He vo
 - [[sessions/session-064|Session 64]]
 - [[sessions/session-065|Session 65]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
 
 ## Unresolved threads
 

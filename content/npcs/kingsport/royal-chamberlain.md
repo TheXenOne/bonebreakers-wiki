@@ -1,32 +1,40 @@
 ---
 title: Royal Chamberlain
+aliases:
+  - Lord Edmund Sallow
+  - Edmund Sallow
 type: npc
 tags:
   - npc
 source_sessions:
   - 65
   - 73
+  - 74
 ---
 
 ## Overview
 
-The Royal Chamberlain is a Crown official based in [[locations/world/agria/northlands/kingsport|Kingsport]]. [[npcs/kingsport/corvin-dace|Corvin Dace]] claims to work for his office while collecting correspondence from Prince Arthur's palace. A decoded Syndicate letter points to a contact within the Chamberlain's organisation. The Bonebreakers trace their reply to the Grey Khan to his office and suspect the connection could put Queen Audrey II in danger.
+Lord Edmund Sallow is the Royal Chamberlain in [[locations/world/agria/northlands/kingsport|Kingsport]]. He told Lady Miranda that Queen Audrey II was too busy to see the Bonebreakers. He also passed messages to [[npcs/vellure/opal|Opal]], who he says threatened him into working for the [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]].
+
+Questioned after his death, Edmund does not recognise the Grey Syndicate's name. He describes himself and [[npcs/kingsport/corvin-dace|Corvin Dace]] as informants for Opal. The coded letters arrived anonymously for him to pass on.
 
 ## Known appearances
 
 - In [[sessions/session-065|Session 65]], Corvin returns to the Chamberlain's building after taking correspondence from Arthur's Palace. He checks for followers and runs when Steve tracks him there.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], [[npcs/barrowshire/barrow-spa-locals/ruby-sunbeam|Ruby Sunbeam]] identifies the Chamberlain as the intended recipient of the party's reply to the Khan. Barny and Steve find the letter in a drawer in his office. They later see him retrieve a separate coded letter from beneath a floorboard, seal it in an envelope without an identifying stamp, and leave with it.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], [[npcs/barrowshire/barrow-spa-locals/ruby-sunbeam|Ruby Sunbeam]] identifies the Chamberlain as the intended recipient of the party's reply to the Khan. Barny and Steve find the letter in a drawer in his office. They later see him retrieve a separate coded letter from beneath a floorboard, seal it in an envelope without an identifying stamp, and leave with it.
+- In [[sessions/session-074|Session 74]], Steve and Barny see Edmund hand Opal a coded letter and quote the party's refusal of the Khan's offer. Barny follows him home, learns his name and kills him in his sleep. He uses his own life force to raise Edmund and question him.
 
 ## Current status
 
-The Bonebreakers are following the Chamberlain in Kingsport. His connection to the Grey Syndicate is unknown.
+Edmund is a weak undead with visibly grey skin. Barny has ordered him to continue his duties and check the alley behind his offices nightly to see whether Barny is waiting for a report.
 
 ## Open questions
 
-- The Chamberlain's name, the identity of the Syndicate contact, and how much the Chamberlain knows about the Khan's offer are unknown.
-- The contents, sender, and intended recipient of the coded letter are unknown.
+- Who supplied the coded letters and how long Edmund can pass for a living official are unknown.
+- Whether Edmund or Corvin is the contact mentioned in “On Love and Power” is unknown.
 
 ## Related sessions
 
 - [[sessions/session-065|Session 65]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

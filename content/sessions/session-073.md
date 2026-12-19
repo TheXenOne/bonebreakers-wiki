@@ -1,5 +1,5 @@
 ---
-title: Session 73 - Return to Sender. P.S. Fuck You.
+title: Session 73 - P.S. Fuck You
 type: session
 session: 73
 start_day: 203
@@ -75,9 +75,9 @@ Barny and Steve stay hidden all night and watch the formally dressed Chamberlain
 - **[[quests/minor/completed/resurrecting-barny|Resurrecting Barny]]** — **Resolved in Session 73.** Judas brings him back within the available window.
 - **[[quests/major/active/grey-syndicate-conspiracy|The prison breach and Arthur's whereabouts]]** — **Partially resolved.** The scene in Lirina's former cell supports the claim that she is free. How Lirina escaped and where she went remain unknown. The Syndicate claims it has Arthur. His fate and the status of his trial are unknown.
 - **“On Love and Power”** — **Resolved in Session 73.** Barny decodes the nineteenth letter. The writer, the identity of “our man at the Chamberlain,” and the contents of the other letters remain unresolved.
-- **[[quests/major/active/princess-agathas-secret-patronage|The Royal Chamberlain and the royal audience]]** — **Still unresolved.** The returned offer reaches his office. His role and the sender, contents, and destination of the hidden letter are unknown. Miranda agrees to seek an audience. The Queen has yet to hear the party's warning, and Agatha has yet to receive its findings.
+- **[[quests/major/active/princess-agathas-secret-patronage|The Royal Chamberlain and the royal audience]]** — **Partially resolved in [[sessions/session-074|Session 74]].** Lord Edmund Sallow gives the coded letter to Opal for the Syndicate in Harrow. He says she coerced him into passing messages for the Velvet Hand. Steve retrieves the letter, whose author and contents remain unknown. Miranda's request for an audience fails. Agatha still awaits the party's findings.
 - **[[quests/major/active/valedictus-and-his-phylacteries|The glowing skull and the Khan's offer]]** — **Partially resolved.** The Bonebreakers reject the trade. The letter gives a Westmarsh lead for the skull, whose exact location and nature remain unconfirmed.
-- **[[quests/minor/active/barnys-search-for-immortality|Barny's search for immortality]]** — **Still unresolved.** Valedictus claims in the dream that necromancy made him immortal. Whether he reached Barny through the dream remains unknown.
+- **[[quests/minor/active/barnys-search-for-immortality|Barny's search for immortality]]** — **Still unresolved.** Valedictus claims in the dream that necromancy made him immortal. In [[sessions/session-074|Session 74]], Barny accepts training from the lich in another dream and owes him a favour.
 
 ## The Khan's letter
 
@@ -126,6 +126,7 @@ Barny and Steve stay hidden all night and watch the formally dressed Chamberlain
 
 ## Related sessions
 
+- Next: [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 - Previous: [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
 - [[sessions/session-064|Session 64 - A Most Unconvincing Pilgrimage]] — the Bonebreakers meet Agatha, Smith, and Nelson in Harrow.
 - [[sessions/session-065|Session 65 - Evidence, What Evidence?]] — Corvin claims to work for the Royal Chamberlain.

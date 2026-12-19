@@ -32,6 +32,7 @@ source_sessions:
   - 70
   - 71
   - 73
+  - 74
 ---
 
 ## Overview
@@ -80,7 +81,8 @@ Agria is home to the Bonebreakers and the setting for many of the kingdom's most
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's alliance because they cannot trust her and firmly commit to Princess Agatha.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Lirina is jailed in Ikiria, where Arthur is also imprisoned. The Bonebreakers prohibit contact between them, warn of a likely breakout, and depart to pursue the poetry cipher at Thorngate Abbey without having reported to Agatha.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]] yield communications and payment records concerning nobles, merchants, and smugglers. A map table suggests a scheme involving Northlands unification without establishing its purpose, method, or participants.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Syndicate claims to hold Arthur. The Bonebreakers trace its correspondence to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office and ask Lady Miranda to seek an audience with the Queen.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Syndicate claims to hold Arthur. The Bonebreakers trace its correspondence to the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office and ask Lady Miranda to seek an audience with the Queen.
+- In [[sessions/session-074|Session 74]], the party learns that Audrey's brother died childless. Nila hears rumours that the Queen has only months to live. The Royal Chamberlain, who refused Miranda's request for an audience, is killed and raised by Barny under orders to continue in office.
 
 ## Current status
 
@@ -98,7 +100,8 @@ Active, with the royal succession threatened by Arthur's conspiracy and the Grey
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Unresolved threads
 

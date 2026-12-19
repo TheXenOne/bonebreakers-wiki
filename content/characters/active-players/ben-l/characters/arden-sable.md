@@ -66,6 +66,7 @@ source_sessions:
   - 71
   - 72
   - 73
+  - 74
 ---
 
 ## Overview
@@ -149,7 +150,8 @@ Cleric of Belenus and Bishop of the Mercy.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Arden offers resurrection to the parents of the murdered hostage, but they refuse and end their Belenite subscription. In the forest north of Ikiria, he befriends a tree he names [[npcs/highlands/trevor|Trevor]] and learns that orcs killed a giant boar and concealed the evidence. He leaves the Barrow's glass eyes in Trevor's trunk, hoping to return. After witnessing Barny raise a slain wyvern, Arden confirms that it is undead with Detect Evil. His suspicions grow, although his trust in Barny keeps him from confronting him. A [[npcs/highlands/tybalt|trailside tree]] tells him orcs use the nearby path, where Arden triggers a trap that drops an object onto him.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], The trail trap drops rocks onto Arden before orcs guide the party into the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]]. Wary of Akal's account, he stays at the rear, then sets the trapping portcullis alight during the arrow ambush. After the retreat, Akal admits lying about the outside orcs' fear, increasing Arden's suspicion of him. Arden protects the entrance camp with a warning trap, cures Michaelis's lethal otyugh disease, and spends his remaining healing magic on his companions.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], Arden considers telling his companions about his suspicions of Barny's necromancy when he finds him trapped. He keeps his concerns to himself and tells the others where Barny is. Barny is rescued from the collapse, then killed in a bugbear ambush after the party leaves the caves.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Arden acknowledges Judas's concerns about Barny's necromancy, then persuades him to perform the resurrection because Barny is integral to the Bonebreakers' work. Back at the Mercy, Arden learns of further subscription cancellations following the death of the farmer's daughter.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Arden acknowledges Judas's concerns about Barny's necromancy, then persuades him to perform the resurrection because Barny is integral to the Bonebreakers' work. Back at the Mercy, Arden learns of further subscription cancellations following the death of the farmer's daughter.
+- In [[sessions/session-074|Session 74]], Arden answers Steve's horn and follows the calls to the docks, helping the party reach the merchant ship. He and Barny guard [[npcs/vellure/opal|Opal]] in Grainholm.
 
 ## Relationships
 
@@ -222,4 +224,5 @@ Active.
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
 - [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]

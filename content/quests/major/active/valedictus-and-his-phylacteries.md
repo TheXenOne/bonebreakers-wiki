@@ -21,6 +21,7 @@ related_sessions:
   - 70
   - 71
   - 73
+  - 74
 related_locations:
   - The Necropolis
   - Arch III
@@ -45,6 +46,7 @@ source_sessions:
   - 70
   - 71
   - 73
+  - 74
 ---
 
 ## Overview
@@ -69,11 +71,12 @@ The Bonebreakers first find Valedictus's necromantic treatise in [[sessions/sess
 - Lord Varek suggests the Grey Syndicate may be seeking Valedictus's power or trying to destroy him. Lirina's later testimony supports the latter possibility.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], the captive [[npcs/vellure/lirina|Lirina]] names Valedictus as an arch-enemy. Selvar's ESP confirms her genuine hatred. Barny's telescope shows a nightmare of Agria devastated by plague, suggesting that she fears such a disaster without proving its cause. She proposes an alliance, but the Bonebreakers remain divided.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's help because they cannot trust her and firmly side with Agatha.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and every vessel that holds his life. The party rejects the trade. The letter claims that the skull travelled north from the Broken Crown to the Westmarsh marshes and remains with a lizardfolk shaman, consistent with Barny's earlier vision.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and every vessel that holds his life. The party rejects the trade. The letter claims that the skull travelled north from the Broken Crown to the Westmarsh marshes and remains with a lizardfolk shaman, consistent with Barny's earlier vision.
+- In [[sessions/session-074|Session 74]], Valedictus acknowledges limits to his sight and trains Barny in necromancy in exchange for a future favour.
 
 ## Current status
 
-Active and temporarily deferred while the Bonebreakers investigate in Kingsport. Valedictus remains undefeated and his phylacteries unsecured. The party has a lead in the Westmarsh marshes for the suspected skull phylactery.
+Active and temporarily deferred while the Bonebreakers investigate the Syndicate. Valedictus remains undefeated and his phylacteries unsecured. The party has a lead in the Westmarsh marshes for the suspected skull phylactery.
 
 ## Related characters and NPCs
 
@@ -107,10 +110,12 @@ Active and temporarily deferred while the Bonebreakers investigate in Kingsport.
 - [[sessions/session-069|Session 69 - A Cruel Bargain]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
 
 ## Loose ends
 
+- Varro may have meant that Valedictus sees everything within the Necropolis. The extent of the lich's sight inside and outside the city is unknown.
 - Valedictus's precise location within the temple district and immediate intentions remain unknown.
 - The locations of Valedictus's three phylacteries remain unknown.
 - The Khan gives a broad location for the skull. Its route beyond the Broken Crown, the shaman's identity and clan, and the skull's exact location and purpose remain unresolved.
@@ -118,3 +123,4 @@ Active and temporarily deferred while the Bonebreakers investigate in Kingsport.
 - The nature, location, function, and importance of the Stylus remain unknown.
 - Lirina genuinely wants Valedictus destroyed, but the Bonebreakers have rejected her help because they cannot trust her.
 - The cause and likelihood of the kingdom-wide plague in Lirina's nightmare, and any connection to Valedictus, remain unclear.
+- How the favour Barny owes Valedictus will affect the party's efforts against the lich is unknown.

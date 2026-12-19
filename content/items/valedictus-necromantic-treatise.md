@@ -19,7 +19,7 @@ This iron-bound book by [[npcs/necropolis/valedictus|Valedictus]] deals with nec
 
 - In [[sessions/session-041|Session 41]], [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] broke the chains holding the book shut. [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] read it, learned who wrote it, and gained **+1 Intelligence**.
 - In [[sessions/session-059|Session 59]], [[npcs/necropolis/captain-varro|Captain Varro]] wrote down Valedictus's name when asked which priest was involved in necromancy in the vault. The Bonebreakers recognised the name from the treatise.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Valedictus appears in Barny's dream and asks about a *Treatise on Immortality* from the Necropolis that increased Barny's intelligence. It appears to be this book. The dream connects it to divine abandonment and the moral necessity of immortality.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Valedictus appears in Barny's dream and asks about a *Treatise on Immortality* from the Necropolis that increased Barny's intelligence. It appears to be this book. The dream connects it to divine abandonment and the moral necessity of immortality.
 
 ## Current status
 

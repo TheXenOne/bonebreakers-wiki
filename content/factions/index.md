@@ -46,6 +46,7 @@ Organisations, kingdoms, guilds, cults, institutions, and political powers that 
 ## Criminal and underworld
 
 - [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]]
+- [[factions/criminal-and-underworld/velvet-hand|Velvet Hand]]
 
 ## Ancient powers
 

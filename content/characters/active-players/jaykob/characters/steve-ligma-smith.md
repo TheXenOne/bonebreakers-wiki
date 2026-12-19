@@ -42,6 +42,7 @@ source_sessions:
   - 70
   - 71
   - 73
+  - 74
 ---
 
 ## Overview
@@ -98,7 +99,8 @@ Barbarian.
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Steve carries Lirina off the palace balcony and hides with her in the gardens, then charms a checkpoint guard to secure the escape. At the Mercy his questioning, alongside Selvar's ESP, connects Lirina to Ash and Ash to the Grey Khan.
 - In [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]], Steve's attempt to give money to the murdered hostage's parents offends them, but they accept his offer to pay for the funeral. Later, protected by Bran's Heroic Aura, he faces a wyvern's failed attack and delivers the killing blow before Barny raises it. He also fashions Trevor's damaged branch into a cudgel for Arden and investigates a cord trap without an obvious result.
 - In [[sessions/session-071|Session 71 - The Nineteenth Page]], Steve convinces the forest orcs that he is an orc raised by humans while negotiating in Chaotic alongside Akal. In the [[locations/world/agria/highlands/grey-syndicate-caverns|Grey Syndicate Caverns]], he pulls Michaelis away from the otyughs with a lasso and later breaks through the burning portcullis, allowing the party to escape the murder-hole corridor. He and Akal obtain the outside orcs' agreement to leave the Bonebreakers alone while they rest.
-- In [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]], Steve invisibly follows the party's reply to the Khan through Barrow Spa. In Kingsport, he and Barny find the reply and a second coded letter in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office, then leave to follow the Chamberlain.
+- In [[sessions/session-073|Session 73 - P.S. Fuck You]], Steve invisibly follows the party's reply to the Khan through Barrow Spa. In Kingsport, he and Barny find the reply and a second coded letter in the [[npcs/kingsport/royal-chamberlain|Royal Chamberlain]]'s office, then leave to follow the Chamberlain.
+- In [[sessions/session-074|Session 74]], Steve follows [[npcs/vellure/opal|Opal]] aboard a merchant ship, signals Arden by horn and forces the ship back by burning its sails. He captures Opal and takes the coded letter meant for the Syndicate.
 
 ## Relationships
 
@@ -140,4 +142,5 @@ Active.
 - [[sessions/session-068|Session 68 - Ashes to Ashes]]
 - [[sessions/session-070|Session 70 - Dead Wyverns Tell No Tales]]
 - [[sessions/session-071|Session 71 - The Nineteenth Page]]
-- [[sessions/session-073|Session 73 - Return to Sender. P.S. Fuck You.]]
+- [[sessions/session-073|Session 73 - P.S. Fuck You]]
+- [[sessions/session-074|Session 74 - A Frank Farewell (For Better or for Curse)]]
