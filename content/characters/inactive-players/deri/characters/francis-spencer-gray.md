@@ -3,10 +3,11 @@ title: Francis "Frank" Spencer Gray
 type: character
 tags:
   - character
-  - player-character
+  - retired-player-character
 player: Deri
 status: retired
 aliases:
+  - characters/active-players/deri/characters/francis-spencer-gray
   - characters/deri/characters/francis-spencer-gray
   - Frank
   - characters/francis-spencer-gray
@@ -58,8 +59,8 @@ Thief.
 
 ## Retainers or companions
 
-- [[characters/active-players/deri/retainers-followers/merrick|Merrick]]
-- [[characters/active-players/deri/characters/akal-dreek|Akal Dreek]]
+- [[characters/inactive-players/deri/retainers-followers/merrick|Merrick]]
+- [[characters/inactive-players/deri/characters/akal-dreek|Akal Dreek]]
 
 ## Associated locations
 
@@ -80,8 +81,8 @@ Thief.
 - In [[sessions/session-023|Session 23]], Frank notices Barny trying to return alone to the [[locations/world/agria/southlands/barrowshire/barrow|Barrow]], raises the alarm, and helps the party follow him back inside; offers an undead treant release by setting it alight; and recovers and questions the talking skull of Sir Gallant.
 - In [[sessions/session-024|Session 24]], Frank hears movement during the orc raid on the Mercy, raises the alarm, wounds one attacker, nets five, burns the trapped orcs, and tackles another fleeing raider before stabbing it, although four priests are still taken hostage; he later helps interrogate the surviving captive by suspending him over the Abyss.
 - In [[sessions/session-025|Session 25]], Frank scouts the [[locations/world/agria/southlands/barrowshire/kelfrek-marsh/shrine-of-the-oozing-serpent|shrine]] while invisible, maps the enemy positions, lays tripwires that catch the changing guards, and recovers two [[items/party-inventory/gnomish-power-cores|gnomish power cores]], six automaton arms, and two automaton eyes; steals Krazak's war horn, ignites the prepared grease traps during the retreat, then scars [[npcs/westmarsh/grey-syndicate/gruumsh-one-tusk|Gruumsh One-Tusk]] and lets him leave alive with a warning.
-- In [[sessions/session-026|Session 26]], Frank rents a lower-city warehouse and establishes the [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|Temple of Merciful Life]] as a public shrine with a hidden hub for spies, thieves, and informants, including a private shrine to Belenus; hires [[characters/active-players/deri/retainers-followers/merrick|Merrick]] to spread an embellished ballad about the Bonebreakers while concealing who commissioned it, drawing unwanted scrutiny from Commander Smith; questions guards and a weapon scavenger about Ikiria's sentient-weapon crisis, asks Helvian about Professor Longtooth and Arkeus Whizkeyrd, buys a potion of lesser restoration, and pickpockets 100 gold pieces from a passing noble; then crosses the hidden entrance to Arkeus's tower and opens the door onto its astral void.
-- In [[sessions/session-028|Session 28]], a pale dagger tempts Frank with visions of ruling Ikiria and the world; he helps destroy the last crystal golem, receives a ring of protection, and calls in his duergar associates [[characters/active-players/deri/characters/akal-dreek|Akal]] and Del to join the Bonebreakers.
+- In [[sessions/session-026|Session 26]], Frank rents a lower-city warehouse and establishes the [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|Temple of Merciful Life]] as a public shrine with a hidden hub for spies, thieves, and informants, including a private shrine to Belenus; hires [[characters/inactive-players/deri/retainers-followers/merrick|Merrick]] to spread an embellished ballad about the Bonebreakers while concealing who commissioned it, drawing unwanted scrutiny from Commander Smith; questions guards and a weapon scavenger about Ikiria's sentient-weapon crisis, asks Helvian about Professor Longtooth and Arkeus Whizkeyrd, buys a potion of lesser restoration, and pickpockets 100 gold pieces from a passing noble; then crosses the hidden entrance to Arkeus's tower and opens the door onto its astral void.
+- In [[sessions/session-028|Session 28]], a pale dagger tempts Frank with visions of ruling Ikiria and the world; he helps destroy the last crystal golem, receives a ring of protection, and calls in his duergar associates [[characters/inactive-players/deri/characters/akal-dreek|Akal]] and Del to join the Bonebreakers.
 - In [[sessions/session-033|Session 33]], Frank puts out a bounty for information about the trained giant hawks taking children, uncovering rumours that secluded elves may be involved while noting that the lead conflicts with other evidence.
 - In [[sessions/session-041|Session 41]], Frank clears the pit behind the Mercy, restoring a usable route into the depths, then discovers a polished black-basalt trapdoor leading to a colossal hall of ancient imperial arches; climbs through an inverted chamber to recover another map, lowers a rope for the party, and translates the pre-imperial creation myth in the Foundation Chamber.
 - In [[sessions/session-044|Session 44]], Frank adopts his noble persona, Francis Spencer Gray, to approach Prince Arthur's procession. When he warns that Princess Agatha is in danger and mentions the [[factions/criminal-and-underworld/grey-syndicate|Grey Syndicate]], the escort orders the Bonebreakers killed; Frank argues that the reaction itself suggests incriminating evidence.

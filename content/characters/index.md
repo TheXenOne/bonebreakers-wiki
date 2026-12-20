@@ -29,7 +29,6 @@ This section is organised by player. Each player page links to their character p
 - [[characters/active-players/ben-l|Ben L]] - Arden Sable, Sir Cedric Dawnmere, Tess Tattercloak; Bran "The Wolf" (dead).
 - [[characters/active-players/ben|Ben]] - Ulrich, Ike, Del; Fred.
 - [[characters/active-players/callum|Callum]] - Barny; Rhian, Rattius, and Krazak.
-- [[characters/active-players/deri|Deri]] - Frank (retired), Akal Dreek; Merrick.
 - [[characters/active-players/marta|Marta]] - Luthien (dead), Nila.
 - [[characters/active-players/alessandro|Alessandro]] - Selvar.
 - [[characters/active-players/laura|Laura]] - Rose.
@@ -50,3 +49,4 @@ This section is organised by player. Each player page links to their character p
 - [[characters/inactive-players/connor|Connor]] - Cyder.
 - [[characters/inactive-players/marie|Marie]] - Fred.
 - [[characters/inactive-players/valerio|Valerio]] - Paul.
+- [[characters/inactive-players/deri|Deri]] - Frank, Akal Dreek; Merrick.

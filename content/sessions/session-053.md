@@ -15,7 +15,7 @@ See also: [[sessions/index|Sessions]], [[sessions/session-052|Session 52 - The B
 
 ## Narrative recap
 
-The Bonebreakers begin still in [[locations/world/westmarsh/necropolis/arch-v|Arch V]], with eleven zombies arriving after the death of [[npcs/necropolis/the-bloated-one|the Bloated One]]. The undead charge in with mason's tools and badly injure [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] in the opening assault, but [[characters/active-players/ben/characters/ulrich|Ulrich]] and [[characters/active-players/ben-l/characters/arden-sable|Arden]] answer with turning magic that destroys many of them. [[characters/active-players/alessandro/characters/selvar|Selvar]], [[characters/active-players/marta/characters/luthien|Luthien]], [[characters/active-players/jennifer/characters/quak-ii|Quak II!]], [[characters/active-players/john/characters/michaelis|Michaelis]], and the others finish the rest.
+The Bonebreakers begin still in [[locations/world/westmarsh/necropolis/arch-v|Arch V]], with eleven zombies arriving after the death of [[npcs/necropolis/the-bloated-one|the Bloated One]]. The undead charge in with mason's tools and badly injure [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] in the opening assault, but [[characters/active-players/ben/characters/ulrich|Ulrich]] and [[characters/active-players/ben-l/characters/arden-sable|Arden]] answer with turning magic that destroys many of them. [[characters/active-players/alessandro/characters/selvar|Selvar]], [[characters/active-players/marta/characters/luthien|Luthien]], [[characters/active-players/jennifer/characters/quak-ii|Quak II!]], [[characters/active-players/john/characters/michaelis|Michaelis]], and the others finish the rest.
 
 Searching the Bloated One's remains produces no treasure beyond a sash marking it as the Senior Administrator of Residential District V. That title gives the Bonebreakers a clearer way to read the Necropolis's archways: the numbered arches may correspond to administrative districts rather than simple dungeon doors. The party retraces its route to the shrine, where Ulrich's Locate Object points to a hidden chest in the plinth. Luthien finds and opens the concealed door, revealing an [[items/party-inventory/arch-v-shrine-locket|old locket]] painted with a family portrait and a vial of clear liquid. Arden later identifies the vial as holy water, apparently ordinary in power but unusually prayer-focused by its hidden placement.
 
@@ -81,7 +81,7 @@ In Barrow Spa, the party stays at [[locations/world/agria/southlands/barrowshire
 - Twelve insectoid humanoids. Needs review.
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve "Ligma" Smith]]
 - [[characters/active-players/alessandro/characters/selvar|Selvar]]
 - [[characters/active-players/john/characters/michaelis|Michaelis]]

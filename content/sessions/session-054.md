@@ -25,7 +25,7 @@ Bran lands heavy blows on several of the creatures and survives long enough unde
 
 The survivors return to Barrow Spa, where Fred and Paul are resurrected. The party sends word by river trader to the Mercy, purchases a [[items/party-inventory/party-riverboat|riverboat]] for 4,000 gold pieces, and hires eight oarsmen so it can travel 36 miles a day. They then rest for two weeks while Fred and Paul recover from resurrection.
 
-During that downtime, the Bonebreakers turn grief into preparation. [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] commissions a moat around the Mercy and has its walls raised to 30 feet, making the cathedral much harder to assault. Arden prays for a new spell in Bran's honour, Bran's Heroic Aura, which shields one ally and draws nearby enemies' attention for the rest of an encounter. [[characters/active-players/ben/characters/ulrich|Ulrich]] researches a spell for locating nearby treasure, [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] improves the [[items/party-inventory/staff-of-withering|Staff of Withering]], and [[characters/active-players/alessandro/characters/selvar|Selvar]], Frank, and [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] finish studying the [[items/party-inventory/manual-of-strength|Manual of Strength]], with Selvar and Steve gaining strength from it.
+During that downtime, the Bonebreakers turn grief into preparation. [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] commissions a moat around the Mercy and has its walls raised to 30 feet, making the cathedral much harder to assault. Arden prays for a new spell in Bran's honour, Bran's Heroic Aura, which shields one ally and draws nearby enemies' attention for the rest of an encounter. [[characters/active-players/ben/characters/ulrich|Ulrich]] researches a spell for locating nearby treasure, [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] improves the [[items/party-inventory/staff-of-withering|Staff of Withering]], and [[characters/active-players/alessandro/characters/selvar|Selvar]], Frank, and [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] finish studying the [[items/party-inventory/manual-of-strength|Manual of Strength]], with Selvar and Steve gaining strength from it.
 
 Ulrich asks for news of [[locations/world/agria/west-fort|Westfort]] and learns that the renewed invasion has become a siege. The battle is stalemated: the enemy force is much reduced from its original size, but still has siege engines and includes hobgoblins, goblins, and ogres. Barny uses the [[items/party-inventory/crystal-ball|crystal ball]] to view the siege at the west gate, but does not share what he sees with the party.
 
@@ -79,7 +79,7 @@ Beyond the arch, they enter a vast moisture-dripping hall covered in lichen and 
 - Zombie merchants in Arch IV. Needs review.
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/john/characters/michaelis|Michaelis]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barnobuck "Barny" the Bizarre]]
 - [[characters/active-players/alessandro/characters/selvar|Selvar]]

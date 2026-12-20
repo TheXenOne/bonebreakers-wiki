@@ -39,7 +39,7 @@ The final move is into locked-down [[locations/world/agria/southlands/ikiria|Iki
 - Back in [[locations/world/agria/west-fort|Westfort]], the party warns [[npcs/west-fort/commander-valerius|Commander Valerius]] about renewed invasion preparations.
 - Steve kills the captured orcs and other prisoners to clear cell space, and Valerius warns him that the law will be applied to him like anyone else if he does it again.
 - In [[locations/world/agria/southlands/barrowshire/barrow-spa/index|Barrow Spa]], the Bonebreakers deposit the 20,000 gold, visit [[locations/world/agria/southlands/barrowshire/barrow-spa/bean-counter|the Bean Counter]], and persuade Wendell to testify.
-- At [[locations/world/agria/southlands/mercy|the Mercy]], the party gathers the stored evidence and tells [[characters/active-players/deri/characters/akal-dreek|Akal]] not to activate the contingency plan.
+- At [[locations/world/agria/southlands/mercy|the Mercy]], the party gathers the stored evidence and tells [[characters/inactive-players/deri/characters/akal-dreek|Akal]] not to activate the contingency plan.
 - [[npcs/agria/prince-arthurs-retinue/captain-hassock|Captain Hassock]] uses his authority to get the party into locked-down Ikiria.
 - In Ikiria, Smith accepts Wendell's testimony and the written evidence, then orders Arthur arrested through [[npcs/agria/prince-arthurs-retinue/captain-hassock|Captain Hassock]].
 
@@ -74,8 +74,8 @@ The final move is into locked-down [[locations/world/agria/southlands/ikiria|Iki
 - [[characters/active-players/laura/characters/rose|Rose]]
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Frank]]
-- [[characters/active-players/deri/characters/akal-dreek|Akal]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]]
+- [[characters/inactive-players/deri/characters/akal-dreek|Akal]]
 - [[npcs/barrowshire/barrow-spa-locals/ruby-sunbeam|Ruby Sunbeam]]
 
 ## Items, magic, and discoveries

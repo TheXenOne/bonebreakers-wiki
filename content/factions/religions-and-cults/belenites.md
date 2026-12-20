@@ -36,7 +36,7 @@ source_sessions:
 
 ## Overview
 
-The Belenites are followers of Belenus whose influence grows through [[characters/active-players/ben-l/characters/arden-sable|Arden]], [[characters/active-players/ben-l/characters/sir-cedric-dawnmere|Cedric]], and later [[characters/active-players/deri/characters/francis-spencer-gray|Frank]], especially around [[locations/world/agria/southlands/mercy|the Mercy]] and the [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|Temple of Merciful Life]].
+The Belenites are followers of Belenus whose influence grows through [[characters/active-players/ben-l/characters/arden-sable|Arden]], [[characters/active-players/ben-l/characters/sir-cedric-dawnmere|Cedric]], and later [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]], especially around [[locations/world/agria/southlands/mercy|the Mercy]] and the [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|Temple of Merciful Life]].
 
 ## Purpose or role
 
@@ -46,14 +46,14 @@ The faith is associated with healing, public charity, and resistance to undead c
 
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]] becomes the clearest public leader of the Belenite cause and is later described as bishop at [[locations/world/agria/southlands/mercy|the Mercy]].
 - [[characters/active-players/ben-l/characters/sir-cedric-dawnmere|Sir Cedric Dawnmere]] acts as a paladin and trusted champion of the same faith.
-- [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] helps fund, stage, and publicly advance Belenite institutions, especially in [[locations/world/agria/southlands/ikiria/index|Ikiria]].
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] helps fund, stage, and publicly advance Belenite institutions, especially in [[locations/world/agria/southlands/ikiria/index|Ikiria]].
 - The structure of any wider Belenite church beyond these figures is unclear. Needs review.
 
 ## Notable members
 
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/ben-l/characters/sir-cedric-dawnmere|Sir Cedric Dawnmere]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[npcs/ikiria/elizabeth|Elizabeth]], the non-combatant acolyte responsible for the rebuilt Temple of Merciful Life.
 
 ## Associated locations

@@ -16,7 +16,7 @@ Thorngate Abbey is a monastery in [[locations/world/agria/northlands/grainholm|G
 
 ## Location
 
-The town of Grainholm clusters around the abbey. Monks greet visitors at the landing and direct them to register their names and reasons for visiting with Brother Harkin.
+The town of Grainholm clusters around the abbey. Monks greet visitors at the landing and direct them to register their names and reasons for visiting at the abbey. Brother Harken, a tall, grandfatherly monk, welcomed the Bonebreakers.
 
 ## Library
 
@@ -24,7 +24,7 @@ In [[sessions/session-074|Session 74]], Selvar begins genealogical research here
 
 ## Current status
 
-The monks publish literary works and brew alcohol. The library holds the last of the three copies of the cipher book.
+The monks publish literary works and brew alcohol. The library holds the last of the three copies of the cipher book. Visitors may consult it there but may not borrow it.
 
 ## Related threads
 

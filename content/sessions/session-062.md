@@ -15,7 +15,7 @@ See also: [[sessions/index|Sessions]], [[sessions/session-061|Session 61 - Throu
 
 ## Narrative recap
 
-The [[quests/major/completed/renewed-siege-of-westfort|battle for Westfort]] continues with the Bonebreakers already behind the hobgoblin lines and the fire from their oil trap spreading across the field. [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] and [[characters/active-players/marta/characters/nila|Nila]] slip into position behind the siege engines, while [[characters/active-players/jaykob/characters/wistor|Wistor]] sets a catapult ablaze with his fiery breath. [[characters/active-players/ben-l/characters/arden-sable|Arden]], [[characters/active-players/ben/characters/ulrich|Ulrich]], and [[characters/active-players/laura/characters/rose|Rose]] engage the northern ogres as [[characters/active-players/alessandro/characters/selvar|Selvar]] puts thirteen hobgoblin archers to sleep.
+The [[quests/major/completed/renewed-siege-of-westfort|battle for Westfort]] continues with the Bonebreakers already behind the hobgoblin lines and the fire from their oil trap spreading across the field. [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] and [[characters/active-players/marta/characters/nila|Nila]] slip into position behind the siege engines, while [[characters/active-players/jaykob/characters/wistor|Wistor]] sets a catapult ablaze with his fiery breath. [[characters/active-players/ben-l/characters/arden-sable|Arden]], [[characters/active-players/ben/characters/ulrich|Ulrich]], and [[characters/active-players/laura/characters/rose|Rose]] engage the northern ogres as [[characters/active-players/alessandro/characters/selvar|Selvar]] puts thirteen hobgoblin archers to sleep.
 
 One ogre manages to fire the northernmost catapult, but its shot misses Westfort's troops and lands harmlessly in the [[locations/world/agria/west-flow-river|West Flow River]]. The hobgoblin archers are more effective: one massed volley kills a substantial portion of Westfort's remaining archers. Hobgoblin soldiers then begin crossing the narrow bridge two abreast. Arden paralyses the two surviving ogres with Hold Person, allowing Frank to land a devastating backstab, while [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] and Selvar incapacitate more archers with Sleep.
 
@@ -50,7 +50,7 @@ Before beginning a period of downtime, the party collects eleven Potions of Wate
 
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barnobuck "Barny" the Bizarre]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/john/characters/michaelis|Michaelis]]
 - [[characters/active-players/marta/characters/nila|Nila]]
 - [[characters/active-players/laura/characters/rose|Rose]]

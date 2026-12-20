@@ -24,7 +24,7 @@ The Bloated One Work Ledger is a work order and inspection record found at a not
 
 ## Known history
 
-- In [[sessions/session-052|Session 52]], [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] reads the ledger after the party breaks the looping route inside Arch V.
+- In [[sessions/session-052|Session 52]], [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] reads the ledger after the party breaks the looping route inside Arch V.
 - The party later finds a maintenance corridor behind the school and concludes that the warm-air anomaly is probably the Bloated One itself.
 
 ## Current status

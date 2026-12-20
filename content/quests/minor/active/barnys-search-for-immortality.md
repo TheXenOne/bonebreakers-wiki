@@ -52,7 +52,7 @@ Barny states the goal openly in [[sessions/session-018|Session 18]] while the pa
 - In [[sessions/session-051|Session 51]], two false Barnys appear inside [[locations/world/westmarsh/necropolis|the Necropolis]]. One claims it has found the secret to eternal life through faith, which Barny rejects.
 - In [[sessions/session-072|Session 72 - Between a Rock and a Dead Place]], bugbears kill Barny in his sleep after the party leaves the Grey Syndicate Caverns.
 - In [[sessions/session-073|Session 73 - P.S. Fuck You]], Judas resurrects Barny. That night [[npcs/necropolis/valedictus|Valedictus]] appears in Barny's dream. He discusses the *Treatise on Immortality*, claims he achieved immortality through necromancy, and speaks about raising more undead.
-- In [[sessions/session-074|Session 74]], Barny returns to the dream library and agrees to trade favours with Valedictus. The lich teaches him to improve his necromancy spell.
+- In [[sessions/session-074|Session 74]], Barny returns to the dream library and agrees to trade favours with Valedictus. The lich teaches him to improve Raise Undead for Dummies, a spell Barny researched. It previously cost him 1d4 hit points, transferred to the creature he raised. It no longer harms him.
 
 ## Current status
 

@@ -43,13 +43,13 @@ Barny takes a lantern from a street lamp and sets fire to a rose bush. This time
 
 Back at Miranda's, the others are getting worried. Nearly a whole day has gone by without a word from Steve or Barny. They go looking for them at the Chamberlain's offices, find no trace of either of them and return to the mansion.
 
-[[characters/active-players/deri/characters/francis-spencer-gray|Frank]] asks Miranda how she got on arranging an audience with [[npcs/agria/queen-audrey-ii|Queen Audrey II]]. They'd hoped to warn the Queen that her own Chamberlain might be involved in a conspiracy. Miranda tells Frank she did try to arrange a meeting. The Chamberlain informed her that Her Majesty was far too busy. Miranda doubts they'll ever get to see her.
+[[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] asks Miranda how she got on arranging an audience with [[npcs/agria/queen-audrey-ii|Queen Audrey II]]. They'd hoped to warn the Queen that her own Chamberlain might be involved in a conspiracy. Miranda tells Frank she did try to arrange a meeting. The Chamberlain informed her that Her Majesty was far too busy. Miranda doubts they'll ever get to see her.
 
 As the conversation turns to Arthur, Frank discovers just how much sympathy Miranda has for the prince. She's convinced he was misled and feels quite powerless to help him. The Bonebreakers also learn that Audrey once had a brother, but he died childless some time ago, further complicating the succession. And if the gossip [[characters/active-players/marta/characters/nila|Nila]] overhears while sneaking around the mansion is to be believed, the Queen has only a few months left to live.
 
 [[characters/active-players/ben/characters/ulrich|Ulrich]] finds a book on the architecture of the Royal Palace, complete with a floor plan. He also takes the opportunity to read up on Agria's traditions of royal succession.
 
-Once Lord Edmund is asleep, Barny stabs him in the head and kills him. He then gives up some of his own life force to raise Edmund as a very weak undead. With the Royal Chamberlain now under his control, Barny can finally get some answers out of him.
+Once Lord Edmund is asleep, Barny stabs him in the head and kills him. He then casts Raise Undead for Dummies, a spell of his own devising, giving up some of his own hit points to raise Edmund as a very weak undead. With the Royal Chamberlain now under his control, Barny can finally get some answers out of him.
 
 He starts with the Grey Syndicate. Edmund doesn't recognise the name.
 
@@ -91,19 +91,19 @@ Opal is in her mid-twenties, an orphan with no family. It was Lirina who looked 
 
 When Selvar read Lirina's own thoughts, the Bonebreakers came away convinced she was the [[npcs/westmarsh/grey-syndicate/the-grey-khan|Grey Khan]] herself.
 
-The party transfers Opal to the fishing boat and sets off along the coast towards [[locations/world/agria/northlands/grainholm|Grainholm]]. Before the detour through the Syndicate's caverns and Barny's untimely death, they'd been on their way to the abbey there in search of a book that might let them read the rest of Lirina's correspondence.
+The party transfers Opal to the fishing boat, leaves the merchant ship adrift in the harbour with its entire crew unconscious and sets off along the coast towards [[locations/world/agria/northlands/grainholm|Grainholm]]. Before the detour through the Syndicate's caverns and Barny's untimely death, they'd been on their way to the abbey there in search of a book that might let them read the rest of Lirina's correspondence.
 
 That night Barny finds himself back in the enormous library of his dreams. [[npcs/necropolis/valedictus|Valedictus]] is there again. [[npcs/necropolis/captain-varro|Captain Varro]] once told the Bonebreakers that the lich “sees all.” Barny asks Valedictus just how much he can see. Valedictus admits he can't see everything.
 
-The lich suggests they trade favours. Barny agrees, and Valedictus gives him a lesson in necromancy that improves his spell. What Valedictus wants in return can wait. Barny now owes him a favour.
+The lich suggests they trade favours. Barny agrees, and Valedictus gives him a lesson in necromancy. Raise Undead for Dummies will no longer cost Barny his own hit points. What Valedictus wants in return can wait. Barny now owes him a favour.
 
-There's very little wind the following day. As the Bonebreakers make their way downriver, seven horse-like creatures swim up to the fishing boat. Only Ulrich seems to understand what they're saying. He identifies them as hippocampi.
+There's very little wind the following day. The Bonebreakers follow the coast to the mouth of the Thornwater and turn upriver. Seven horse-like creatures swim up to the fishing boat. Only Ulrich seems to understand what they're saying. He identifies them as hippocampi.
 
 Frank pushes Ulrich overboard.
 
-One of the hippocampi catches him. Ulrich rides the rest of the way on its back as the seven guide the fishing boat safely downriver to Grainholm.
+One of the hippocampi catches him. Ulrich rides the rest of the way on its back as the seven guide the fishing boat safely upriver to Grainholm.
 
-Timber-framed halls and markets cluster around [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]]. The town is full of sailors. Arden and Barny stay aboard to guard Opal. A tall, grandfatherly monk in humble robes comes down to welcome the party, accompanied by two more monks carrying a basket of bread. He explains that the new arrivals must register with Brother Harkin at the abbey.
+Timber-framed halls and markets cluster around [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]]. The town is full of sailors. Arden and Barny stay aboard to guard Opal. A tall, grandfatherly monk in humble robes comes down to welcome the party, accompanied by two more monks carrying a basket of bread. This is Brother Harken, who explains that new arrivals must register at the abbey.
 
 The Bonebreakers are reluctant to go with him, but decide against making a fuss. At the abbey, the monks take down their names and their reasons for visiting Grainholm. Most of the Bonebreakers give false names. Ulrich gives his own.
 
@@ -139,22 +139,22 @@ The other two, she tells Ulrich, were stolen about a year ago.
 - **Lord Edmund Sallow, Opal and Corvin Dace** are linked by Edmund's account of the Velvet Hand.
 - **Lady Miranda** tries to arrange a royal audience and later becomes Frank's wife.
 - **Valedictus** bargains with Barny in the dream library.
-- **Brother Harkin** is named as the contact for registration. The welcoming monk's name and the librarian's name are unknown.
+- **Brother Harken** welcomes the party at the landing and directs them to register at the abbey. The librarian's name is unknown.
 
 ## Items, magic, and discoveries
 
 - **Coded letter** — Steve recovers it from Opal. Its author and contents are unknown.
 - **Invisibility, Fly, Sleep and ESP** allow the party to follow both couriers, board the ship, subdue the crew and test Opal's account.
 - **Valedictus’s sight** — [[npcs/necropolis/captain-varro|Captain Varro]] said the lich “sees all” in [[sessions/session-059|Session 59]]. Valedictus tells Barny he cannot see everything. Varro may have been speaking only about the Necropolis. Whether the lich can see everything within the city remains unknown.
-- **Necromancy** — Barny raises Edmund before receiving further training from Valedictus.
-- **Nightmare Ring** — Frank uses the bronze ring from the [[items/party-inventory/five-cursed-rings|Five Cursed Rings]] to propose to Miranda. Its curse causes nightmares and doubles recovery time while resting.
-- **Poetry Cipher Book** — the abbey holds the third copy. The party has yet to try it against the remaining letters.
+- **Raise Undead for Dummies** — Barny's researched spell transfers 1d4 of his own hit points to the creature he raises. He uses it on Edmund. Valedictus's lesson removes that cost.
+- **Nightmare Ring** — Frank uses the bronze ring from the [[items/party-inventory/five-cursed-rings|Five Cursed Rings]] to propose to Miranda. Its curse causes nightmares and doubles recovery time while resting. Miranda now wears it.
+- **Poetry Cipher Book** — the abbey holds the third copy. The party may consult it in the library but may not borrow it. They have yet to try it against the remaining letters.
 
 ## Threads raised this session
 
-- **[[quests/major/active/grey-syndicate-conspiracy|The Velvet Hand]]** — **Partially resolved.** Edmund identifies himself and Corvin as Opal's informants. Selvar learns the letter was bound for the Syndicate in Harrow. The writer, intended individual recipient and identity of “our man at the Chamberlain” remain unknown.
+- **[[quests/major/active/grey-syndicate-conspiracy|The Velvet Hand]]** — **Partially resolved.** Edmund identifies himself and Corvin as Opal's informants. Selvar learns the letter was bound for the Syndicate in Harrow. Edmund's confession identifies him as “our man at the Chamberlain” from the decoded letter. The writer and intended individual recipient of the new letter remain unknown.
 - **[[quests/major/active/princess-agathas-secret-patronage|The succession]]** — **Still unresolved.** Miranda's approach fails. The Queen's prognosis is unknown and Agatha still awaits a report.
-- **The abbey search** — **Resolved in Session 74.** The librarian produces the third copy. Who stole the other two and what the remaining letters say are unknown.
+- **The abbey search** — **Resolved in Session 74.** The librarian produces the third copy, which the party may read in the library but not borrow. Who stole the other two and what the remaining letters say are unknown.
 - **[[quests/minor/active/barnys-search-for-immortality|Barny's bargain]]** — **Still unresolved.** The favour Valedictus will ask of Barny is unknown.
 
 ## Related sessions

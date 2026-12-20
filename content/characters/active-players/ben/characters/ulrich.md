@@ -133,7 +133,7 @@ Cleric of none.
 
 - Bought a hunting dog named [[characters/active-players/ben/retainers-followers/fred|Fred]] in [[sessions/session-004|Session 4]].
 - Works closely with the Bonebreakers' other clerics but keeps a distinct religious outlook.
-- [[characters/active-players/deri/characters/akal-dreek|Akal]] is deeply grateful after Ulrich cures his lethal infection and credits his magic to the underground gods. Ulrich's divine patron remains unidentified.
+- [[characters/inactive-players/deri/characters/akal-dreek|Akal]] is deeply grateful after Ulrich cures his lethal infection and credits his magic to the underground gods. Ulrich's divine patron remains unidentified.
 
 ## Current status
 

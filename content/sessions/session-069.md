@@ -22,7 +22,7 @@ During the journey, the party spots two carriages in the distance and approaches
 
 Ninja orcs emerge from hiding and reveal that they have taken the farmers' daughter hostage. They demand Lirina in exchange for the girl's safety, forcing the Bonebreakers to weigh their captive's freedom against an innocent life.
 
-The party begins debating how to respond. Before it reaches a decision, [[characters/active-players/deri/characters/akal-dreek|Akal Dreek]] sets fire to the carriages. Fighting breaks out immediately. One of the orcs flees with the farmers' daughter still his hostage, and [[characters/active-players/laura/characters/rose|Rose]] pursues him while the others fight the remaining attackers.
+The party begins debating how to respond. Before it reaches a decision, [[characters/inactive-players/deri/characters/akal-dreek|Akal Dreek]] sets fire to the carriages. Fighting breaks out immediately. One of the orcs flees with the farmers' daughter still his hostage, and [[characters/active-players/laura/characters/rose|Rose]] pursues him while the others fight the remaining attackers.
 
 Rose tries desperately to catch the fleeing orc with a net. He trips during his escape, but before she can reach him he kills the young hostage. The farmers' daughter dies before Rose can rescue her.
 
@@ -44,7 +44,7 @@ The Bonebreakers kill most of the ninja orcs and finish dealing with the attack,
 
 ## NPCs and characters involved
 
-- [[characters/active-players/deri/characters/akal-dreek|Akal Dreek]] — sets fire to the carriages while the party debates the demand.
+- [[characters/inactive-players/deri/characters/akal-dreek|Akal Dreek]] — sets fire to the carriages while the party debates the demand.
 - [[characters/active-players/laura/characters/rose|Rose]] — pursues the hostage-taker but cannot reach the girl before he kills her.
 - [[npcs/vellure/lirina|Countess Lirina]] — the Bonebreakers' captive, whose proposed alliance they reject; the orcs demand her in exchange for the hostage.
 - **The farmer and his wife** — innocent travellers whose daughter is taken hostage and killed.

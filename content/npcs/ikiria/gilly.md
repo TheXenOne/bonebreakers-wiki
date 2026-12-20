@@ -27,7 +27,7 @@ Resourceful and willing to negotiate firmly over the cost of her work.
 
 ## Role in the campaign
 
-- She gathers information for [[characters/active-players/deri/characters/francis-spencer-gray|Frank]].
+- She gathers information for [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]].
 - Frank asks her to enter upper-class society and identify eligible widows whom he might pursue.
 - Her report that Agatha and Commander Smith are both missing helps send the Bonebreakers north to investigate.
 

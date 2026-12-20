@@ -21,7 +21,7 @@ The Bonebreakers learn where Grainholm lies while travelling from Harrow to King
 
 [[locations/world/agria/highlands|The Highlands]] lie between Grainholm and [[locations/world/agria/southlands/ikiria|Ikiria]]. The Thornwater continues north towards the sea. The Bonebreakers enter those woods while seeking [[locations/world/agria/northlands/grainholm/thorngate-abbey|Thorngate Abbey]].
 
-In [[sessions/session-074|Session 74]], seven hippocampi guide the party's fishing boat downriver to the town of Grainholm. Timber-framed halls and markets cluster around the abbey. Sailors frequent the town and monks meet new arrivals at the water to direct them to registration. Arden and Barny stay aboard with their prisoner [[npcs/vellure/opal|Opal]].
+In [[sessions/session-074|Session 74]], the party sails its fishing boat along the coast to the mouth of the Thornwater and upriver to Grainholm, guided by seven hippocampi. Timber-framed halls and markets cluster around the abbey. Sailors frequent the town and monks meet new arrivals at the water to direct them to registration. Arden and Barny stay aboard with their prisoner [[npcs/vellure/opal|Opal]].
 
 ## Notable locations
 

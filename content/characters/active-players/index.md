@@ -9,7 +9,6 @@ tags:
 - [[characters/active-players/ben-l|Ben L]]
 - [[characters/active-players/ben|Ben]]
 - [[characters/active-players/callum|Callum]]
-- [[characters/active-players/deri|Deri]]
 - [[characters/active-players/marta|Marta]]
 - [[characters/active-players/alessandro|Alessandro]]
 - [[characters/active-players/laura|Laura]]

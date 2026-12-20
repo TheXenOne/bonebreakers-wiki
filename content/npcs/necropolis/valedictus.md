@@ -36,7 +36,7 @@ Valedictus is an ancient imperial high priest and necromancer who sought dominio
 - In [[sessions/session-068|Session 68 - Ashes to Ashes]], Lirina names Valedictus as an arch-enemy she wants destroyed. Selvar's ESP confirms her hatred. Her offer to help the Bonebreakers combat the Necropolis's evil remains undecided.
 - At the start of [[sessions/session-069|Session 69 - A Cruel Bargain]], the Bonebreakers reject Lirina's proposed help against Valedictus because they cannot trust her and firmly side with Agatha.
 - In [[sessions/session-073|Session 73 - P.S. Fuck You]], the Khan offers to surrender the prince and provide written testimony against Arthur if the Bonebreakers destroy Valedictus and all his phylacteries. The Bonebreakers refuse. The letter places the suspected skull phylactery with a lizardfolk shaman in the Westmarsh marshes. After Barny's resurrection, Valedictus appears in his dream and says he achieved immortality through necromancy.
-- In [[sessions/session-074|Session 74]], Barny asks Valedictus in the dream library how much he sees. The lich says he cannot see everything. He improves Barny's necromancy spell in return for a future favour.
+- In [[sessions/session-074|Session 74]], Barny asks Valedictus in the dream library how much he sees. The lich says he cannot see everything. He improves Barny's Raise Undead for Dummies, which no longer costs Barny hit points, in return for a future favour.
 
 ## Current status
 

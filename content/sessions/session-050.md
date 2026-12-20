@@ -68,7 +68,7 @@ The crucial discovery comes at [[locations/world/agria/southlands/ikiria/plats/p
 - [[npcs/ikiria/rufus|Rufus]]
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/laura/characters/rose|Rose]]
 - [[characters/active-players/marta/characters/luthien|Luthien]]
 - [[characters/active-players/alessandro/characters/selvar|Selvar]]

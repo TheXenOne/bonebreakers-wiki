@@ -17,7 +17,7 @@ The Arch V Necropolis Map is a hidden map recovered from a shrine mechanism insi
 ## Known history
 
 - In [[sessions/session-051|Session 51]], [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]] disturbs an evil idol on a neighbourhood shrine, revealing a pressure-plate mechanism.
-- [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] knocks more idols away with arrows until a clay container rises from the shrine.
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] knocks more idols away with arrows until a clay container rises from the shrine.
 - Arden breaks open the container and finds the map inside.
 - In [[sessions/session-052|Session 52]], the party follows the map into the children's quarters and toward the Bloated One's domain.
 

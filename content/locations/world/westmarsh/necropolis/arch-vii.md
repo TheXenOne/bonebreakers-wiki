@@ -31,7 +31,7 @@ The local geometry behaves badly. Sound carries too far, voices seem to arrive t
 
 ## Inverted room
 
-Past the camp, the party finds an inverted room with an imperial eagle set into the wall. Furniture is bolted to what should be the ceiling, including a stone table, chairs, an open cabinet, and a scroll case. [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] retrieves a scroll from the case and finds another map.
+Past the camp, the party finds an inverted room with an imperial eagle set into the wall. Furniture is bolted to what should be the ceiling, including a stone table, chairs, an open cabinet, and a scroll case. [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] retrieves a scroll from the case and finds another map.
 
 ## Valedictus's chamber
 

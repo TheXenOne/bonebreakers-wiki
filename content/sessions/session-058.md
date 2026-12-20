@@ -23,7 +23,7 @@ Grieving but still inside enemy territory, the party moves deeper into the fort.
 
 The Bonebreakers leave the fortress and travel northwest through [[locations/world/westmarsh|Westmarsh]] toward [[locations/world/westmarsh/necropolis|the Necropolis]]. Arden realises that their route may fail even if they reach it, because the party previously spiked shut the trapdoor into [[locations/world/agria/southlands/mercy|the Mercy]] from below. They continue for three days as the grass thins into barren, rocky ground, eventually reaching a mapped ruin: an enormous hill containing a roughly thirty-metre-high [[locations/world/westmarsh/imperial-hill-temple|imperial temple-like structure]].
 
-Using [[items/party-inventory/luthiens-cloak-and-boots-of-elvenkind|Luthien's recovered cloak and boots]], [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] scouts a domed chamber guarded by twelve skeletal legionnaires. At its centre, an iron box rests on a plinth beneath soul-binding sigils and is secured by three locks that must be opened simultaneously. Barny reads the sigils and concludes that the box is connected to the binding of one particular person's soul, but conceals this from the party and claims it merely holds treasure.
+Using [[items/party-inventory/luthiens-cloak-and-boots-of-elvenkind|Luthien's recovered cloak and boots]], [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] scouts a domed chamber guarded by twelve skeletal legionnaires. At its centre, an iron box rests on a plinth beneath soul-binding sigils and is secured by three locks that must be opened simultaneously. Barny reads the sigils and concludes that the box is connected to the binding of one particular person's soul, but conceals this from the party and claims it merely holds treasure.
 
 Frank and Barny begin their approach, but Barny's attempt to tie up one skeleton while invisible alerts the whole guard. Arden destroys six with divine turning, [[characters/active-players/jennifer/characters/quak-ii|Quak II!]] drives three more away, and the party cuts down the rest. As Frank and Barny work on the locks, two transparent, pale-blue disenchanters creep up behind the group. One strips the enchantment from [[characters/active-players/alessandro/characters/selvar|Selvar]]'s sword. During the fight, Barny aims the [[items/party-inventory/nightmare-revealing-telescope|Nightmare-Revealing Telescope]] at them and sees a dream of a soul contained within a codex. The party kills one disenchanter and effectively deals with the blinded survivor, leaving the locked box and the meaning of the soul-bound codex unresolved.
 
@@ -52,7 +52,7 @@ Frank and Barny begin their approach, but Barny's attempt to tie up one skeleton
 - [[characters/active-players/marta/characters/luthien|Luthien]]
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barnobuck "Barny" the Bizarre]]
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/jennifer/characters/quak-ii|Quak II!]]
 - [[characters/active-players/alessandro/characters/selvar|Selvar]]
 - A Krell

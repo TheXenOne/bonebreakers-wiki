@@ -32,7 +32,7 @@ Arch VI glows white and smells of old smoke and rust. It shows a corridor slopin
 - A storage room containing rations, rope, iron spikes, signal flares, and an imperial pay chest.
 - A view inward toward the Necropolis and its great central dome.
 - A view outward toward [[locations/world/westmarsh|Westmarsh]].
-- Great iron doors marked with imperial runes and an opening mechanism worked out by [[characters/active-players/deri/characters/francis-spencer-gray|Frank]].
+- Great iron doors marked with imperial runes and an opening mechanism worked out by [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]].
 
 ## Campaign events
 

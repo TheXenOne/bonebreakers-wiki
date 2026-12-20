@@ -16,7 +16,7 @@ source_sessions:
 
 ## Known history
 
-- In [[sessions/session-045|Session 45]], [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] takes the ledger after the party intercepts Arthur. The Bonebreakers keep the evidence at [[locations/world/agria/southlands/mercy|the Mercy]] while trying to use Arthur's planned meeting to reach the Grey Khan.
+- In [[sessions/session-045|Session 45]], [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] takes the ledger after the party intercepts Arthur. The Bonebreakers keep the evidence at [[locations/world/agria/southlands/mercy|the Mercy]] while trying to use Arthur's planned meeting to reach the Grey Khan.
 - In [[sessions/session-047|Session 47]], the party recovers the evidence and presents it alongside Wendell's testimony. [[npcs/agria/east-agria-company/commander-smith|Commander Smith]] accepts the evidence and orders Arthur's arrest.
 
 ## Current status

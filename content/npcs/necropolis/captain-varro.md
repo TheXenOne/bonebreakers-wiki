@@ -32,7 +32,7 @@ When the Bonebreakers ask Varro for a tour, he guides them through the nearby ar
 
 ## Relationship with the Bonebreakers
 
-Varro is guarded but cooperative. He gives information indirectly, leaves useful sites unguarded or unlocked, and admits that he is very tired after [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] promises that the Bonebreakers will lay him to rest.
+Varro is guarded but cooperative. He gives information indirectly, leaves useful sites unguarded or unlocked, and admits that he is very tired after [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] promises that the Bonebreakers will lay him to rest.
 
 ## Current status
 

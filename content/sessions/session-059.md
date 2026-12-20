@@ -15,7 +15,7 @@ See also: [[sessions/index|Sessions]], [[sessions/session-058|Session 58 - Luthi
 
 ## Narrative recap
 
-Inside the [[locations/world/westmarsh/imperial-hill-temple|Imperial Hill Temple]], the Bonebreakers kill the remaining disenchanter but still cannot move the soul-bound chest, which appears fixed to the floor. [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] forces open the far doors, and [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] scouts onward beneath the light of glowing lichen. The passage reaches old sleeping quarters with stone slabs, a weapon rack, and an ash-filled brazier, but a wave of unnatural cold rolls through the area and begins freezing the party. [[characters/active-players/ben-l/characters/arden-sable|Arden]] protects himself by passing a torch over his body while relying on his [[items/party-inventory/ardens-ruby-ring-of-fire-resistance|ring of fire resistance]]. In the brazier, Frank finds a bronze button bearing a centurion's command insignia.
+Inside the [[locations/world/westmarsh/imperial-hill-temple|Imperial Hill Temple]], the Bonebreakers kill the remaining disenchanter but still cannot move the soul-bound chest, which appears fixed to the floor. [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve]] forces open the far doors, and [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] scouts onward beneath the light of glowing lichen. The passage reaches old sleeping quarters with stone slabs, a weapon rack, and an ash-filled brazier, but a wave of unnatural cold rolls through the area and begins freezing the party. [[characters/active-players/ben-l/characters/arden-sable|Arden]] protects himself by passing a torch over his body while relying on his [[items/party-inventory/ardens-ruby-ring-of-fire-resistance|ring of fire resistance]]. In the brazier, Frank finds a bronze button bearing a centurion's command insignia.
 
 The party reaches a four-way junction centred on a stone plinth and an imperial eagle standard. Its inscription orders legionnaires to proceed in the direction the eagle faces, while the sound of marching approaches from every corridor. [[characters/active-players/john/characters/michaelis|Michaelis]] turns the eagle north, bringing two minotaurs down that passage. Frank's backstab and Steve's strength help the party kill both creatures, after which the Bonebreakers take 4,000 electrum pieces from them and Arden collects their horns. [[characters/active-players/laura/characters/rose|Rose]] then hears a soft male voice call her name from one of the corridors.
 
@@ -61,7 +61,7 @@ The Bonebreakers ask Varro for a tour, and he guides them into a well-maintained
 - [[npcs/necropolis/valedictus|Valedictus]]
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barnobuck "Barny" the Bizarre]]
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/john/characters/michaelis|Michaelis]]
 - [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve "Ligma" Smith]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]

@@ -27,13 +27,13 @@ The Poetry Cipher Book is a volume of poems about love and relationships by a ra
 
 ## Current status
 
-The abbey holds the third and final copy. Barny has read letter 19. Whether this copy supplies all the missing pages is unknown. The letter Steve seized from Opal uses a cipher Barny does not recognise.
+The abbey holds the third and final copy. The Bonebreakers may consult it in the library but are not permitted to borrow it. Barny has read letter 19. Whether this copy supplies all the missing pages is unknown. The letter Steve seized from Opal uses a cipher Barny does not recognise.
 
 ## Open questions
 
 - The poet's name and the volume's title are unknown.
 - Who stole the two copies and how they reached Lirina and the Syndicate are unknown.
-- The writer of the nineteenth letter and the identity of the contact mentioned in it are unknown.
+- The writer of the nineteenth letter is unknown. The contact it mentions is [[npcs/kingsport/royal-chamberlain|Lord Edmund Sallow]], identified in [[sessions/session-074|Session 74]].
 
 ## Related threads
 

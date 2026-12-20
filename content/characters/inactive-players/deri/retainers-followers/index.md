@@ -9,4 +9,4 @@ aliases:
 
 ## Deri's Retainers & Followers
 
-- [[characters/active-players/deri/retainers-followers/merrick|Merrick]]
+- [[characters/inactive-players/deri/retainers-followers/merrick|Merrick]]

@@ -29,7 +29,7 @@ Duergar.
 
 ## Retainers or companions
 
-- Often paired with [[characters/active-players/deri/characters/akal-dreek|Akal Dreek]] in the Blood Moon arc.
+- Often paired with [[characters/inactive-players/deri/characters/akal-dreek|Akal Dreek]] in the Blood Moon arc.
 
 ## Associated locations
 
@@ -42,8 +42,8 @@ Duergar.
 
 ## Relationships
 
-- Closely tied to [[characters/active-players/deri/characters/akal-dreek|Akal Dreek]].
-- Part of [[characters/active-players/deri/characters/francis-spencer-gray|Frank]]'s duergar circle in the Blood Moon arc.
+- Closely tied to [[characters/inactive-players/deri/characters/akal-dreek|Akal Dreek]].
+- Part of [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]]'s duergar circle in the Blood Moon arc.
 
 ## Current status
 

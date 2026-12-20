@@ -22,7 +22,7 @@ source_sessions:
 ## Known history
 
 - In [[sessions/session-045|Session 45]], Luthien uses the set to follow [[npcs/west-fort/gorm-the-fence|Gorm the Fence]] unseen and unheard.
-- Luthien dies carrying the set at the Invasion Fort in [[sessions/session-058|Session 58]]. The party recovers it, and [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] wears it to scout the [[locations/world/westmarsh/imperial-hill-temple|Imperial Hill Temple]] before passing it to [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]].
+- Luthien dies carrying the set at the Invasion Fort in [[sessions/session-058|Session 58]]. The party recovers it, and [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] wears it to scout the [[locations/world/westmarsh/imperial-hill-temple|Imperial Hill Temple]] before passing it to [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]].
 
 ## Current status
 

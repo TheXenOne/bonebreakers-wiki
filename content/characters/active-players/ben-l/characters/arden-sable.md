@@ -158,10 +158,10 @@ Cleric of Belenus and Bishop of the Mercy.
 - Public leader of the [[factions/religions-and-cults/belenites|Belenites]].
 - Closely linked with Bran, Cedric, and Tess. Bran's death becomes a major personal and religious memory for Arden at the Mercy.
 - Arden is now arranging permanent memorials for Bran and Luthien through Michelangelo's statues.
-- Often works alongside [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] on public-facing schemes.
+- Often works alongside [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] on public-facing schemes.
 - Arden's trust in [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]] is tested when he confirms that Barny raised the wyvern. Arden keeps his concerns to himself before Barny's death.
 - Befriends [[npcs/highlands/trevor|Trevor]], a tree in [[locations/world/agria/highlands|the Highlands]], and hopes to return to him.
-- Becomes suspicious of [[characters/active-players/deri/characters/akal-dreek|Akal]] when he admits lying about the outside orcs being frightened of the party.
+- Becomes suspicious of [[characters/inactive-players/deri/characters/akal-dreek|Akal]] when he admits lying about the outside orcs being frightened of the party.
 
 ## Current status
 

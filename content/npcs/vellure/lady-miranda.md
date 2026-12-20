@@ -17,7 +17,7 @@ source_sessions:
 
 ## Overview
 
-Lady Miranda is a distant royal cousin and Frank's wife. They meet when she attends [[npcs/vellure/lirina|Lirina]]'s masquerade at the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] with her own guards. [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] flirts with her successfully while posing as a Ramen noble. A letter [[characters/active-players/marta/characters/nila|Nila]] steals from her urges her to meet [[npcs/agria/prince-arthurs-retinue/wendell|Wendell Prye]] before he gives his evidence.
+Lady Miranda is a distant royal cousin and Frank's wife. They meet when she attends [[npcs/vellure/lirina|Lirina]]'s masquerade at the [[locations/world/agria/northlands/velluria/vellure/gilt-palace|Gilt Palace]] with her own guards. [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] flirts with her successfully while posing as a Ramen noble. A letter [[characters/active-players/marta/characters/nila|Nila]] steals from her urges her to meet [[npcs/agria/prince-arthurs-retinue/wendell|Wendell Prye]] before he gives his evidence.
 
 ## Relationship with the Bonebreakers
 
@@ -33,7 +33,7 @@ The letter Nila takes from her urges Miranda to meet [[npcs/agria/prince-arthurs
 
 ## Current status
 
-Married to Frank, who returned alone to Kingsport and proposed with the cursed bronze [[items/nightmare-ring|Nightmare Ring]]. The proposal deepened her dependence on him.
+Married to Frank, who returned alone to Kingsport and proposed with the cursed bronze [[items/nightmare-ring|Nightmare Ring]]. The proposal deepened her dependence on him. She now wears the ring and suffers its curse.
 
 ## Open questions
 

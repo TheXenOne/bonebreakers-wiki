@@ -39,7 +39,7 @@ Needs review.
 
 ## Relationships
 
-- Directly tied to [[characters/active-players/deri/characters/francis-spencer-gray|Frank]].
+- Directly tied to [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]].
 
 ## Current status
 

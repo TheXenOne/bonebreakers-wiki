@@ -30,11 +30,11 @@ The Five Cursed Rings are a matched set of harmful magic rings recovered from an
 - In [[sessions/session-010|Session 10]], the party finds the rings in the anti-magic casket.
 - In [[sessions/session-011|Session 11]], Aldrich identifies the curse on each ring.
 - In [[sessions/session-012|Session 12]], Arden gives the lead ring to [[npcs/barrowshire/tarantella-manor/morlan|Morlan]] as part of a trick, and later offers cursed rings to [[npcs/barrowshire/tarantella-manor/rat-queen|the Rat Queen]] during the failed negotiation in the parlor.
-- In [[sessions/session-074|Session 74]], [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] proposes to [[npcs/vellure/lady-miranda|Lady Miranda]] in Kingsport with the Nightmare Ring, deepening her dependence on him.
+- In [[sessions/session-074|Session 74]], [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] proposes to [[npcs/vellure/lady-miranda|Lady Miranda]] in Kingsport with the Nightmare Ring, deepening her dependence on him.
 
 ## Current status
 
-Whether Miranda wears the bronze ring and who holds the other four rings are unknown.
+Lady Miranda wears the bronze ring. Who holds the other four rings is unknown.
 
 ## Related sessions
 

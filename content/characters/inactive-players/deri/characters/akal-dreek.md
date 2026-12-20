@@ -3,10 +3,11 @@ title: Akal Dreek
 type: character
 tags:
   - character
-  - player-character
+  - retired-player-character
 player: Deri
-status: active
+status: retired
 aliases:
+  - characters/active-players/deri/characters/akal-dreek
   - characters/deri/retainers-followers/akal-dreek
   - Akal
   - characters/akal-dreek
@@ -21,7 +22,7 @@ source_sessions:
 
 ## Overview
 
-Akal Dreek is a duergar adventurer and Bonebreaker closely tied to [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] and often paired with [[characters/active-players/ben/characters/del|Del]]. Chaotic and openly evil, he nonetheless has a strong sense of duergar justice. His readiness to kill has caused tension with his companions.
+Akal Dreek is a duergar adventurer and Bonebreaker closely tied to [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] and often paired with [[characters/active-players/ben/characters/del|Del]]. Chaotic and openly evil, he nonetheless has a strong sense of duergar justice. His readiness to kill has caused tension with his companions.
 
 ## Player
 
@@ -53,13 +54,13 @@ Duergar adventurer and associate.
 
 ## Relationships
 
-- Strongly tied to [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] and his ambitions.
+- Strongly tied to [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] and his ambitions.
 - [[characters/active-players/ben/characters/ulrich|Ulrich]] earns Akal's deep gratitude by curing his lethal otyugh disease. Akal interprets the healing as a blessing from the underground gods.
 - [[characters/active-players/ben-l/characters/arden-sable|Arden]] becomes suspicious of Akal after he admits lying about the outside orcs' fear of the party.
 
 ## Current status
 
-Active.
+Retired. Akal no longer travels with the Bonebreakers.
 
 ## Related sessions
 

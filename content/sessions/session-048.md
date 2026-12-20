@@ -29,7 +29,7 @@ Before the party can finish sorting disease from sabotage, the dead rise around 
 - [[npcs/ikiria/vaessa-silvertread|Vaessa Silvertread]] asks the party to investigate missing bodies in [[locations/world/agria/southlands/ikiria/plats|the Plats]] and directs them to [[npcs/ikiria/maren-sollow|Maren Sollow]].
 - The party descends into the quarantined lower district and witnesses barricades, inquisitor activity, and severe overcrowding.
 - The Bonebreakers find that [[locations/world/agria/southlands/ikiria/plats/temple-of-merciful-life|the Temple of Merciful Life]] has been burned out by civilian inquisitors.
-- [[characters/active-players/ben/characters/ulrich|Ulrich]] cures a sick child, and [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] gives the displaced family 100 gold pieces.
+- [[characters/active-players/ben/characters/ulrich|Ulrich]] cures a sick child, and [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] gives the displaced family 100 gold pieces.
 - Frank pays for an informant at Madame Gorvetti's and hears that [[npcs/ikiria/nixx-pocketbrain|Nixx Pocketbrain]] dislikes Princess Agatha and resents her influence.
 - The party crosses the stalled infrastructure of the Plats by passing a box back and forth over the raised Magistrate's Span.
 - [[npcs/ikiria/maren-sollow|Maren Sollow]] explains her belief that Ikiria's crisis began with poison, then worsened through ordinary disease and civic panic.
@@ -51,7 +51,7 @@ Before the party can finish sorting disease from sabotage, the dead rise around 
 - [[npcs/ikiria/nixx-pocketbrain|Nixx Pocketbrain]]
 - [[characters/active-players/ben-l/characters/arden-sable|Arden Sable]]
 - [[characters/active-players/ben/characters/ulrich|Ulrich]]
-- [[characters/active-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
+- [[characters/inactive-players/deri/characters/francis-spencer-gray|Francis "Frank" Spencer Gray]]
 - [[characters/active-players/callum/characters/barnobuck-the-bizarre|Barny]]
 - [[characters/active-players/jaykob/characters/steve-ligma-smith|Steve "Ligma" Smith]]
 - [[characters/active-players/marta/characters/luthien|Luthien]]

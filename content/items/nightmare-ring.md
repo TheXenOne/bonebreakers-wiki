@@ -14,7 +14,7 @@ source_sessions:
 
 ## Overview
 
-The Nightmare Ring is the bronze ring from the [[items/party-inventory/five-cursed-rings|Five Cursed Rings]] recovered in the [[locations/world/agria/southlands/barrowshire/tarantella-manor/jewellers-sanctum|Jeweller's Sanctum]]. [[characters/active-players/deri/characters/francis-spencer-gray|Frank]] used it to propose to [[npcs/vellure/lady-miranda|Lady Miranda]] on his return to Kingsport. The proposal deepened Miranda's dependence on Frank, who retired from adventuring upon marrying into the extended royal family.
+The Nightmare Ring is the bronze ring from the [[items/party-inventory/five-cursed-rings|Five Cursed Rings]] recovered in the [[locations/world/agria/southlands/barrowshire/tarantella-manor/jewellers-sanctum|Jeweller's Sanctum]]. [[characters/inactive-players/deri/characters/francis-spencer-gray|Frank]] used it to propose to [[npcs/vellure/lady-miranda|Lady Miranda]] on his return to Kingsport. The proposal deepened Miranda's dependence on Frank, who retired from adventuring upon marrying into the extended royal family.
 
 ## Known properties
 
@@ -22,7 +22,7 @@ The ring causes nightmares and doubles the time its wearer needs to recover whil
 
 ## Current status
 
-Whether Miranda wears the ring is unknown.
+Miranda wears the ring.
 
 ## Related sessions
 
